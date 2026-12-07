@@ -47,7 +47,7 @@ The `v2/` students, retrained on wider layouts and wording:
 
 | Model | Test set (300), whole document exact | Hand-written (30), per-field exact | Hand-written (30), whole document exact |
 |---|---|---|---|
-| Tagger, v2 | 300/300 (100.0%) | 615/876 (70.2%) | 1/30 (3.3%) |
+| Tagger, v2 | 300/300 (100.0%) | 619/876 (70.7%) | 1/30 (3.3%) |
 | Generative (4-bit), v2 | 275/300 (91.7%) | 570/780 (73.1%) | 1/30 (3.3%) |
 
 ## Use

@@ -83,13 +83,32 @@ function group(text: string, spans: Span[], prefix: string): Map<string, [number
   return groups;
 }
 
+/** Free-text fields the tagger can break into pieces when other tags interrupt a sentence ("Cash or | cheque upon
+ * delivery"). Their pieces on one line are joined into one stretch, from the first piece's start to the last's end. */
+export const JOINED_TAGS = ["payment_terms"];
+
+function joined(text: string, spans: Span[]): Span[] {
+  const out: Span[] = [];
+  const first = new Map<string, number>();
+  for (const [s, e, t] of [...spans].sort(bySpan)) {
+    const k = first.get(t);
+    if (JOINED_TAGS.includes(t) && k !== undefined && lineStart(text, s) === lineStart(text, out[k]![0])) {
+      out[k] = [out[k]![0], Math.max(e, out[k]![1]), t];
+      continue;
+    }
+    if (k === undefined) first.set(t, out.length);
+    out.push([s, e, t]);
+  }
+  return out;
+}
+
 const texts = (text: string, g: Map<string, [number, number]>) => new Map([...g].map(([k, [s, e]]) => [k, text.slice(s, e)]));
 
 /** spans: [start, end, tag] with tags from TAGS; treatment: one of TREATMENTS; monthFirst: the date-order class,
  * or null to guess it from the currency (US dollars). */
 export function decode(text: string, spans: Span[], treatment: string, monthFirst: boolean | null = null): Label {
   const raw = new Map<string, string>();
-  for (const [s, e, t] of [...spans].sort(bySpan)) if (DOC_TAGS.includes(t) && !raw.has(t)) raw.set(t, text.slice(s, e));
+  for (const [s, e, t] of joined(text, spans)) if (DOC_TAGS.includes(t) && !raw.has(t)) raw.set(t, text.slice(s, e));
 
   const moneyRaws = spans.filter(([, , t]) => /(amount|total|subtotal|unit_price)$/.test(t)).map(([s, e]) => text.slice(s, e));
   const currencyRaw = raw.get("currency") || moneyRaws.map(currencyIn).find((c) => c) || null;

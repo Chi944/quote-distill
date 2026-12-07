@@ -49,7 +49,7 @@ Every rate is numerator/denominator; a missing or unparseable output counts as w
 |---|---|---|---|---|---|
 | Student: encoder tagger (v1 data) | 565/888 (63.6%) | 0.452 | 22/30 (73.3%) | 0/30 (0.0%) | 50 ms median |
 | Student: generative (v1 data) | 450/780 (57.7%) | 0.524 | 10/30 (33.3%) | 0/30 (0.0%) | 10.7 s median |
-| Student: encoder tagger (v2 data, live demo) | 615/876 (70.2%) | 0.675 | 24/30 (80.0%) | 1/30 (3.3%) | 32 ms median |
+| Student: encoder tagger (v2 data, live demo) | 619/876 (70.7%) | 0.675 | 24/30 (80.0%) | 1/30 (3.3%) | 32 ms median |
 | Student: generative (v2 data, live demo) | 570/780 (73.1%) | 0.518 | 17/30 (56.7%) | 1/30 (3.3%) | 9.0 s median |
 
 Whole-document exact by locale:
@@ -134,16 +134,16 @@ Whole-document exact by locale:
 
 <details><summary>Student: encoder tagger (v2 data, live demo): 29 of 30 documents not exact</summary>
 
-- **ood-01**: `quote_number` gold ('NVT/AV/2611-07',) vs ('NV',); `payment_terms` gold ('50% deposit, balance on installation',) vs ('balance',); `gst.amount` gold ('119.12',) vs not_stated; `line_items[0].description` gold ('65-inch interactive display',) vs ('-',); `line_items[0].quantity` gold ('3',) vs not_stated; `line_items[0].unit` gold ('each',) vs not_stated; and 33 more
-- **ood-03**: `quote_number` gold ('MCS-Q-0918',) vs ('-Q-0918',); `payment_terms` gold ('payment within 7 days of delivery',) vs ('payment',)
+- **ood-01**: `quote_number` gold ('NVT/AV/2611-07',) vs ('NV',); `payment_terms` gold ('50% deposit, balance on installation',) vs ('balance on installation',); `gst.amount` gold ('119.12',) vs not_stated; `line_items[0].description` gold ('65-inch interactive display',) vs ('-',); `line_items[0].quantity` gold ('3',) vs not_stated; `line_items[0].unit` gold ('each',) vs not_stated; and 33 more
+- **ood-03**: `quote_number` gold ('MCS-Q-0918',) vs ('-Q-0918',); `payment_terms` gold ('payment within 7 days of delivery',) vs ('payment within 7 days of',)
 - **ood-04**: `subtotal` gold ('3260.00',) vs not_stated; `gst.amount` gold ('293.40',) vs ('293.00',); `line_items[0].line_total` gold ('2500.00',) vs ('40.00',)
 - **ood-05**: `supplier` gold ('Greenhook Garden Centre',) vs ('can',); `payment_terms` gold ('cash on delivery',) vs not_stated; `line_items[0].description` gold ('terracotta pot 20cm',) vs ('x terracotta pot 20cm',); `line_items[1].description` gold ('seedling tray',) vs ('x seedling tray',); `line_items[2].description` gold ('potting mix 25L bag',) vs ('x potting mix 25L bag',); `line_items[3].description` gold <missing> vs ('deliver sat. payment cash on delivery',); and 5 more
-- **ood-06**: `currency` gold ('SGD',) vs not_stated; `payment_terms` gold ('100% within 30 days of installation',) vs ('within',); `line_items[0].line_total` gold ('2980.00',) vs not_stated; `discounts[0].amount` gold ('200.00',) vs ('-200.00',)
+- **ood-06**: `currency` gold ('SGD',) vs not_stated; `payment_terms` gold ('100% within 30 days of installation',) vs ('within 30 days of',); `line_items[0].line_total` gold ('2980.00',) vs not_stated; `discounts[0].amount` gold ('200.00',) vs ('-200.00',)
 - **ood-07**: `quote_number` gold ('SEH-4471',) vs not_stated; `currency` gold ('AUD',) vs not_stated; `subtotal` gold ('1739.00',) vs not_stated; `total` gold ('1912.90',) vs ('1739.00',); `payment_terms` gold ('a 20% deposit confirms the booking; the balance is due 7 days before the event',) vs not_stated; `gst.rate` gold not_stated vs ('20',); and 35 more
 - **ood-08**: `currency` gold ('AUD',) vs not_stated
 - **ood-09**: `quote_number` gold ('WRS-0451',) vs ('RS',); `validity` gold ('P45D',) vs ('P14D',); `payment_terms` gold ('payment 14 days',) vs not_stated; `gst.treatment` gold inclusive vs exclusive; `line_items[0].description` gold ('Battery inverter 5 kW',) vs ('Battery inverter 5 kW*',)
-- **ood-10**: `quote_number` gold ('TT-77310',) vs ('77',); `currency` gold ('AUD',) vs not_stated; `payment_terms` gold ('30 days; 2% off if paid within 7 days',) vs ('30 days',); `line_items[0].quantity` gold ('40',) vs ('0',); `line_items[0].line_total` gold ('496.00',) vs not_stated; `line_items[1].quantity` gold ('40',) vs ('0',); and 4 more
-- **ood-11**: `payment_terms` gold ('payment by telegraphic transfer before shipment',) vs ('by',); `gst.treatment` gold not_charged vs not_stated; `line_items[0].unit_price` gold ('3600.00',) vs ('3.00',); `line_items[2].description` gold <missing> vs ('telegraphic',); `line_items[2].quantity` gold <missing> vs not_stated; `line_items[2].unit` gold <missing> vs not_stated; and 3 more
+- **ood-10**: `quote_number` gold ('TT-77310',) vs ('77',); `currency` gold ('AUD',) vs not_stated; `line_items[0].quantity` gold ('40',) vs ('0',); `line_items[0].line_total` gold ('496.00',) vs not_stated; `line_items[1].quantity` gold ('40',) vs ('0',); `line_items[1].line_total` gold ('158.00',) vs not_stated; and 3 more
+- **ood-11**: `payment_terms` gold ('payment by telegraphic transfer before shipment',) vs ('by telegraphic transfer before shipment',); `gst.treatment` gold not_charged vs not_stated; `line_items[0].unit_price` gold ('3600.00',) vs ('3.00',); `line_items[2].description` gold <missing> vs ('telegraphic',); `line_items[2].quantity` gold <missing> vs not_stated; `line_items[2].unit` gold <missing> vs not_stated; and 3 more
 - **ood-12**: `quote_number` gold ('KCC-2210',) vs ('22',); `currency` gold ('AUD',) vs not_stated; `subtotal` gold ('519.00',) vs not_stated; `total` gold ('570.90',) vs ('519.00',); `payment_terms` gold ('eft on order',) vs ('eft',); `line_items[2].quantity` gold ('1',) vs ('45',); and 1 more
 - **ood-13**: `subtotal` gold ('2639.00',) vs not_stated; `total` gold ('3034.85',) vs ('2639.00',); `payment_terms` gold ('invoices are payable on the 20th of the month following',) vs not_stated; `line_items[0].description` gold ('Stage 1 workshop facilitation',) vs ('Proposal and fee quote',); `line_items[0].quantity` gold ('2',) vs not_stated; `line_items[0].unit` gold ('day',) vs not_stated; and 17 more
 - **ood-14**: `quote_number` gold ('KK-3020',) vs not_stated; `currency` gold ('NZD',) vs not_stated; `payment_terms` gold ('payment on the 20th of the following month',) vs not_stated; `gst.treatment` gold inclusive vs exclusive
@@ -152,16 +152,16 @@ Whole-document exact by locale:
 - **ood-17**: `payment_terms` gold ('payment 50% upfront, 50% on install',) vs not_stated; `gst.rate` gold not_stated vs ('50',); `line_items[3].description` gold <missing> vs ('front',); `line_items[3].quantity` gold <missing> vs not_stated; `line_items[3].unit` gold <missing> vs not_stated; `line_items[3].unit_price` gold <missing> vs not_stated; and 6 more
 - **ood-18**: `quote_number` gold ('RVA-0087',) vs not_stated; `currency` gold ('NZD',) vs not_stated; `payment_terms` gold ('account customers 20th of month',) vs not_stated; `line_items[0].line_total` gold ('1860.00',) vs not_stated
 - **ood-19**: `supplier` gold ('Cendana Lab Glassware Sdn. Bhd.',) vs ('SEBUT HARGA',); `validity` gold ('2026-12-05',) vs not_stated; `payment_terms` gold ('30 hari / 30 days',) vs ('30 h',)
-- **ood-20**: `quote_number` gold ('KIP/Q/2026/0778',) vs ('Q/2026/0778',); `subtotal` gold ('4260.00',) vs not_stated; `total` gold ('4110.00',) vs ('4260.00',); `validity` gold ('P30D',) vs not_stated; `payment_terms` gold ('30% with po, 70% before delivery',) vs (',',); `gst.rate` gold not_stated vs ('30',); and 5 more
-- **ood-21**: `currency` gold ('MYR',) vs not_stated; `payment_terms` gold ('cash or cheque upon delivery',) vs ('cash or',)
-- **ood-22**: `quote_number` gold ('MSS-PQ-0093',) vs ('MSS-',); `payment_terms` gold ('irrevocable l/c at sight',) vs ('irrevocable',)
+- **ood-20**: `quote_number` gold ('KIP/Q/2026/0778',) vs ('Q/2026/0778',); `subtotal` gold ('4260.00',) vs not_stated; `total` gold ('4110.00',) vs ('4260.00',); `validity` gold ('P30D',) vs not_stated; `payment_terms` gold ('30% with po, 70% before delivery',) vs (', 70% before delivery',); `gst.rate` gold not_stated vs ('30',); and 5 more
+- **ood-21**: `currency` gold ('MYR',) vs not_stated
+- **ood-22**: `quote_number` gold ('MSS-PQ-0093',) vs ('MSS-',); `payment_terms` gold ('irrevocable l/c at sight',) vs ('irrevocable l/',)
 - **ood-23**: `supplier` gold ('Seri Pandan Food Ingredients Sdn Bhd',) vs ('PRICE CONFIRMATION',); `payment_terms` gold ('payment 14 days from delivery',) vs not_stated
 - **ood-24**: `quote_number` gold ('RSR/26/115',) vs ('SR/26/115',); `currency` gold ('MYR',) vs not_stated; `payment_terms` gold ('payment in advance',) vs ('in',)
 - **ood-25**: `total` gold ('1768.92',) vs not_stated; `payment_terms` gold ('net 30 for approved accounts',) vs not_stated
 - **ood-26**: `payment_terms` gold ('net 30',) vs not_stated; `line_items[0].quantity` gold ('200',) vs not_stated; `line_items[1].quantity` gold ('50',) vs not_stated; `line_items[2].quantity` gold ('1',) vs not_stated
-- **ood-27**: `currency` gold ('USD',) vs not_stated; `subtotal` gold ('6420.00',) vs ('420.00',); `validity` gold ('P45D',) vs not_stated; `payment_terms` gold ('progress billing, net 15',) vs ('progress',); `line_items[0].description` gold ('Tear-off and re-roof, 30-yr shingle',) vs ('Library annex re-roof',); `line_items[0].quantity` gold ('2',) vs not_stated; and 28 more
+- **ood-27**: `currency` gold ('USD',) vs not_stated; `subtotal` gold ('6420.00',) vs ('420.00',); `validity` gold ('P45D',) vs not_stated; `line_items[0].description` gold ('Tear-off and re-roof, 30-yr shingle',) vs ('Library annex re-roof',); `line_items[0].quantity` gold ('2',) vs not_stated; `line_items[0].unit` gold ('lot',) vs not_stated; and 27 more
 - **ood-28**: `quote_number` gold ('CHM-Q-56012',) vs ('56',); `currency` gold ('USD',) vs not_stated
-- **ood-29**: `quote_number` gold ('Q-2026-1187',) vs ('Q-2026-11',); `payment_terms` gold ('monthly in advance, net 15',) vs ('monthly in advance',)
+- **ood-29**: `quote_number` gold ('Q-2026-1187',) vs ('Q-2026-11',)
 - **ood-30**: `quote_number` gold ('RSF-EXP-0442',) vs not_stated; `currency` gold ('USD',) vs not_stated; `validity` gold ('P30D',) vs not_stated; `payment_terms` gold ('wire transfer in advance',) vs ('on',); `gst.treatment` gold not_charged vs not_stated; `line_items[2].description` gold <missing> vs ('Sales',); and 17 more
 
 </details>
@@ -207,7 +207,7 @@ Whole-document exact by locale:
 | Teacher: Claude Haiku (pilot run) | 156/157 (99.4%) | 1.000 | 5/5 (100.0%) | 3/5 (60.0%) | not measured |
 | Student: encoder tagger (v1 data) | 108/193 (56.0%) | 0.800 | 4/5 (80.0%) | 1/5 (20.0%) | 58 ms median |
 | Student: generative (v1 data) | 80/157 (51.0%) | 0.615 | 2/5 (40.0%) | 1/5 (20.0%) | 14.9 s median |
-| Student: encoder tagger (v2 data, live demo) | 126/193 (65.3%) | 0.800 | 4/5 (80.0%) | 2/5 (40.0%) | 49 ms median |
+| Student: encoder tagger (v2 data, live demo) | 127/193 (65.8%) | 0.800 | 4/5 (80.0%) | 2/5 (40.0%) | 49 ms median |
 | Student: generative (v2 data, live demo) | 152/157 (96.8%) | 0.882 | 3/5 (60.0%) | 1/5 (20.0%) | 12.8 s median |
 
 Whole-document exact by locale:
@@ -249,7 +249,7 @@ Whole-document exact by locale:
 
 - **seed-01**: `quote_number` gold ('KLH-Q-26-0417',) vs ('0142',); `total` gold ('470.15',) vs ('6.00',); `payment_terms` gold ('net 30 days',) vs not_stated; `discounts[0].description` gold ('5% project disount',) vs ('Less 5% project disount',)
 - **seed-03**: `supplier` gold ('Sri Kenanga Trading',) vs ('.',); `validity` gold not_stated vs ('P3D',); `line_items[0].description` gold ('Galvinised pipe 25mm x 6m',) vs ('pipe',); `line_items[0].quantity` gold ('40',) vs not_stated; `line_items[0].unit` gold ('length',) vs not_stated; `line_items[0].unit_price` gold ('38.50',) vs not_stated; and 28 more
-- **seed-05**: `payment_terms` gold ('the 20th of the month following, and you can take 2.5% off if paid within 7 days of invoice',) vs ('the 20th of the month following',); `line_items[0].description` gold ('H3.2 treated pine 90x45 in 4.8m lengths',) vs ('decking job',); `line_items[0].quantity` gold ('24',) vs not_stated; `line_items[0].unit` gold ('length',) vs not_stated; `line_items[0].unit_price` gold ('11.60',) vs not_stated; `line_items[0].line_total` gold ('278.40',) vs not_stated; and 28 more
+- **seed-05**: `line_items[0].description` gold ('H3.2 treated pine 90x45 in 4.8m lengths',) vs ('decking job',); `line_items[0].quantity` gold ('24',) vs not_stated; `line_items[0].unit` gold ('length',) vs not_stated; `line_items[0].unit_price` gold ('11.60',) vs not_stated; `line_items[0].line_total` gold ('278.40',) vs not_stated; `line_items[1].description` gold ('decking screws',) vs ('the deck',); and 27 more
 
 </details>
 
@@ -272,6 +272,6 @@ Scored 2026-11-10 by run [42787629414](https://github.com/Chi944/quote-distill/a
 - **The generative model breaks its output.** 21/30 outputs parse as JSON and 15/30 are schema-valid. When it does answer, it invents a value where the document has none in 11/156 cases (the tagger in 15/156).
 - **Seeds agree.** On the 5 hand-written seeds the teacher gets 156/157 fields (99.4%) and 3/5 documents, the tagger 1/5 and the generative model 1/5.
 
-**After retraining on generator v2.** The v2 students were scored the same way by runs [42958671532](https://github.com/Chi944/quote-distill/actions/runs/42958671532) (tagger) and [43562870507](https://github.com/Chi944/quote-distill/actions/runs/43562870507) (generative), so their latency comes from different runners. Each now gets 1/30 documents fully right. Per-field exact rises to 615/876 (70.2%) for the tagger and 570/780 (73.1%) for the generative model, and on the 5 seeds the generative model gets 152/157 fields. Payment terms is still the weakest field for both. Details are in [generator-v2.md](generator-v2.md#results).
+**After retraining on generator v2.** The v2 students were scored the same way by runs [42958671532](https://github.com/Chi944/quote-distill/actions/runs/42958671532) (tagger) and [43562870507](https://github.com/Chi944/quote-distill/actions/runs/43562870507) (generative), so their latency comes from different runners. Each now gets 1/30 documents fully right. Per-field exact rises to 619/876 (70.7%) for the tagger (615/876 before the payment-terms decoder fix of 2026-12-07) and 570/780 (73.1%) for the generative model, and on the 5 seeds the generative model gets 152/157 fields. Payment terms is still the weakest field for both. Details are in [generator-v2.md](generator-v2.md#results).
 
 The in-distribution scores measure how well the students copy the generator, not how well they read quotations. The way to improve them is to train on more varied synthetic layouts and wording ([generator-v2.md](generator-v2.md)), then score on this frozen set again. Don't add these 30 documents to training, or the check stops meaning anything.
