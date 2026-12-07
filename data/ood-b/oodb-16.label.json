@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "PUKEKO VET SUPPLIES",
+    "raw": "PUKEKO VET SUPPLIES"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "PVS-04417",
+    "raw": "PVS-04417"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-01",
+    "raw": "Tue, 01 Dec 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "NZD",
+    "raw": "New Zealand dollars"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Surgical drape pack",
+        "raw": "Surgical drape pack"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "9",
+        "raw": "9"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "pack",
+        "raw": "packs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "132.00",
+        "raw": "132.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1188.00",
+        "raw": "1,188.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Exam gloves, nitrile M",
+        "raw": "Exam gloves, nitrile M"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "9",
+        "raw": "9"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "box",
+        "raw": "boxes"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "46.80",
+        "raw": "46.80"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "421.20",
+        "raw": "421.20"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Freight, North Island",
+        "raw": "Freight, North Island"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "210.00",
+        "raw": "210.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "272.88",
+      "raw": "272.88"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "1819.20",
+    "raw": "1,819.20"
+  },
+  "total": {
+    "state": "stated",
+    "value": "2092.08",
+    "raw": "2,092.08"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P30D",
+    "raw": "open for 30 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "net 20 days",
+    "raw": "net 20 days"
+  }
+}

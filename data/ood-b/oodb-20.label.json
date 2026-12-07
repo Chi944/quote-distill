@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Medivance Healthcare (M) Sdn. Bhd.",
+    "raw": "Medivance Healthcare (M) Sdn. Bhd."
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "MVH/Q/26/1204",
+    "raw": "MVH/Q/26/1204"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-03",
+    "raw": "3 Dec 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "MYR",
+    "raw": "MYR"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Patient monitor, 5-parameter",
+        "raw": "Patient monitor, 5-parameter"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "8",
+        "raw": "8"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "units"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "1450.00",
+        "raw": "MYR 1,450.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "11600.00",
+        "raw": "11,600.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Spare SpO2 sensor",
+        "raw": "Spare SpO2 sensor"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "8",
+        "raw": "8"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "units"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "120.00",
+        "raw": "MYR 120.00"
+      },
+      "discount": {
+        "state": "stated",
+        "kind": "percent",
+        "raw": "5%",
+        "value": "5"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "912.00",
+        "raw": "912.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "12512.00",
+    "raw": "12,512.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P60D",
+    "raw": "valid for 60 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "50% with purchase order, 50% within 30 days of delivery",
+    "raw": "50% with purchase order, 50% within 30 days of delivery."
+  }
+}

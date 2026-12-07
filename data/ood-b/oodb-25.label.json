@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Clearpath POS, Inc.",
+    "raw": "Clearpath POS, Inc."
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "CP-SQ-20461",
+    "raw": "CP-SQ-20461"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-01",
+    "raw": "12/01/2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "USD",
+    "raw": "USD"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "POS terminal with stand",
+        "raw": "POS terminal with stand"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "12",
+        "raw": "12"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "349.00",
+        "raw": "$349.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "4188.00",
+        "raw": "$4,188.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Receipt printer",
+        "raw": "Receipt printer"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "12",
+        "raw": "12"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "49.00",
+        "raw": "$49.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "588.00",
+        "raw": "$588.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "4776.00",
+    "raw": "$4,776.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "4776.00",
+    "raw": "$4,776.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "2026-12-31",
+    "raw": "12/31/2026"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "due upon receipt",
+    "raw": "Due upon receipt."
+  }
+}

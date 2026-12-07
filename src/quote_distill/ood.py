@@ -1,14 +1,16 @@
 """The out-of-distribution check: the students on quotations the generator didn't write (docs/ood.md).
 
     python -m quote_distill.ood export --out runs/ood          # data/ood and data/seeds as JSONL for student/evaluate.py
-    python -m quote_distill.ood freeze                         # after the hand check: data/ood/MANIFEST.sha256
-    python -m quote_distill.ood verify                         # CI: fails on any change after the freeze
+    python -m quote_distill.ood freeze [--set ood-b]           # after the hand check: data/<set>/MANIFEST.sha256
+    python -m quote_distill.ood verify [--set ood-b]           # CI: fails on any change after the freeze
     python -m quote_distill.ood report --results results/ood   # docs/ood.md and the README's second table
     python -m quote_distill.ood report --results results/ood --retrained results/v2   # adds the v2 students' rows
 
-The 30 documents in data/ood are written by hand (data/ood/author.py). The 5 hand-written seeds are scored beside
-them, because they are the only other documents the generator didn't write and the teacher's pilot already answered
-them. The teacher can't be run on data/ood (the credits are gone), so its row covers the seeds only.
+The 30 documents in data/ood are written by hand (data/ood/author.py). Set B (data/ood-b) is 30 more,
+written on 2026-12-07 before any retraining aimed at payment terms; it is scored wherever its predictions exist.
+The 5 hand-written seeds are scored beside them, because they are the only other documents the generator didn't
+write and the teacher's pilot already answered them. The teacher can't be run on data/ood (the credits are
+gone), so its row covers the seeds only.
 """
 
 import argparse
@@ -22,6 +24,8 @@ from .splits import doc_hash
 
 ROOT = Path(__file__).resolve().parents[2]
 OOD_DIR = ROOT / "data" / "ood"
+OODB_DIR = ROOT / "data" / "ood-b"
+SETS = {"ood": OOD_DIR, "ood-b": OODB_DIR}
 SEEDS_DIR = ROOT / "data" / "seeds"
 OOD_DOC = ROOT / "docs" / "ood.md"
 README = ROOT / "README.md"
@@ -57,7 +61,9 @@ def load(folder: Path) -> list[dict]:
 def export(out: Path) -> list[Path]:
     out.mkdir(parents=True, exist_ok=True)
     written = []
-    for folder, name in ((OOD_DIR, "ood"), (SEEDS_DIR, "seeds")):
+    for folder, name in ((OOD_DIR, "ood"), (OODB_DIR, "ood-b"), (SEEDS_DIR, "seeds")):
+        if not (folder / "manifest.json").exists():
+            continue
         path = out / f"{name}.jsonl"
         path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in load(folder)), encoding="utf-8")
         written.append(path)
@@ -124,7 +130,8 @@ def section(title: str, gold: list[dict], systems: list[System]) -> tuple[list[s
 
 
 def systems_for(name: str, ids: list[str], results: Path, retrained: Path | None) -> list[System]:
-    """The rows for one set: teacher (seeds only), then the published students, then any retrained ones."""
+    """The rows for one set: teacher (seeds only), then the published students, then any retrained ones. On set B a
+    student without predictions there is left out rather than refused (it was written after some were scored)."""
     rows = []
     if name == "seeds":
         preds, _ = predictions(TEACHER_SEEDS, ids)
@@ -133,6 +140,8 @@ def systems_for(name: str, ids: list[str], results: Path, retrained: Path | None
     for suffix, folder, label in runs:
         for key in ("tagger", "generative"):
             path = folder / name / f"predictions-{key}.jsonl"
+            if name == "ood-b" and not path.exists():
+                continue
             preds, latency = predictions(path, ids)
             rows.append(System(key + suffix, NAMES[key] + label, path, preds, latency, ""))
     return rows
@@ -142,10 +151,15 @@ def report(results: Path, retrained: Path | None = None) -> list[str]:
     problems = verify()
     if problems:
         raise Refusal("data/ood isn't as frozen after the hand check: " + "; ".join(problems[:5]))
+    sets = [("ood", OOD_DIR, "Hand-written, out-of-distribution (30 documents)")]
+    if any((f / "ood-b").is_dir() for f in (results, retrained) if f):
+        if problems := verify(OODB_DIR):
+            raise Refusal("data/ood-b isn't as frozen after the hand check: " + "; ".join(problems[:5]))
+        sets.append(("ood-b", OODB_DIR, "Hand-written set B, written before retraining for payment terms (30 documents)"))
+    sets.append(("seeds", SEEDS_DIR, "Hand-written seeds (5 documents)"))
     out, readme = ["Every rate is numerator/denominator; a missing or unparseable output counts as wrong in every "
                    "field. Latency is onnxruntime on the scoring machine's CPU.", ""], []
-    for name, folder, title in (("ood", OOD_DIR, "Hand-written, out-of-distribution (30 documents)"),
-                                ("seeds", SEEDS_DIR, "Hand-written seeds (5 documents)")):
+    for name, folder, title in sets:
         gold = load(folder)
         ids = [g["id"] for g in gold]
         body, tab = section(title, gold, systems_for(name, ids, results, retrained))
@@ -162,8 +176,8 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("export").add_argument("--out", type=Path, required=True)
-    sub.add_parser("freeze")
-    sub.add_parser("verify")
+    for cmd in ("freeze", "verify"):
+        sub.add_parser(cmd).add_argument("--set", choices=sorted(SETS), default="ood")
     rep = sub.add_parser("report")
     rep.add_argument("--results", type=Path, required=True, help="the published students' predictions")
     rep.add_argument("--retrained", type=Path, help="optional: retrained students' predictions (same layout)")
@@ -172,11 +186,11 @@ def main(argv: list[str] | None = None) -> int:
         if args.cmd == "export":
             print("wrote", ", ".join(map(str, export(args.out))))
         elif args.cmd == "freeze":
-            freeze()
-            print("froze", OOD_DIR / "MANIFEST.sha256")
+            freeze(SETS[args.set])
+            print("froze", SETS[args.set] / "MANIFEST.sha256")
         elif args.cmd == "verify":
-            problems = verify()
-            print("\n".join(problems) or "data/ood is as frozen")
+            problems = verify(SETS[args.set])
+            print("\n".join(problems) or f"data/{args.set} is as frozen")
             return 1 if problems else 0
         else:
             print("wrote", ", ".join(report(args.results, args.retrained)))

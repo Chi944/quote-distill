@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Kinetic Rehab Equipment Pty Ltd",
+    "raw": "Kinetic Rehab Equipment Pty Ltd"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "KRE-P-2026-311",
+    "raw": "KRE-P-2026-311"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-02",
+    "raw": "2 December 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "AUD",
+    "raw": "AUD"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Treatment table, electric 3-section",
+        "raw": "Treatment table, electric 3-section"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "5",
+        "raw": "5"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "units"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "980.00",
+        "raw": "$980.00"
+      },
+      "discount": {
+        "state": "stated",
+        "kind": "percent",
+        "raw": "15%",
+        "value": "15"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "4165.00",
+        "raw": "$4,165.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Table covers, washable",
+        "raw": "Table covers, washable"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "5",
+        "raw": "5"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "units"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "140.00",
+        "raw": "$140.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "700.00",
+        "raw": "$700.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "486.50",
+      "raw": "$486.50"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "4865.00",
+    "raw": "$4,865.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "5351.50",
+    "raw": "$5,351.50"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P45D",
+    "raw": "Valid for 45 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "strictly 14 days; 2% may be deducted if settled within 7 days",
+    "raw": "strictly 14 days; 2% may be deducted if settled within 7 days."
+  }
+}

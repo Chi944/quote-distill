@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Southern Cross Office Supply",
+    "raw": "Southern Cross Office Supply"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "QTE-889021",
+    "raw": "QTE-889021"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-02",
+    "raw": "2 Dec 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "AUD",
+    "raw": "AUD"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Ergonomic mesh task chair (black)",
+        "raw": "Ergonomic mesh task chair (black)"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "1249.00",
+        "raw": "$1249.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "7494.00",
+        "raw": "$7494.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Adjustable monitor arm, dual",
+        "raw": "Adjustable monitor arm, dual"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "89.00",
+        "raw": "$89.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "534.00",
+        "raw": "$534.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "inclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "729.82",
+      "raw": "$729.82"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "8028.00",
+    "raw": "$8028.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P7D",
+    "raw": "expires in 7 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "pay by credit card or paypal at checkout",
+    "raw": "Pay by credit card or PayPal at checkout."
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Kōwhai Gardens & Landscapes",
+    "raw": "Kōwhai Gardens & Landscapes"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "KGL-6620",
+    "raw": "KGL-6620"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-01",
+    "raw": "1 December 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Native hedge planting — griselinia 1.5L",
+        "raw": "Native hedge planting — griselinia 1.5L"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "36",
+        "raw": "36"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "ea"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "48.50",
+        "raw": "$48.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1746.00",
+        "raw": "$1,746.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Bark mulch, bagged",
+        "raw": "Bark mulch, bagged"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "12",
+        "raw": "12"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "bag",
+        "raw": "bags"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "22.00",
+        "raw": "$22.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "264.00",
+        "raw": "$264.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Labour, planting and tidy-up",
+        "raw": "Labour, planting and tidy-up"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "lot",
+        "raw": "lot"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "350.00",
+        "raw": "$350.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "15",
+      "raw": "15%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "354.00",
+      "raw": "$354.00"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "2360.00",
+    "raw": "$2,360.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "2714.00",
+    "raw": "$2,714.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P30D",
+    "raw": "valid 30 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "payment on completion of the job",
+    "raw": "Payment on completion of the job."
+  }
+}

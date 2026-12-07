@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Lakeshore Data Consulting LLC",
+    "raw": "Lakeshore Data Consulting LLC"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "LDC-2026-58",
+    "raw": "LDC-2026-58"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-02",
+    "raw": "December 2, 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Data warehouse design sprint",
+        "raw": "Data warehouse design sprint"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "3",
+        "raw": "3"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "week",
+        "raw": "weeks"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "1875.00",
+        "raw": "$1,875.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "5625.00",
+        "raw": "$5,625.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Dashboard build (hourly)",
+        "raw": "Dashboard build (hourly)"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "40",
+        "raw": "40"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "hour",
+        "raw": "hours"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "32.50",
+        "raw": "$32.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1300.00",
+        "raw": "$1,300.00"
+      }
+    }
+  ],
+  "discounts": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Nonprofit discount (5%)",
+        "raw": "Nonprofit discount (5%)"
+      },
+      "kind": "percent",
+      "rate": {
+        "state": "stated",
+        "value": "5",
+        "raw": "5%"
+      },
+      "amount": {
+        "state": "stated",
+        "value": "346.25",
+        "raw": "$346.25"
+      }
+    }
+  ],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "6925.00",
+    "raw": "$6,925.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "6578.75",
+    "raw": "$6,578.75"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "2027-01-15",
+    "raw": "good through January 15, 2027"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "50% at kickoff, 50% on delivery, net 15",
+    "raw": "50% at kickoff, 50% on delivery, net 15."
+  }
+}

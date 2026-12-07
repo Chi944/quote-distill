@@ -1,0 +1,12 @@
+Clearpath POS, Inc.
+Sales Quote CP-SQ-20461
+Date: 12/01/2026      Expires: 12/31/2026
+
+Item                              Qty    Unit Price      Total
+POS terminal with stand            12      $349.00    $4,188.00
+Receipt printer                    12       $49.00      $588.00
+
+Subtotal: $4,776.00
+Total (USD, before any applicable sales tax): $4,776.00
+
+Terms: Due upon receipt.

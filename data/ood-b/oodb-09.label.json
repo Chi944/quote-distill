@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Gumleaf Arborists Pty Ltd",
+    "raw": "Gumleaf Arborists Pty Ltd"
+  },
+  "quote_number": {
+    "state": "not_stated"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-03",
+    "raw": "3 December 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Crew of two with climbing gear",
+        "raw": "Crew of two with climbing gear"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "14",
+        "raw": "14"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "hour",
+        "raw": "hours"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "165.00",
+        "raw": "$165.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "2310.00",
+        "raw": "$2,310.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Stump grinding and green waste removal",
+        "raw": "Stump grinding and green waste removal"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "720.00",
+        "raw": "$720.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "303.00",
+      "raw": "$303.00"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "3030.00",
+    "raw": "$3,030.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "3333.00",
+    "raw": "$3,333.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P60D",
+    "raw": "hold this price for 60 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "invoice is payable 7 days from the job date",
+    "raw": "Invoice is payable 7 days from the job date."
+  }
+}

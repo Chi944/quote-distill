@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Boundary Line Fencing",
+    "raw": "Boundary Line Fencing"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "BLF-1046",
+    "raw": "BLF-1046"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-01",
+    "raw": "01/12/2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Supply and install 1.8m Colorbond fence",
+        "raw": "Supply and install 1.8m Colorbond fence"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "85",
+        "raw": "85"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "m",
+        "raw": "lm"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "64.20",
+        "raw": "$64.20"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "5457.00",
+        "raw": "$5,457.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Plinth (sleeper) under fence",
+        "raw": "Plinth (sleeper) under fence"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "85",
+        "raw": "85"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "m",
+        "raw": "lm"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "12.50",
+        "raw": "$12.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1062.50",
+        "raw": "$1,062.50"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Removal and disposal of old paling fence",
+        "raw": "Removal and disposal of old paling fence"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "lot",
+        "raw": "lot"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "480.00",
+        "raw": "$480.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "699.95",
+      "raw": "$699.95"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "6999.50",
+    "raw": "$6,999.50"
+  },
+  "total": {
+    "state": "stated",
+    "value": "7699.45",
+    "raw": "$7,699.45"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P30D",
+    "raw": "holds for 30 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "payment due on completion, by bank transfer",
+    "raw": "Payment due on completion, by bank transfer."
+  }
+}

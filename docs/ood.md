@@ -26,6 +26,18 @@ The 5 hand-written seeds in [`data/seeds/`](../data/seeds/) are scored too. They
 |---|---|---|---|
 | 2026-11-10 | 30/30 | 0/30 | None |
 
+## Set B (written 2026-12-07)
+
+The payment-terms decoder fix of 2026-12-07 was found by reading the tagger's mistakes on the 30 documents above, and the next step (wider payment-term wording in the generator, then retraining) is aimed at the same weakness. So the first 30 are no longer a blind check for that work. Set B is 30 more quotations, written by hand the same day, before any retraining, in [`data/ood-b/author.py`](../data/ood-b/author.py): 6 per locale, new suppliers, goods and layouts (a chat transcript, a cart, a bid form, pipe-separated rows, a bilingual Malay heading, prose emails and texts), and payment terms in the many shapes real quotations use, with and without a label. All 30 pass the checks (`python -m quote_distill.checks data/ood-b`, run in CI), and their lines are held out of the students' training data like the first set's (0 of the 13,000 v2 documents share one).
+
+**It worked when** d has hand-checked all 30 and the result is recorded below, the set is frozen (`python -m quote_distill.ood freeze --set ood-b`, then verified in CI), and the current v2 students are scored on it before anything is retrained, as the baseline.
+
+| Date | Documents checked | Problems found | Corrections |
+|---|---|---|---|
+| | not yet checked | | |
+
+The same author (Claude, in this project) wrote both sets and the generator, so set B is a fresh check for the models, not for the author's habits. A set written by someone else would be a stronger test still.
+
 ## Running it
 
 The students run in GitHub Actions ([`.github/workflows/ood.yml`](../.github/workflows/ood.yml), started by hand): it downloads the published models from Hugging Face, runs [`student/evaluate.py`](../src/quote_distill/student/evaluate.py) on both sets on the runner's CPU, and pushes the predictions to a `results/ood-<run>` branch for a pull request. Then:

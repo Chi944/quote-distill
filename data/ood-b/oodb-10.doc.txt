@@ -1,0 +1,14 @@
+TIMBERTOWN TRADE CENTRE
+Trade Quote TQ-55219      Date: Fri, 04 Dec 2026      Account: BUILD-0442
+
+CODE      DESCRIPTION                          QTY   UOM    PRICE     EXT
+TT-9012   90x45 MGP10 pine, 2.4m              220   ea      4.15    913.00
+TT-3310   Plasterboard 10mm 2400x1200          30   sht    18.60    558.00
+TT-0007   Delivery to site (per drop)            4   ea     75.00    300.00
+
+                                    Goods total       1,771.00
+                                    Trade discount 3%   -53.13
+                                    GST 10%            171.79
+                                    Amount due       1,889.66
+
+Account terms: 30 days end of month. Prices firm for 14 days.

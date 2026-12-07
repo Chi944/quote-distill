@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "COPPERLINE ROOFING & SHEET METAL, INC.",
+    "raw": "COPPERLINE ROOFING & SHEET METAL, INC."
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "26-0419",
+    "raw": "26-0419"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-04",
+    "raw": "December 4, 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Base bid – tear-off and new TPO membrane (lump sum)",
+        "raw": "Base bid – tear-off and new TPO membrane (lump sum)"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "12500.00",
+        "raw": "$12,500.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Insulation upgrade to R-30 (lump sum)",
+        "raw": "Insulation upgrade to R-30 (lump sum)"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "3200.00",
+        "raw": "$3,200.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Sheet metal coping",
+        "raw": "Sheet metal coping"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "40",
+        "raw": "40"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "95.00",
+        "raw": "$95.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "3800.00",
+        "raw": "$3,800.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "19500.00",
+    "raw": "$19,500.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P45D",
+    "raw": "valid for 45 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "progress billing monthly; 5% retainage released at substantial completion",
+    "raw": "Progress billing monthly; 5% retainage released at substantial completion."
+  }
+}
