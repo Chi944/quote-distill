@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Petal & Stem Floral Design",
+    "raw": "Petal & Stem Floral Design"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "PS-1207",
+    "raw": "PS-1207"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-11-30",
+    "raw": "November 30, 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "centerpieces",
+        "raw": "centerpieces"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "18",
+        "raw": "18"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "87.50",
+        "raw": "$87.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1575.00",
+        "raw": "$1,575.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "arch installations",
+        "raw": "arch installations"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "2",
+        "raw": "2"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "415.00",
+        "raw": "$415.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "830.00",
+        "raw": "$830.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "2405.00",
+    "raw": "$2,405.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P30D",
+    "raw": "valid for 30 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "a 25% non-refundable retainer holds your date, with the remaining balance due two weeks before the wedding",
+    "raw": "A 25% non-refundable retainer holds your date, with the remaining balance due two weeks before the wedding."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Kaiyo Systems Pte. Ltd.",
+    "raw": "Kaiyo Systems Pte. Ltd."
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "Q-KS-26-4410",
+    "raw": "Q-KS-26-4410"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-01",
+    "raw": "Tue, 01 Dec 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "SGD",
+    "raw": "SGD"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "24-port PoE network switch",
+        "raw": "24-port PoE network switch"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "12",
+        "raw": "12"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "96.00",
+        "raw": "96.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1152.00",
+        "raw": "1,152.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Rack-mount UPS 3kVA",
+        "raw": "Rack-mount UPS 3kVA"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "3",
+        "raw": "3"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "455.00",
+        "raw": "455.00"
+      },
+      "discount": {
+        "state": "stated",
+        "kind": "percent",
+        "raw": "10%",
+        "value": "10"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1228.50",
+        "raw": "1,228.50"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "9",
+      "raw": "9%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "214.25",
+      "raw": "214.25"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "2380.50",
+    "raw": "2,380.50"
+  },
+  "total": {
+    "state": "stated",
+    "value": "2594.75",
+    "raw": "2,594.75"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P30D",
+    "raw": "valid 30 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "payment within 30 days of invoice date",
+    "raw": "Payment within 30 days of invoice date."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "BRIGHTSIDE ENERGY",
+    "raw": "BRIGHTSIDE ENERGY"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "BE-Q-0876",
+    "raw": "BE-Q-0876"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-11-30",
+    "raw": "30/11/2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "10kWh home battery modules",
+        "raw": "10kWh home battery modules"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "2",
+        "raw": "2"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "2450.00",
+        "raw": "$2,450.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "4900.00",
+        "raw": "$4,900.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "installation labour",
+        "raw": "installation labour"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "16",
+        "raw": "16"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "hour",
+        "raw": "hours"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "58.75",
+        "raw": "$58.75"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "940.00",
+        "raw": "$940.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "584.00",
+      "raw": "$584.00"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "5840.00",
+    "raw": "$5,840.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "6424.00",
+    "raw": "$6,424.00"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "a $500 deposit secures your install date, with the balance due on commissioning",
+    "raw": "A $500 deposit secures your install date, with the balance due on commissioning."
+  }
+}

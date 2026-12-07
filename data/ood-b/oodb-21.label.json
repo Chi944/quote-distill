@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Lensa Studio Photography",
+    "raw": "Lensa Studio Photography"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "LS-0921",
+    "raw": "LS-0921"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-11-30",
+    "raw": "30 Nov 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "MYR",
+    "raw": "RM"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Photographer, full-day coverage",
+        "raw": "Photographer, full-day coverage"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "30",
+        "raw": "30"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "hour",
+        "raw": "hours"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "68.00",
+        "raw": "RM68.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "2040.00",
+        "raw": "RM2,040.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Photo albums, 30 pages",
+        "raw": "Photo albums, 30 pages"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "2",
+        "raw": "2"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "set",
+        "raw": "sets"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "540.00",
+        "raw": "RM540.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1080.00",
+        "raw": "RM1,080.00"
+      }
+    }
+  ],
+  "discounts": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Year-end promo",
+        "raw": "Year-end promo"
+      },
+      "kind": "amount",
+      "rate": {
+        "state": "not_stated"
+      },
+      "amount": {
+        "state": "stated",
+        "value": "200.00",
+        "raw": "RM200.00"
+      }
+    }
+  ],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "3120.00",
+    "raw": "RM3,120.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "2920.00",
+    "raw": "RM2,920.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P14D",
+    "raw": "valid for 14 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "deposit rm500 to book the date; balance on the event day",
+    "raw": "Deposit RM500 to book the date; balance on the event day."
+  }
+}

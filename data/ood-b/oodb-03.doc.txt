@@ -1,0 +1,14 @@
+Kaiyo Systems Pte. Ltd.  |  www.kaiyo-sys.example
+QUOTE  Q-KS-26-4410
+Date: Tue, 01 Dec 2026
+Attn: Procurement, Harbourline Logistics
+
+#  Part                                  Qty   Unit price   Disc.   Amount (SGD)
+1  24-port PoE network switch             12      96.00        -      1,152.00
+2  Rack-mount UPS 3kVA                     3     455.00      10%      1,228.50
+
+                                              Subtotal      2,380.50
+                                              GST 9%          214.25
+                                              Total SGD     2,594.75
+
+Remarks: Lead time 2 weeks. Quotation valid 30 days. Payment within 30 days of invoice date. Prices exclude onsite configuration.

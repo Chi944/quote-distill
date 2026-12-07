@@ -40,6 +40,8 @@ jobs:
         run: |
           python -m quote_distill.checks data/ood
           python -m quote_distill.ood verify
+          python -m quote_distill.checks data/ood-b
+          python -m quote_distill.ood verify --set ood-b
       - name: Download the students
         env:
           FOLDER: ${{ inputs.folder }}
@@ -62,7 +64,7 @@ jobs:
       - run: python -m quote_distill.ood export --out runs/ood
       - name: Score
         run: |
-          for set in ood seeds; do
+          for set in ood ood-b seeds; do
             python -m quote_distill.student.evaluate --docs runs/ood/$set.jsonl \
               $STUDENTS --out "$RESULTS/$set"
           done

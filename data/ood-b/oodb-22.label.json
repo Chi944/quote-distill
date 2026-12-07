@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Jahitan Kemas Enterprise",
+    "raw": "Jahitan Kemas Enterprise"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "JK/112/26",
+    "raw": "JK/112/26"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-04",
+    "raw": "4/12/2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "MYR",
+    "raw": "RM"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Baju korporat (corporate shirt), embroidered logo",
+        "raw": "Baju korporat (corporate shirt), embroidered logo"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "120",
+        "raw": "120"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "14.50",
+        "raw": "RM14.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1740.00",
+        "raw": "RM1,740.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Apron with pocket",
+        "raw": "Apron with pocket"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "95.00",
+        "raw": "RM95.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "570.00",
+        "raw": "RM570.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "2310.00",
+    "raw": "RM2,310.00"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "bayaran tunai semasa penghantaran (cash upon delivery)",
+    "raw": "Bayaran tunai semasa penghantaran (cash upon delivery)."
+  }
+}

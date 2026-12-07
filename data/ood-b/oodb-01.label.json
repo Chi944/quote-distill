@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Brightwave Aircon Services",
+    "raw": "Brightwave Aircon Services"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "BWA-2212",
+    "raw": "BWA-2212"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-02",
+    "raw": "2/12/2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Supply & install 2.5hp wall-mounted unit",
+        "raw": "Supply & install 2.5hp wall-mounted unit"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "2",
+        "raw": "2"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "set",
+        "raw": "sets"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "1180.00",
+        "raw": "$1,180.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "2360.00",
+        "raw": "$2,360.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Chemical wash",
+        "raw": "Chemical wash"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "units"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "42.50",
+        "raw": "$42.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "255.00",
+        "raw": "$255.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Copper piping and trunking",
+        "raw": "Copper piping and trunking"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "lot",
+        "raw": "lot"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "260.00",
+        "raw": "$260.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "260.00",
+        "raw": "$260.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "9",
+      "raw": "9%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "258.75",
+      "raw": "$258.75"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "2875.00",
+    "raw": "$2,875.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "3133.75",
+    "raw": "$3,133.75"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P14D",
+    "raw": "good for 14 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "pay by paynow after installation",
+    "raw": "Pay by PayNow after installation"
+  }
+}

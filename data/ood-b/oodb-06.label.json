@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "STAGEPOINT EVENTS PTE LTD",
+    "raw": "STAGEPOINT EVENTS PTE LTD"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "SPE-H-7731",
+    "raw": "SPE-H-7731"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-11-30",
+    "raw": "30 Nov 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "SGD",
+    "raw": "S$"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "LED video wall 3x2m",
+        "raw": "LED video wall 3x2m"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "3",
+        "raw": "3"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "640.00",
+        "raw": "640.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1920.00",
+        "raw": "1,920.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Wireless handheld mic",
+        "raw": "Wireless handheld mic"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "24",
+        "raw": "24"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "38.00",
+        "raw": "38.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "912.00",
+        "raw": "912.00"
+      }
+    }
+  ],
+  "discounts": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Goodwill discount",
+        "raw": "Goodwill discount"
+      },
+      "kind": "amount",
+      "rate": {
+        "state": "not_stated"
+      },
+      "amount": {
+        "state": "stated",
+        "value": "120.00",
+        "raw": "120.00"
+      }
+    }
+  ],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "9",
+      "raw": "9%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "244.08",
+      "raw": "244.08"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "2832.00",
+    "raw": "2,832.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "2956.08",
+    "raw": "2,956.08"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P10D",
+    "raw": "Valid 10 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "full payment 3 days before the event",
+    "raw": "Full payment 3 days before the event."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Flat White Roasters",
+    "raw": "Flat White Roasters"
+  },
+  "quote_number": {
+    "state": "not_stated"
+  },
+  "date": {
+    "state": "not_stated"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "1kg house blend beans",
+        "raw": "1kg house blend beans"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "25",
+        "raw": "25"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "19.95",
+        "raw": "$19.95"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "498.75",
+        "raw": "$498.75"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "1L oat milk",
+        "raw": "1L oat milk"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "25",
+        "raw": "25"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "7.40",
+        "raw": "$7.40"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "185.00",
+        "raw": "$185.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "inclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "89.18",
+      "raw": "$89.18"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "683.75",
+    "raw": "$683.75"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "pay by the 20th",
+    "raw": "pay by the 20th"
+  }
+}

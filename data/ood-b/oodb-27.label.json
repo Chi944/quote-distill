@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Bluebird Print & Ship",
+    "raw": "Bluebird Print & Ship"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "BPS-3310",
+    "raw": "BPS-3310"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-01",
+    "raw": "Dec 1, 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Flyers, 8.5x11 gloss, 4/4",
+        "raw": "Flyers, 8.5x11 gloss, 4/4"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "250",
+        "raw": "250"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "1.89",
+        "raw": "1.89"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "472.50",
+        "raw": "472.50"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Envelopes, #10 printed",
+        "raw": "Envelopes, #10 printed"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "250",
+        "raw": "250"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "0.62",
+        "raw": "0.62"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "155.00",
+        "raw": "155.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Rush fee",
+        "raw": "Rush fee"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "125.00",
+        "raw": "125.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "125.00",
+        "raw": "125.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "752.50",
+    "raw": "$752.50"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "payment required in full before printing",
+    "raw": "Payment required in full before printing."
+  }
+}

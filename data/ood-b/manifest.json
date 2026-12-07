@@ -1,0 +1,306 @@
+{
+  "description": "Out-of-distribution set B: 30 more quotations written by hand on 2026-12-07, before any retraining aimed at payment terms (docs/ood.md). All suppliers, people, addresses and prices are fictional. Never used for training or prompt tuning.",
+  "seeds": [
+    {
+      "id": "oodb-01",
+      "layout": "WhatsApp-style chat transcript",
+      "hard_cases": [
+        "prices spread over several messages",
+        "terms in a chat line"
+      ],
+      "locale": "SG",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-02",
+      "layout": "menu-style catering quote with a loyalty discount",
+      "hard_cases": [
+        "per-head prices",
+        "discount named as a loyalty rebate"
+      ],
+      "locale": "SG",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-03",
+      "layout": "IT hardware quote with a line discount and remarks block",
+      "hard_cases": [
+        "discount inside a row",
+        "remarks paragraph holds validity and terms"
+      ],
+      "locale": "SG",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-04",
+      "layout": "renovation package with GST included",
+      "hard_cases": [
+        "GST-inclusive prices",
+        "GST shown only as 'includes'"
+      ],
+      "locale": "SG",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-05",
+      "layout": "printing order form with quantity breaks",
+      "hard_cases": [
+        "form with filled-in blanks",
+        "no payment terms printed"
+      ],
+      "locale": "SG",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-06",
+      "layout": "event equipment hire with a fixed goodwill discount",
+      "hard_cases": [
+        "discount as a fixed amount",
+        "terms and validity on one line"
+      ],
+      "locale": "SG",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-07",
+      "layout": "fencing contractor quote, metres and a site visit",
+      "hard_cases": [
+        "linear metres",
+        "terms written as a sentence beside validity"
+      ],
+      "locale": "AU",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-08",
+      "layout": "online store quote, prices include GST",
+      "hard_cases": [
+        "prices inc. GST",
+        "cart-style list"
+      ],
+      "locale": "AU",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-09",
+      "layout": "tree surgeon email, hours and a skip bin",
+      "hard_cases": [
+        "hourly rate",
+        "no quote number"
+      ],
+      "locale": "AU",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-10",
+      "layout": "hardware trade counter quote with account discount",
+      "hard_cases": [
+        "trade discount percentage",
+        "terms in a footer with account code"
+      ],
+      "locale": "AU",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-11",
+      "layout": "physio clinic equipment quote with a line discount",
+      "hard_cases": [
+        "percentage off one row",
+        "terms with an early-payment condition"
+      ],
+      "locale": "AU",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-12",
+      "layout": "solar battery quote with a rebate note and no validity",
+      "hard_cases": [
+        "no validity printed",
+        "rebate mentioned but not deducted"
+      ],
+      "locale": "AU",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-13",
+      "layout": "landscaping quote with plants in rows",
+      "hard_cases": [
+        "plants as items",
+        "terms preceded by 'Payment'"
+      ],
+      "locale": "NZ",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-14",
+      "layout": "boat cover quote, single item, GST inclusive",
+      "hard_cases": [
+        "one line only",
+        "inclusive GST stated after the total"
+      ],
+      "locale": "NZ",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-15",
+      "layout": "school uniform order with a bulk discount",
+      "hard_cases": [
+        "bulk discount percentage",
+        "no validity"
+      ],
+      "locale": "NZ",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-16",
+      "layout": "vet clinic supplies with a supplier code column",
+      "hard_cases": [
+        "code column first",
+        "terms in brackets"
+      ],
+      "locale": "NZ",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-17",
+      "layout": "builder's fixed-price quote with stages",
+      "hard_cases": [
+        "lump sums",
+        "staged payments as terms"
+      ],
+      "locale": "NZ",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-18",
+      "layout": "café supplies text message, GST inclusive, no date",
+      "hard_cases": [
+        "no date",
+        "no quote number",
+        "inclusive GST"
+      ],
+      "locale": "NZ",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-19",
+      "layout": "packaging supplier quote, ringgit, no tax line",
+      "hard_cases": [
+        "bilingual heading",
+        "terms as 'Tempoh bayaran'"
+      ],
+      "locale": "MY",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-20",
+      "layout": "medical equipment quote with a line discount",
+      "hard_cases": [
+        "discount inside a row",
+        "LC payment"
+      ],
+      "locale": "MY",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-21",
+      "layout": "event photography package with a fixed discount",
+      "hard_cases": [
+        "fixed discount",
+        "terms start with 'Deposit'"
+      ],
+      "locale": "MY",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-22",
+      "layout": "uniform tailor quote, plain list, no validity",
+      "hard_cases": [
+        "no validity",
+        "terms as cash on delivery wording"
+      ],
+      "locale": "MY",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-23",
+      "layout": "machinery service contract quote",
+      "hard_cases": [
+        "lump sum plus quarterly visits",
+        "terms 'net 45'"
+      ],
+      "locale": "MY",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-24",
+      "layout": "food supplier quote by kilogram with terms beside validity",
+      "hard_cases": [
+        "kg units",
+        "validity and terms in one sentence"
+      ],
+      "locale": "MY",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-25",
+      "layout": "SaaS hardware bundle quote, sales tax excluded",
+      "hard_cases": [
+        "tax excluded note",
+        "terms 'Due upon receipt'"
+      ],
+      "locale": "US",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-26",
+      "layout": "consulting proposal with a nonprofit discount",
+      "hard_cases": [
+        "discount for nonprofits",
+        "milestone billing terms"
+      ],
+      "locale": "US",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-27",
+      "layout": "print shop quote with columns separated by pipes",
+      "hard_cases": [
+        "pipe-separated rows",
+        "no validity"
+      ],
+      "locale": "US",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-28",
+      "layout": "HVAC equipment quote with a per-unit instant rebate",
+      "hard_cases": [
+        "fixed discount in a row",
+        "terms 'Net 30, subject to credit approval'"
+      ],
+      "locale": "US",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-29",
+      "layout": "wedding florist quote in prose",
+      "hard_cases": [
+        "prices in sentences",
+        "deposit terms"
+      ],
+      "locale": "US",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodb-30",
+      "layout": "construction bid with alternates excluded",
+      "hard_cases": [
+        "bid form",
+        "retainage in terms"
+      ],
+      "locale": "US",
+      "expected_check_failures": []
+    }
+  ]
+}

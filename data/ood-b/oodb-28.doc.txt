@@ -1,0 +1,11 @@
+SUMMIT MECHANICAL SUPPLY CO.
+Quotation SMS-Q-90314                         Date: Thu, 03 Dec 2026
+Ship-to: Granite Ridge Apartments, Bldg C
+
+Line  Item                                   Qty  Unit          Price      Adj.      Extended
+1     Rooftop unit, 5-ton, gas/electric        6  ea         2,240.00   -150.00    13,290.00
+2     Roof curb adapter                        6  ea           310.00               1,860.00
+
+Total quote                                                             US$15,150.00
+
+Quote valid 30 days. Freight included. Terms: Net 30, subject to credit approval.

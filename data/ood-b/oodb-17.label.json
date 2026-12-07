@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Ironsand Builders Ltd",
+    "raw": "Ironsand Builders Ltd"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "IB-FP-0332",
+    "raw": "IB-FP-0332"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-04",
+    "raw": "4 December 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Stage 1 – Deck framing and decking (lump sum)",
+        "raw": "Stage 1 – Deck framing and decking (lump sum)"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "5400.00",
+        "raw": "5,400.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Stage 2 – Pergola with polycarbonate roof (lump sum)",
+        "raw": "Stage 2 – Pergola with polycarbonate roof (lump sum)"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1250.00",
+        "raw": "1,250.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Balustrade glass panels",
+        "raw": "Balustrade glass panels"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "3",
+        "raw": "3"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "180.00",
+        "raw": "180.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "540.00",
+        "raw": "540.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "1078.50",
+      "raw": "1,078.50"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "7190.00",
+    "raw": "7,190.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "8268.50",
+    "raw": "8,268.50"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "2027-01-31",
+    "raw": "fixed until 31 January 2027"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "10% deposit, then each stage invoiced on completion, due within 5 working days",
+    "raw": "10% deposit, then each stage invoiced on completion, due within 5 working days."
+  }
+}

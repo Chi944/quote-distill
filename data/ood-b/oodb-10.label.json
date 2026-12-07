@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "TIMBERTOWN TRADE CENTRE",
+    "raw": "TIMBERTOWN TRADE CENTRE"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "TQ-55219",
+    "raw": "TQ-55219"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-04",
+    "raw": "Fri, 04 Dec 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "90x45 MGP10 pine, 2.4m",
+        "raw": "90x45 MGP10 pine, 2.4m"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "220",
+        "raw": "220"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "ea"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "4.15",
+        "raw": "4.15"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "913.00",
+        "raw": "913.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Plasterboard 10mm 2400x1200",
+        "raw": "Plasterboard 10mm 2400x1200"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "30",
+        "raw": "30"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "sheet",
+        "raw": "sht"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "18.60",
+        "raw": "18.60"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "558.00",
+        "raw": "558.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Delivery to site (per drop)",
+        "raw": "Delivery to site (per drop)"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "4",
+        "raw": "4"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "ea"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "75.00",
+        "raw": "75.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "300.00",
+        "raw": "300.00"
+      }
+    }
+  ],
+  "discounts": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Trade discount 3%",
+        "raw": "Trade discount 3%"
+      },
+      "kind": "percent",
+      "rate": {
+        "state": "stated",
+        "value": "3",
+        "raw": "3%"
+      },
+      "amount": {
+        "state": "stated",
+        "value": "53.13",
+        "raw": "53.13"
+      }
+    }
+  ],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "10",
+      "raw": "10%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "171.79",
+      "raw": "171.79"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "1771.00",
+    "raw": "1,771.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "1889.66",
+    "raw": "1,889.66"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P14D",
+    "raw": "firm for 14 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "30 days end of month",
+    "raw": "30 days end of month"
+  }
+}

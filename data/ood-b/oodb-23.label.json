@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "TEKNO HIDRAULIK SDN BHD",
+    "raw": "TEKNO HIDRAULIK SDN BHD"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "TH-SCP-0451",
+    "raw": "TH-SCP-0451"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-02",
+    "raw": "Wed, 02 Dec 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "MYR",
+    "raw": "Ringgit"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Annual overhaul of hydraulic press line (lump sum)",
+        "raw": "Annual overhaul of hydraulic press line (lump sum)"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "8800.00",
+        "raw": "8,800.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Quarterly inspection visits",
+        "raw": "Quarterly inspection visits"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "4",
+        "raw": "4"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "650.00",
+        "raw": "650.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "2600.00",
+        "raw": "2,600.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "11400.00",
+    "raw": "11,400.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "2027-01-15",
+    "raw": "valid until 15/01/2027"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "net 45 days from invoice",
+    "raw": "net 45 days from invoice."
+  }
+}

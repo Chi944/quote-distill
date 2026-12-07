@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "SPICE ROUTE KITCHEN LLP",
+    "raw": "SPICE ROUTE KITCHEN LLP"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "SRK-C-0917",
+    "raw": "SRK-C-0917"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-01",
+    "raw": "01 Dec 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "SGD",
+    "raw": "S$"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Buffet set B (min. 40 pax)",
+        "raw": "Buffet set B (min. 40 pax)"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "40",
+        "raw": "40"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "18.90",
+        "raw": "S$18.90"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "756.00",
+        "raw": "S$756.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Bottled drinks",
+        "raw": "Bottled drinks"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "40",
+        "raw": "40"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "3.20",
+        "raw": "S$3.20"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "128.00",
+        "raw": "S$128.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Delivery, setup and collection",
+        "raw": "Delivery, setup and collection"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "lot",
+        "raw": "lot"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "150.00",
+        "raw": "S$150.00"
+      }
+    }
+  ],
+  "discounts": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Returning-client rebate 5%",
+        "raw": "Returning-client rebate 5%"
+      },
+      "kind": "percent",
+      "rate": {
+        "state": "stated",
+        "value": "5",
+        "raw": "5%"
+      },
+      "amount": {
+        "state": "stated",
+        "value": "51.70",
+        "raw": "S$51.70"
+      }
+    }
+  ],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "9",
+      "raw": "9%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "88.41",
+      "raw": "S$88.41"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "1034.00",
+    "raw": "S$1,034.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "1070.71",
+    "raw": "S$1,070.71"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "30% deposit to confirm, remainder on the event day",
+    "raw": "30% deposit to confirm, remainder on the event day."
+  }
+}

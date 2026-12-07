@@ -1,0 +1,16 @@
+Lakeshore Data Consulting LLC
+PROPOSAL #LDC-2026-58
+December 2, 2026
+
+Prepared for: Riverside Food Bank
+
+Services
+  Data warehouse design sprint           3 weeks   $1,875.00/week    $5,625.00
+  Dashboard build (hourly)              40 hours      $32.50/hour     $1,300.00
+
+  Subtotal                                                           $6,925.00
+  Nonprofit discount (5%)                                             ($346.25)
+  Proposal total                                                     $6,578.75
+
+This proposal is good through January 15, 2027.
+Billing: 50% at kickoff, 50% on delivery, net 15.

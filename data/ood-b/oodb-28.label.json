@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "SUMMIT MECHANICAL SUPPLY CO.",
+    "raw": "SUMMIT MECHANICAL SUPPLY CO."
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "SMS-Q-90314",
+    "raw": "SMS-Q-90314"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-03",
+    "raw": "Thu, 03 Dec 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "USD",
+    "raw": "US$"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Rooftop unit, 5-ton, gas/electric",
+        "raw": "Rooftop unit, 5-ton, gas/electric"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "ea"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "2240.00",
+        "raw": "2,240.00"
+      },
+      "discount": {
+        "state": "stated",
+        "kind": "amount",
+        "raw": "150.00",
+        "value": "150.00"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "13290.00",
+        "raw": "13,290.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Roof curb adapter",
+        "raw": "Roof curb adapter"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "ea"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "310.00",
+        "raw": "310.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1860.00",
+        "raw": "1,860.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "15150.00",
+    "raw": "15,150.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P30D",
+    "raw": "valid 30 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "net 30, subject to credit approval",
+    "raw": "Net 30, subject to credit approval."
+  }
+}
