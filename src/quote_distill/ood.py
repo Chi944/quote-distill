@@ -4,6 +4,7 @@
     python -m quote_distill.ood freeze                         # after the hand check: data/ood/MANIFEST.sha256
     python -m quote_distill.ood verify                         # CI: fails on any change after the freeze
     python -m quote_distill.ood report --results results/ood   # docs/ood.md and the README's second table
+    python -m quote_distill.ood report --results results/ood --retrained results/v2   # adds the v2 students' rows
 
 The 30 documents in data/ood are written by hand (data/ood/author.py). The 5 hand-written seeds are scored beside
 them, because they are the only other documents the generator didn't write and the teacher's pilot already answered
@@ -28,6 +29,9 @@ TEACHER_SEEDS = ROOT / "results" / "teacher" / "pilot-session-haiku-1" / "predic
 OOD_START, OOD_END = "<!-- ood:start -->", "<!-- ood:end -->"
 NAMES = {"teacher": "Teacher: Claude Haiku (pilot run)", "tagger": "Student: encoder tagger",
          "generative": "Student: generative"}
+# With --retrained, the published (v1-data) students and the retrained (v2-data, live demo) students sit side by side.
+RETRAINED = " (v2 data, live demo)"
+PUBLISHED = " (v1 data)"
 
 
 class Refusal(Exception):
@@ -119,7 +123,22 @@ def section(title: str, gold: list[dict], systems: list[System]) -> tuple[list[s
     return body, table(systems, reports)
 
 
-def report(results: Path) -> list[str]:
+def systems_for(name: str, ids: list[str], results: Path, retrained: Path | None) -> list[System]:
+    """The rows for one set: teacher (seeds only), then the published students, then any retrained ones."""
+    rows = []
+    if name == "seeds":
+        preds, _ = predictions(TEACHER_SEEDS, ids)
+        rows.append(System("teacher", NAMES["teacher"], TEACHER_SEEDS, preds, [], ""))
+    runs = [("", results, PUBLISHED if retrained else "")] + ([("-v2", retrained, RETRAINED)] if retrained else [])
+    for suffix, folder, label in runs:
+        for key in ("tagger", "generative"):
+            path = folder / name / f"predictions-{key}.jsonl"
+            preds, latency = predictions(path, ids)
+            rows.append(System(key + suffix, NAMES[key] + label, path, preds, latency, ""))
+    return rows
+
+
+def report(results: Path, retrained: Path | None = None) -> list[str]:
     problems = verify()
     if problems:
         raise Refusal("data/ood isn't as frozen after the hand check: " + "; ".join(problems[:5]))
@@ -129,14 +148,7 @@ def report(results: Path) -> list[str]:
                                 ("seeds", SEEDS_DIR, "Hand-written seeds (5 documents)")):
         gold = load(folder)
         ids = [g["id"] for g in gold]
-        systems = []
-        for key in ("teacher", "tagger", "generative"):
-            path = TEACHER_SEEDS if key == "teacher" else results / name / f"predictions-{key}.jsonl"
-            if key == "teacher" and name != "seeds":
-                continue
-            preds, latency = predictions(path, ids)
-            systems.append(System(key, NAMES[key], path, preds, latency if key != "teacher" else [], ""))
-        body, tab = section(title, gold, systems)
+        body, tab = section(title, gold, systems_for(name, ids, results, retrained))
         out += body
         readme += [f"**{title}**", "", *tab, ""]
     OOD_DOC.write_text(replace_between(OOD_DOC.read_text(encoding="utf-8"), "\n".join(out).rstrip() + "\n"),
@@ -152,7 +164,9 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("export").add_argument("--out", type=Path, required=True)
     sub.add_parser("freeze")
     sub.add_parser("verify")
-    sub.add_parser("report").add_argument("--results", type=Path, required=True)
+    rep = sub.add_parser("report")
+    rep.add_argument("--results", type=Path, required=True, help="the published students' predictions")
+    rep.add_argument("--retrained", type=Path, help="optional: retrained students' predictions (same layout)")
     args = ap.parse_args(argv)
     try:
         if args.cmd == "export":
@@ -165,7 +179,7 @@ def main(argv: list[str] | None = None) -> int:
             print("\n".join(problems) or "data/ood is as frozen")
             return 1 if problems else 0
         else:
-            print("wrote", ", ".join(report(args.results)))
+            print("wrote", ", ".join(report(args.results, args.retrained)))
     except Refusal as e:
         print(f"refusing: {e}")
         return 1
