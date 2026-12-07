@@ -67,3 +67,13 @@ def test_markers_appear_once_in_readme_and_doc():
     for path in (ood.README, ood.OOD_DOC):
         text = path.read_text(encoding="utf-8")
         assert text.count(ood.OOD_START) == 1 and text.count(ood.OOD_END) == 1
+
+
+def test_retrained_rows_follow_the_published_ones():
+    ids = [r["id"] for r in ood.load(ood.OOD_DIR)]
+    rows = ood.systems_for("ood", ids, ood.ROOT / "results" / "ood", ood.ROOT / "results" / "v2")
+    assert [s.key for s in rows] == ["tagger", "generative", "tagger-v2", "generative-v2"]
+    assert rows[0].name.endswith(ood.PUBLISHED) and rows[2].name.endswith(ood.RETRAINED)
+    seeds = [r["id"] for r in ood.load(ood.SEEDS_DIR)]
+    plain = ood.systems_for("seeds", seeds, ood.ROOT / "results" / "ood", None)
+    assert [s.key for s in plain] == ["teacher", "tagger", "generative"] and plain[1].name == ood.NAMES["tagger"]
