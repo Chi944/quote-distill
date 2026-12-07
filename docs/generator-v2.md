@@ -44,13 +44,15 @@ Trained on the v2 data on an RTX 3050 (8 min 41 s). On the v2 validation set the
 | Set | Measure | Published tagger (v1 data) | Retrained tagger (v2 data) |
 |---|---|---|---|
 | Hand-written, out-of-distribution (30) | Whole document exact | 0/30 (0.0%) | 1/30 (3.3%) |
-| | Per-field exact | 565/888 (63.6%) | 615/876 (70.2%) |
-| | Document fields exact | 240/330 (72.7%) | 244/330 (73.9%) |
+| | Per-field exact | 565/888 (63.6%) | 619/876 (70.7%) |
+| | Document fields exact | 240/330 (72.7%) | 248/330 (75.2%) |
 | | Line-item F1 | 0.452 | 0.675 |
 | | Arithmetic agrees with gold | 22/30 (73.3%) | 24/30 (80.0%) |
 | Hand-written seeds (5) | Whole document exact | 1/5 (20.0%) | 2/5 (40.0%) |
-| | Per-field exact | 108/193 (56.0%) | 126/193 (65.3%) |
+| | Per-field exact | 108/193 (56.0%) | 127/193 (65.8%) |
 | Frozen test set (300) | Whole document exact | 299/300 (99.7%) | 300/300 (100.0%) |
+
+The retrained column includes the payment-terms decoder fix of 2026-12-07 (below); before it, the three changed cells were 615/876, 244/330 and 126/193. The published tagger's column is decoded without the fix.
 
 Per-field exact counts line-item fields by position, so its denominator moves with the number of lines a model predicts (888 against 876).
 
@@ -59,6 +61,19 @@ Per-field exact counts line-item fields by position, so its denominator moves wi
 By the rule above this is better on the frozen 30 with no loss on the test set, so the v2 tagger qualifies to replace the published one. The gain is small; the demo was switched to it on 2026-11-15 together with the generative student.
 
 The int8 file scored 68/1000 on the v2 validation set and was not uploaded, as with v1.
+
+#### Payment terms: a decoder fix (2026-12-07)
+
+Payment terms was the tagger's weakest field on the 30 (4/30). Reading its per-token tags showed why: it often finds the right words but other tags cut into the sentence, so one payment term comes out in pieces ("Cash or" | "cheque upon delivery", with a stray tag between), and the decoder kept only the first piece. The decoder now joins the pieces of a payment term that sit on one line, from the first piece's start to the last's end ([`student/decode.py`](../src/quote_distill/student/decode.py) and its TypeScript port, so the demo does the same). The model is unchanged: the predictions in `results/v2/` were re-decoded from the same `model.onnx` (sha256 `faadb4c4…`), and only the payment-terms field changed.
+
+| Set | Payment terms exact, before | After | Whole document exact |
+|---|---|---|---|
+| Hand-written, out-of-distribution (30) | 4/30 | 8/30 | 1/30, unchanged |
+| Hand-written seeds (5) | 3/5 | 4/5 | 2/5, unchanged |
+| Frozen test set (300) | 300/300 | 300/300 | 300/300, unchanged |
+| v2 validation set (1,000) | 1000/1000 | 1000/1000 | 998/1000, unchanged |
+
+**Read the gain with care.** The fix was found by looking at the tagger's mistakes on the 30 hand-written documents, so that set is no longer a fully blind check for this change. The rule is general (it doesn't mention any wording), it leaves the in-distribution sets unchanged, and the 5 seeds, which weren't looked at, also gained one. The other payment-term errors need training data, not decoding: the tagger misses terms written as sentences beside the validity ("Valid 7 days. Payment 14 days.") and terms that start with the word Payment ("Payment in advance"). The generative student isn't affected; it writes its own JSON.
 
 ### Generative student (retrained 2026-11-13)
 

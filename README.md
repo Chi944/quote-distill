@@ -41,7 +41,7 @@ The test set above comes from the generator the students trained on. These are 3
 |---|---|---|---|---|---|
 | Student: encoder tagger (v1 data) | 565/888 (63.6%) | 0.452 | 22/30 (73.3%) | 0/30 (0.0%) | 50 ms median |
 | Student: generative (v1 data) | 450/780 (57.7%) | 0.524 | 10/30 (33.3%) | 0/30 (0.0%) | 10.7 s median |
-| Student: encoder tagger (v2 data, live demo) | 615/876 (70.2%) | 0.675 | 24/30 (80.0%) | 1/30 (3.3%) | 32 ms median |
+| Student: encoder tagger (v2 data, live demo) | 619/876 (70.7%) | 0.675 | 24/30 (80.0%) | 1/30 (3.3%) | 32 ms median |
 | Student: generative (v2 data, live demo) | 570/780 (73.1%) | 0.518 | 17/30 (56.7%) | 1/30 (3.3%) | 9.0 s median |
 
 **Hand-written seeds (5 documents)**
@@ -51,7 +51,7 @@ The test set above comes from the generator the students trained on. These are 3
 | Teacher: Claude Haiku (pilot run) | 156/157 (99.4%) | 1.000 | 5/5 (100.0%) | 3/5 (60.0%) | not measured |
 | Student: encoder tagger (v1 data) | 108/193 (56.0%) | 0.800 | 4/5 (80.0%) | 1/5 (20.0%) | 58 ms median |
 | Student: generative (v1 data) | 80/157 (51.0%) | 0.615 | 2/5 (40.0%) | 1/5 (20.0%) | 14.9 s median |
-| Student: encoder tagger (v2 data, live demo) | 126/193 (65.3%) | 0.800 | 4/5 (80.0%) | 2/5 (40.0%) | 49 ms median |
+| Student: encoder tagger (v2 data, live demo) | 127/193 (65.8%) | 0.800 | 4/5 (80.0%) | 2/5 (40.0%) | 49 ms median |
 | Student: generative (v2 data, live demo) | 152/157 (96.8%) | 0.882 | 3/5 (60.0%) | 1/5 (20.0%) | 12.8 s median |
 <!-- ood:end -->
 

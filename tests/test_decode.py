@@ -50,3 +50,14 @@ def test_date_order_and_credit_brackets():
     text = "Credit (50.00)"
     pred = decode(text, [(7, 14, "total")], "not_stated")
     assert pred["total"]["value"] == "-50.00"
+
+
+def test_payment_terms_pieces_on_one_line_are_joined():
+    text = "Valid 7 days.\nTerms: Cash or cheque upon delivery.\nNet 30 next line"
+    s = text.index("Cash")
+    pieces = [(s, s + 7, "payment_terms"), (s + 8, s + 30, "payment_terms"), (s + 20, s + 24, "validity")]
+    assert decode(text, pieces, "not_stated")["payment_terms"]["value"] == "cash or cheque upon delivery"
+    # A piece on another line is not joined: the first line's stretch is kept.
+    other = text.index("Net 30")
+    assert decode(text, [(s, s + 7, "payment_terms"), (other, other + 6, "payment_terms")],
+                  "not_stated")["payment_terms"]["value"] == "cash or"

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { Dec, decimalValue, moneyValue, priceValue } from "../src/core/decimal";
 import { parseDate } from "../src/core/dates";
+import { decode, type Span } from "../src/core/decode";
 import { byteLevelOffsets } from "../src/core/offsets";
 import { LABELS, SPAN_LABELS, read } from "../src/core/tokens";
 
@@ -67,5 +68,20 @@ describe("byteLevelOffsets", () => {
 
   it("throws when the tokens don't spell the text", () => {
     expect(() => byteLevelOffsets("Qty Unit", ["Q", "ty", "   ", "Unit"], new Set())).toThrow();
+  });
+});
+
+describe("decode joins payment terms pieces on one line (as student/decode.py)", () => {
+  const text = "Valid 7 days.\nTerms: Cash or cheque upon delivery.\nNet 30 next line";
+  const s = text.indexOf("Cash");
+  const other = text.indexOf("Net 30");
+  const value = (spans: Span[]) => (decode(text, spans, "not_stated").payment_terms as { value?: string }).value;
+  it("joins pieces that another tag interrupts", () => {
+    expect(value([[s, s + 7, "payment_terms"], [s + 8, s + 30, "payment_terms"], [s + 20, s + 24, "validity"]])).toBe(
+      "cash or cheque upon delivery",
+    );
+  });
+  it("keeps a piece on another line apart", () => {
+    expect(value([[s, s + 7, "payment_terms"], [other, other + 6, "payment_terms"]])).toBe("cash or");
   });
 });

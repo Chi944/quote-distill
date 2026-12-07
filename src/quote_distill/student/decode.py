@@ -126,11 +126,28 @@ def _group(text: str, spans: list[tuple[int, int, str]], prefix: str) -> list[di
     return groups
 
 
+# Free-text fields the tagger can break into pieces when other tags interrupt a sentence ("Cash or | cheque upon
+# delivery"). Their pieces on one line are joined into one stretch, from the first piece's start to the last's end.
+JOINED_TAGS = ("payment_terms",)
+
+
+def _joined(text: str, spans: list[tuple[int, int, str]]) -> list[tuple[int, int, str]]:
+    out, first = [], {}
+    for s, e, t in sorted(spans):
+        k = first.get(t)
+        if t in JOINED_TAGS and k is not None and _line_start(text, s) == _line_start(text, out[k][0]):
+            out[k] = (out[k][0], max(e, out[k][1]), t)
+            continue
+        first.setdefault(t, len(out))
+        out.append((s, e, t))
+    return out
+
+
 def decode(text: str, spans: list[tuple[int, int, str]], treatment: str, month_first: bool | None = None) -> dict:
     """spans: (start, end, tag) with tags from TAGS; treatment: one of TREATMENTS; month_first: the date-order
     class, or None to guess it from the currency (US dollars). Returns a schema label."""
     raw = {}
-    for s, e, t in sorted(spans):
+    for s, e, t in _joined(text, spans):
         if t in DOC_TAGS:
             raw.setdefault(t, text[s:e])
 
