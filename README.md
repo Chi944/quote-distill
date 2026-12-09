@@ -44,6 +44,13 @@ The test set above comes from the generator the students trained on. These are 3
 | Student: encoder tagger (v2 data, live demo) | 619/876 (70.7%) | 0.675 | 24/30 (80.0%) | 1/30 (3.3%) | 32 ms median |
 | Student: generative (v2 data, live demo) | 570/780 (73.1%) | 0.518 | 17/30 (56.7%) | 1/30 (3.3%) | 9.0 s median |
 
+**Hand-written set B, written before retraining for payment terms (30 documents)**
+
+| Model | Per-field exact match | Line-item F1 | Arithmetic agrees with gold | Whole document exact | Latency per doc (CPU) |
+|---|---|---|---|---|---|
+| Student: encoder tagger (v2 data, live demo) | 571/966 (59.1%) | 0.542 | 20/30 (66.7%) | 1/30 (3.3%) | 31 ms median |
+| Student: generative (v2 data, live demo) | 485/774 (62.7%) | 0.338 | 9/30 (30.0%) | 0/30 (0.0%) | 7.3 s median |
+
 **Hand-written seeds (5 documents)**
 
 | Model | Per-field exact match | Line-item F1 | Arithmetic agrees with gold | Whole document exact | Latency per doc (CPU) |
