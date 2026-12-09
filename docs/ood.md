@@ -34,7 +34,7 @@ The payment-terms decoder fix of 2026-12-07 was found by reading the tagger's mi
 
 | Date | Documents checked | Problems found | Corrections |
 |---|---|---|---|
-| | not yet checked | | |
+| 2026-12-09 | 30/30 (d, on the check page; reported in the project thread as checked) | none reported | None |
 
 The same author (Claude, in this project) wrote both sets and the generator, so set B is a fresh check for the models, not for the author's habits. A set written by someone else would be a stronger test still.
 
