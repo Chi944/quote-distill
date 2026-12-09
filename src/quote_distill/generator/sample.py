@@ -15,12 +15,13 @@ from ..money import decimal_value, grouped, is_half_cent_tie, money_value, price
 from ..normalise import DATE_FORMATS, NUMBER_WORDS, UNIT_SYNONYMS, collapse, normalise_payment_terms
 from .vocab import CUSTOMERS, HEADER_TYPOS, ITEMS, LOCALES, LUMP_SUMS, NAME_FIRST, NAME_SECOND, PAYMENT_TERMS
 from .vocab_v2 import V2, sample_words
+from .vocab_v3 import terms_block
 
 LAYOUTS = ["fixed_table", "pipe_table", "item_blocks", "email_list", "prose_email"]
 # Style v2 (generator v2) adds these layouts and the wider vocabulary in vocab_v2.py. Style v1 is unchanged.
 LAYOUTS_V2 = ["kv_table", "delimited", "totals_first", "numbered_lines", "bare_columns"]
 TABLE_LAYOUTS = {"fixed_table", "pipe_table", "item_blocks", *LAYOUTS_V2}
-STYLES = ("v1", "v2")
+STYLES = ("v1", "v2", "v3")  # v3 = v2 plus composed payment terms and how they are printed (vocab_v3.py)
 NUMBER_NAMES = {v: k for k, v in NUMBER_WORDS.items()}
 
 
@@ -73,6 +74,7 @@ class Quote:
     expected_failures: list[str]
     style: str = "v1"
     words: dict[str, str] = field(default_factory=dict)
+    terms_lines: list[str] | None = None  # style v3 only: the printed validity and payment lines
 
     def h(self, word: str) -> str:
         """A header word: this document's typo, else its style-v2 synonym, else the word itself."""
@@ -120,7 +122,7 @@ def sample_quote(rng: random.Random, doc_id: str, style: str = "v1") -> Quote:
     """Style v1 draws exactly the random numbers it always has, so v1 output stays byte-identical."""
     if style not in STYLES:
         raise ValueError(f"unknown style {style!r}")
-    v2 = style == "v2"
+    v2 = style in ("v2", "v3")
     pool = V2 if v2 else {"NAME_FIRST": NAME_FIRST, "NAME_SECOND": NAME_SECOND, "ITEMS": ITEMS, "LUMP_SUMS": LUMP_SUMS,
                           "PAYMENT_TERMS": PAYMENT_TERMS, "CUSTOMERS": CUSTOMERS}
     locale = rng.choice(list(LOCALES))
@@ -378,16 +380,25 @@ def sample_quote(rng: random.Random, doc_id: str, style: str = "v1") -> Quote:
     else:
         features.add("missing:payment_terms")
 
-    return Quote(
+    q = Quote(
         doc_id=doc_id, locale=locale, layout=layout, supplier=supplier, address=rng.choice(loc["places"]),
         customer=rng.choice(pool["CUSTOMERS"]), customer_ref=customer_ref, quote_no=quote_no, date=quote_date, date_raw=date_raw,
         currency_raw=currency_raw, currency_line=currency_line, prefix=prefix, group=group, lines=lines, discounts=discounts,
         gst=gst, subtotal=subtotal, subtotal_raw=fmt_amount(subtotal, prefix, group) if subtotal_printed else None,
         total=total, total_raw=fmt_amount(total, prefix, group) if total_printed else None,
         validity_value=validity_value, validity_raw=validity_raw, payment_raw=payment_raw, typos=typos,
-        features=features | ({"style:v2"} if v2 else set()), expected_failures=expected_failures,
+        features=features | ({f"style:{style}"} if v2 else set()), expected_failures=expected_failures,
         style=style, words=sample_words(random.Random(f"words:{doc_id}")) if v2 else {},
     )
+    if style == "v3":
+        # Its own random stream, so the rest of the document is drawn exactly as v2 would draw it.
+        q.payment_raw, q.terms_lines = terms_block(random.Random(f"terms:{doc_id}"), locale, validity_raw, q.h("Payment"))
+        q.features -= {"missing:payment_terms", "conditional_discount"}
+        if q.payment_raw is None:
+            q.features.add("missing:payment_terms")
+        elif len(q.terms_lines) == 1 and validity_raw:
+            q.features.add("terms_share_a_line")
+    return q
 
 
 def q_h(typos: dict[str, str], word: str) -> str:

@@ -36,7 +36,10 @@ DEV = {"n": 1_000, "seed": 2, "split": "dev", "style": "v1"}
 # Generator v2: wider layouts and wording (generator/vocab_v2.py). Its style already includes the five v1 layouts.
 TRAIN_V2 = {"n": 12_000, "seed": 3, "split": "train", "style": "v2"}
 DEV_V2 = {"n": 1_000, "seed": 4, "split": "dev", "style": "v2"}
-CONFIGS = {"v1": (TRAIN, DEV), "v2": (TRAIN_V2, DEV_V2)}
+# Generator v3: v2 plus composed payment terms and how they are printed (generator/vocab_v3.py).
+TRAIN_V3 = {"n": 12_000, "seed": 5, "split": "train", "style": "v3"}
+DEV_V3 = {"n": 1_000, "seed": 6, "split": "dev", "style": "v3"}
+CONFIGS = {"v1": (TRAIN, DEV), "v2": (TRAIN_V2, DEV_V2), "v3": (TRAIN_V3, DEV_V3)}
 
 
 def held_out_lines(dirs: list[Path] = HELD_OUT_DIRS) -> set[str]:

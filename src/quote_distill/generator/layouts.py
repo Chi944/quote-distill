@@ -55,6 +55,8 @@ def _footer_rows(q: Quote) -> list[tuple[str, str]]:
 
 
 def _terms(q: Quote) -> list[str]:
+    if q.terms_lines is not None:
+        return list(q.terms_lines)
     out = []
     if q.validity_raw:
         out.append(f"{q.validity_raw}.")

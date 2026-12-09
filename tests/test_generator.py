@@ -119,3 +119,34 @@ def test_v2_shares_no_line_with_the_hand_written_set(batch_v2):
     assert not [r["id"] for r in batch_v2[0] if shares_held_out_line(r["text"], banned)]
     some_line = sorted(banned)[0]
     assert shares_held_out_line(f"header\n  {some_line.upper()}  \nfooter", banned)
+
+
+# ---------- generator v3 ----------
+
+def test_v2_output_is_unchanged_by_v3():
+    """Style v2 must keep producing the documents the demo's students trained on."""
+    import hashlib
+    kept, _ = generate(100, seed=7, split="dev", style="v2")
+    digest = hashlib.sha256(json.dumps(kept, sort_keys=True).encode()).hexdigest()
+    assert digest == "bd59cc40ffe9dc326a8dbf1e380fa6e48c31587818110f9e03caccce8892716a"
+
+
+@pytest.fixture(scope="module")
+def batch_v3():
+    return generate(N, seed=7, split="dev", style="v3")
+
+
+def test_v3_every_document_passes_checks(batch_v3):
+    kept, stats = batch_v3
+    assert stats["n_rejected"] == 0, stats["rejected_examples"]
+    assert {r["meta"]["style"] for r in kept} == {"v3"}
+
+
+def test_v3_prints_payment_terms_many_ways(batch_v3):
+    kept, stats = batch_v3
+    assert stats["feature_counts"].get("terms_share_a_line", 0) >= N // 10
+    terms = [r for r in kept if r["label"]["payment_terms"]["state"] == "stated"]
+    labelled = sum(f"terms: {r['label']['payment_terms']['raw']}" in r["text"] for r in terms)
+    sentences = sum(r["label"]["payment_terms"]["raw"].startswith(("Payment ", "Invoices", "Balance", "A ", "Please", "Pay "))
+                    for r in terms)
+    assert labelled >= len(terms) // 5 and sentences >= len(terms) // 5
