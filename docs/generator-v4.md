@@ -51,3 +51,25 @@ What it shows:
 - v4 is below v3 on both hand-written sets (set B fields 247 against 261, whole documents 0 against 2), and below v2 on set A arithmetic (22/30 against 24/30) and set B whole documents (0/30 against 1/30). With 30 documents and one training seed per model, differences of a few documents are within run-to-run noise; this report does not separate them.
 
 By the project's rule (better on the blind set, no large test loss), the v4 tagger qualifies to replace v2's. Switching the demo is d's decision.
+
+## Decoder edge rules (2026-12-10)
+
+Reading the v4 tagger's set B mistakes showed two that the decoder, not the model, can fix ([`student/decode.py`](../src/quote_distill/student/decode.py) `_edges`, mirrored in the demo's `decode.ts`):
+
+- **Quote numbers cut short.** The tagger often stops a few characters inside the code ("Ref BWA-2212" read as "2212"; "KRE-P-2026-311" as "RE-P-2026-"). The stretch is now widened to the whole code: letters, digits and `/ _ -` on either side, a dot only inside it, trailing `- / _ .` dropped.
+- **Separators on the supplier.** A dash carried over from the heading ("Boundary Line Fencing —") is dropped.
+
+Neither rule changes a single gold span in the 300 test documents, the 11,993 + 999 v4 training and validation documents, or the 65 hand-written ones (a test checks the test set). The same model files were re-scored with the new decoder (`ood` runs 48522691105 for v4, 48522695096 for v2, 48522699864 for the published students, all with the test set):
+
+| Set | Tagger | Quote number | Supplier | Document fields | Whole document |
+|---|---|---|---|---|---|
+| Set B | v2 | 15 → 27/30 | 25 → 25/30 | 236 → 248/330 | 1 → 1/30 |
+| | v4 (demo) | 13 → 23/30 | 22 → 25/30 | 247 → 260/330 | 0 → 1/30 |
+| Set A | v2 | 15 → 25/30 | 27 → 27/30 | 248 → 258/330 | 1 → 2/30 |
+| | v4 (demo) | 17 → 27/30 | 26 → 27/30 | 258 → 269/330 | 1 → 1/30 |
+| Test (300) | v2, v4 | unchanged | unchanged | 3300/3300 | 300/300 |
+
+No prediction on the test set or the seeds changed for v2 or v4. The published (v1-data) tagger stays at 299/300 on the test set.
+
+**Read with care.** These rules were found by reading set B's errors, so set B is no longer a blind check for them; the gain on set A (written earlier, also already read for the payment-terms fix) is the same size, which suggests the rules are not fitted to set B alone, but a fresh hand-written set would be the honest check. The Results table above keeps the decoder of the day it was scored; the README and [ood.md](ood.md) tables use the new one. With it, the v2 tagger matches or beats v4 on quote numbers, while v4 keeps its lead on payment terms (19/30 against 7/30 on set B) and overall document fields (260 against 248).
+

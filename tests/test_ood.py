@@ -81,7 +81,7 @@ def test_retrained_rows_follow_the_published_ones():
 def test_several_retrained_folders_and_tagger_only_ones():
     ids = [r["id"] for r in ood.load(ood.OODB_DIR)]
     rows = ood.systems_for("ood-b", ids, ood.ROOT / "results" / "ood", [ood.ROOT / "results" / "v2", ood.ROOT / "results" / "v4"])
-    assert [s.key for s in rows] == ["tagger-v2", "generative-v2", "tagger-v4"]  # v1 not scored on set B; v4 is a tagger only
+    assert [s.key for s in rows] == ["tagger", "generative", "tagger-v2", "generative-v2", "tagger-v4"]  # v4: tagger only
     live = [s.name for s in rows if s.name.endswith("live demo)")]
     assert live == [ood.NAMES["generative"] + " (v2 data, live demo)", ood.NAMES["tagger"] + " (v4 data, live demo)"]
     seeds = [r["id"] for r in ood.load(ood.SEEDS_DIR)]

@@ -11,14 +11,14 @@
       "exact_documents": "1/5 (20.0%)",
       "parsed": "5/5 (100.0%)",
       "latency_s": {
-        "median": 0.058,
-        "p90": 0.138
+        "median": 0.047,
+        "p90": 0.103
       },
       "model_file": {
         "name": "model.onnx",
         "sha256": "be1f612950e968991a77c8131871883e08c09b396024282630c419e70c3d1798"
       },
-      "readme_row": "| Student: tagger (CPU, onnxruntime) | 46/55 (83.6%) | 0.8 | 3/5 (60.0%) | 1/5 (20.0%) | 0.058 s median | $0 |"
+      "readme_row": "| Student: tagger (CPU, onnxruntime) | 46/55 (83.6%) | 0.8 | 3/5 (60.0%) | 1/5 (20.0%) | 0.047 s median | $0 |"
     },
     "generative": {
       "documents": 5,
@@ -29,14 +29,14 @@
       "exact_documents": "1/5 (20.0%)",
       "parsed": "3/5 (60.0%)",
       "latency_s": {
-        "median": 14.864,
-        "p90": 23.086
+        "median": 12.041,
+        "p90": 18.871
       },
       "model_file": {
         "name": "model_q4.onnx",
         "sha256": "82c26fafcb718fce64373f2f9bfc9d6e20b078350e1489bfbd94e3279a150caf"
       },
-      "readme_row": "| Student: generative (CPU, onnxruntime) | 28/55 (50.9%) | 0.615 | 2/5 (40.0%) | 1/5 (20.0%) | 14.864 s median | $0 |"
+      "readme_row": "| Student: generative (CPU, onnxruntime) | 28/55 (50.9%) | 0.615 | 2/5 (40.0%) | 1/5 (20.0%) | 12.041 s median | $0 |"
     }
   }
 }

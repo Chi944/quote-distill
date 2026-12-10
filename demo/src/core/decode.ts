@@ -102,13 +102,35 @@ function joined(text: string, spans: Span[]): Span[] {
   return out;
 }
 
+/** Quote numbers are one unbroken code, but the tagger can stop a few characters short of its edges ("BWA-|2212" read
+ * as "2212"): the stretch is widened to the whole code. Suppliers lose separators carried over from the heading
+ * ("Boundary Line Fencing —"). Mirrors _edges in decode.py. */
+const CODE = /[A-Za-z0-9/_-]/;
+const ASCII_ALNUM = /[A-Za-z0-9]/;
+const SUPPLIER_TAIL = " \t—–-:|,;·";
+
+function edges(text: string, s: number, e: number, tag: string): [number, number] {
+  if (tag === "quote_number") {
+    while (s > 0 && CODE.test(text[s - 1]!)) s--;
+    while (e < text.length && (CODE.test(text[e]!) || (text[e] === "." && e + 1 < text.length && ASCII_ALNUM.test(text[e + 1]!)))) e++;
+    while (e > s && "-/_.".includes(text[e - 1]!)) e--;
+  } else if (tag === "supplier") {
+    while (e > s && SUPPLIER_TAIL.includes(text[e - 1]!)) e--;
+  }
+  return [s, e];
+}
+
 const texts = (text: string, g: Map<string, [number, number]>) => new Map([...g].map(([k, [s, e]]) => [k, text.slice(s, e)]));
 
 /** spans: [start, end, tag] with tags from TAGS; treatment: one of TREATMENTS; monthFirst: the date-order class,
  * or null to guess it from the currency (US dollars). */
 export function decode(text: string, spans: Span[], treatment: string, monthFirst: boolean | null = null): Label {
   const raw = new Map<string, string>();
-  for (const [s, e, t] of joined(text, spans)) if (DOC_TAGS.includes(t) && !raw.has(t)) raw.set(t, text.slice(s, e));
+  for (const [s0, e0, t] of joined(text, spans)) {
+    if (!DOC_TAGS.includes(t) || raw.has(t)) continue;
+    const [s, e] = edges(text, s0, e0, t);
+    raw.set(t, text.slice(s, e));
+  }
 
   const moneyRaws = spans.filter(([, , t]) => /(amount|total|subtotal|unit_price)$/.test(t)).map(([s, e]) => text.slice(s, e));
   const currencyRaw = raw.get("currency") || moneyRaws.map(currencyIn).find((c) => c) || null;
