@@ -4,7 +4,8 @@
     python -m quote_distill.ood freeze [--set ood-b]           # after the hand check: data/<set>/MANIFEST.sha256
     python -m quote_distill.ood verify [--set ood-b]           # CI: fails on any change after the freeze
     python -m quote_distill.ood report --results results/ood   # docs/ood.md and the README's second table
-    python -m quote_distill.ood report --results results/ood --retrained results/v2   # adds the v2 students' rows
+    python -m quote_distill.ood report --results results/ood --retrained results/v2 --retrained results/v4
+                                                     # adds the retrained students' rows, one folder each
 
 The 30 documents in data/ood are written by hand (data/ood/author.py). Set B (data/ood-b) is 30 more,
 written on 2026-12-07 before any retraining aimed at payment terms; it is scored wherever its predictions exist.
@@ -33,10 +34,15 @@ TEACHER_SEEDS = ROOT / "results" / "teacher" / "pilot-session-haiku-1" / "predic
 OOD_START, OOD_END = "<!-- ood:start -->", "<!-- ood:end -->"
 NAMES = {"teacher": "Teacher: Claude Haiku (pilot run)", "tagger": "Student: encoder tagger",
          "generative": "Student: generative"}
-# With --retrained, the published (v1-data) students and the retrained (v2-data) students sit side by side. The live
-# demo loads the v2 generative student and, since 2026-12-10, the v4 tagger (docs/generator-v4.md).
-RETRAINED = " (v2 data)"
+# With --retrained, the published (v1-data) students and each retrained folder's students (named after the folder,
+# e.g. results/v4 -> "v4 data") sit side by side. LIVE marks the folder each model of the live demo comes from
+# (.github/workflows/pages.yml: v4/tagger and v2/generative since 2026-12-10).
 PUBLISHED = " (v1 data)"
+LIVE = {"tagger": "v4", "generative": "v2"}
+
+
+def retrained_label(version: str, key: str) -> str:
+    return f" ({version} data{', live demo' if LIVE.get(key) == version else ''})"
 
 
 class Refusal(Exception):
@@ -130,30 +136,36 @@ def section(title: str, gold: list[dict], systems: list[System]) -> tuple[list[s
     return body, table(systems, reports)
 
 
-def systems_for(name: str, ids: list[str], results: Path, retrained: Path | None) -> list[System]:
-    """The rows for one set: teacher (seeds only), then the published students, then any retrained ones. On set B a
-    student without predictions there is left out rather than refused (it was written after some were scored)."""
+def systems_for(name: str, ids: list[str], results: Path, retrained: Path | list[Path] | None) -> list[System]:
+    """The rows for one set: teacher (seeds only), then the published students, then each retrained folder's, in the
+    order given. A student without predictions is left out rather than refused when it is retrained (some folders hold
+    only a tagger) or on set B (it was written after some were scored)."""
+    folders = [retrained] if isinstance(retrained, Path) else list(retrained or [])
     rows = []
     if name == "seeds":
         preds, _ = predictions(TEACHER_SEEDS, ids)
         rows.append(System("teacher", NAMES["teacher"], TEACHER_SEEDS, preds, [], ""))
-    runs = [("", results, PUBLISHED if retrained else "")] + ([("-v2", retrained, RETRAINED)] if retrained else [])
-    for suffix, folder, label in runs:
+    for folder in [None, *folders]:
         for key in ("tagger", "generative"):
-            path = folder / name / f"predictions-{key}.jsonl"
-            if name == "ood-b" and not path.exists():
+            if folder is None:
+                path, suffix, label = results / name / f"predictions-{key}.jsonl", "", PUBLISHED if folders else ""
+            else:
+                path, suffix, label = folder / name / f"predictions-{key}.jsonl", f"-{folder.name}", \
+                    retrained_label(folder.name, key)
+            if (folder is not None or name == "ood-b") and not path.exists():
                 continue
             preds, latency = predictions(path, ids)
             rows.append(System(key + suffix, NAMES[key] + label, path, preds, latency, ""))
     return rows
 
 
-def report(results: Path, retrained: Path | None = None) -> list[str]:
+def report(results: Path, retrained: Path | list[Path] | None = None) -> list[str]:
     problems = verify()
     if problems:
         raise Refusal("data/ood isn't as frozen after the hand check: " + "; ".join(problems[:5]))
     sets = [("ood", OOD_DIR, "Hand-written, out-of-distribution (30 documents)")]
-    if any((f / "ood-b").is_dir() for f in (results, retrained) if f):
+    folders = [retrained] if isinstance(retrained, Path) else list(retrained or [])
+    if any((f / "ood-b").is_dir() for f in (results, *folders)):
         if problems := verify(OODB_DIR):
             raise Refusal("data/ood-b isn't as frozen after the hand check: " + "; ".join(problems[:5]))
         sets.append(("ood-b", OODB_DIR, "Hand-written set B, written before retraining for payment terms (30 documents)"))
@@ -181,7 +193,8 @@ def main(argv: list[str] | None = None) -> int:
         sub.add_parser(cmd).add_argument("--set", choices=sorted(SETS), default="ood")
     rep = sub.add_parser("report")
     rep.add_argument("--results", type=Path, required=True, help="the published students' predictions")
-    rep.add_argument("--retrained", type=Path, help="optional: retrained students' predictions (same layout)")
+    rep.add_argument("--retrained", type=Path, action="append",
+                     help="optional, repeatable: a retrained folder's predictions (same layout), e.g. results/v4")
     args = ap.parse_args(argv)
     try:
         if args.cmd == "export":
