@@ -74,7 +74,16 @@ def test_retrained_rows_follow_the_published_ones():
     ids = [r["id"] for r in ood.load(ood.OOD_DIR)]
     rows = ood.systems_for("ood", ids, ood.ROOT / "results" / "ood", ood.ROOT / "results" / "v2")
     assert [s.key for s in rows] == ["tagger", "generative", "tagger-v2", "generative-v2"]
-    assert rows[0].name.endswith(ood.PUBLISHED) and rows[2].name.endswith(ood.RETRAINED)
+    assert rows[0].name.endswith(ood.PUBLISHED) and rows[2].name.endswith(" (v2 data)")
+    assert rows[3].name.endswith(" (v2 data, live demo)")  # the demo's generative student
+
+
+def test_several_retrained_folders_and_tagger_only_ones():
+    ids = [r["id"] for r in ood.load(ood.OODB_DIR)]
+    rows = ood.systems_for("ood-b", ids, ood.ROOT / "results" / "ood", [ood.ROOT / "results" / "v2", ood.ROOT / "results" / "v4"])
+    assert [s.key for s in rows] == ["tagger-v2", "generative-v2", "tagger-v4"]  # v1 not scored on set B; v4 is a tagger only
+    live = [s.name for s in rows if s.name.endswith("live demo)")]
+    assert live == [ood.NAMES["generative"] + " (v2 data, live demo)", ood.NAMES["tagger"] + " (v4 data, live demo)"]
     seeds = [r["id"] for r in ood.load(ood.SEEDS_DIR)]
     plain = ood.systems_for("seeds", seeds, ood.ROOT / "results" / "ood", None)
     assert [s.key for s in plain] == ["teacher", "tagger", "generative"] and plain[1].name == ood.NAMES["tagger"]
