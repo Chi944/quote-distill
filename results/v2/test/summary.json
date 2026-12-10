@@ -12,7 +12,7 @@
       "parsed": "300/300 (100.0%)",
       "latency_s": {
         "median": 0.047,
-        "p90": 0.086
+        "p90": 0.087
       },
       "model_file": {
         "name": "model.onnx",
@@ -29,14 +29,14 @@
       "exact_documents": "275/300 (91.7%)",
       "parsed": "298/300 (99.3%)",
       "latency_s": {
-        "median": 12.543,
-        "p90": 19.892
+        "median": 12.878,
+        "p90": 20.43
       },
       "model_file": {
         "name": "model_q4.onnx",
         "sha256": "82c26fafcb718fce64373f2f9bfc9d6e20b078350e1489bfbd94e3279a150caf"
       },
-      "readme_row": "| Student: generative (CPU, onnxruntime) | 3266/3300 (99.0%) | 0.988 | 265/300 (88.3%) | 275/300 (91.7%) | 12.543 s median | $0 |"
+      "readme_row": "| Student: generative (CPU, onnxruntime) | 3266/3300 (99.0%) | 0.988 | 265/300 (88.3%) | 275/300 (91.7%) | 12.878 s median | $0 |"
     }
   }
 }
