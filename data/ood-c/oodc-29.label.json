@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "LUMEN & LARK PHOTOGRAPHY",
+    "raw": "LUMEN & LARK PHOTOGRAPHY"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "LL-2027-044",
+    "raw": "LL-2027-044"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-08",
+    "raw": "December 8, 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "8 hours of coverage, two photographers",
+        "raw": "8 hours of coverage, two photographers"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "3600.00",
+        "raw": "$3,600.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Engagement session (1 hour)",
+        "raw": "Engagement session (1 hour)"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "450.00",
+        "raw": "$450.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Heirloom album, 30 spreads",
+        "raw": "Heirloom album, 30 spreads"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1150.00",
+        "raw": "$1,150.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Online gallery with print store",
+        "raw": "Online gallery with print store"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "0.00",
+        "raw": "$0.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "5200.00",
+    "raw": "$5,200.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P21D",
+    "raw": "valid for 21 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "a $1,000 retainer and signed contract reserve your date; the balance is due 30 days before the wedding",
+    "raw": "A $1,000 retainer and signed contract reserve your date; the balance is due 30 days before the wedding."
+  }
+}

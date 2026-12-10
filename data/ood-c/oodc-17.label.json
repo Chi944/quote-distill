@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Kōwhai Kitchen",
+    "raw": "Kōwhai Kitchen"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "KK-1271",
+    "raw": "KK-1271"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-10",
+    "raw": "10/12/2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "grazing table",
+        "raw": "grazing table"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "45",
+        "raw": "45"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "32.00",
+        "raw": "$32.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1440.00",
+        "raw": "$1,440.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "dessert cups",
+        "raw": "dessert cups"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "45",
+        "raw": "45"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "7.50",
+        "raw": "$7.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "337.50",
+        "raw": "$337.50"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "two wait staff for 4 hours each",
+        "raw": "two wait staff for 4 hours each"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "8",
+        "raw": "8"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "hour",
+        "raw": "hours"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "42.00",
+        "raw": "$42.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "336.00",
+        "raw": "$336.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "317.03",
+      "raw": "$317.03"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "2113.50",
+    "raw": "$2,113.50"
+  },
+  "total": {
+    "state": "stated",
+    "value": "2430.53",
+    "raw": "$2,430.53"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P14D",
+    "raw": "hold this price for 14 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "25% deposit to lock in the date",
+    "raw": "25% deposit to lock in the date."
+  }
+}

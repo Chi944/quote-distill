@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Teratai Gifts & Premiums Sdn Bhd",
+    "raw": "Teratai Gifts & Premiums Sdn Bhd"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "TGP-Q-26-1415",
+    "raw": "TGP-Q-26-1415"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-10",
+    "raw": "10 Dec 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "MYR",
+    "raw": "RM"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Leather notebook A5, debossed logo",
+        "raw": "Leather notebook A5, debossed logo"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "200",
+        "raw": "200"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "24.00",
+        "raw": "RM24.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "4800.00",
+        "raw": "RM4,800.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Insulated tumbler 500ml, laser engraved",
+        "raw": "Insulated tumbler 500ml, laser engraved"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "200",
+        "raw": "200"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "18.50",
+        "raw": "RM18.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "3700.00",
+        "raw": "RM3,700.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Gift box with sleeve",
+        "raw": "Gift box with sleeve"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "200",
+        "raw": "200"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "6.80",
+        "raw": "RM6.80"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1360.00",
+        "raw": "RM1,360.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Pre-production sample set",
+        "raw": "Pre-production sample set"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "set",
+        "raw": "set"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "0.00",
+        "raw": "RM0.00"
+      }
+    }
+  ],
+  "discounts": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "early-confirmation discount",
+        "raw": "early-confirmation discount"
+      },
+      "kind": "amount",
+      "rate": {
+        "state": "not_stated"
+      },
+      "amount": {
+        "state": "stated",
+        "value": "360.00",
+        "raw": "RM360.00"
+      }
+    }
+  ],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "9860.00",
+    "raw": "RM9,860.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "9500.00",
+    "raw": "RM9,500.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P30D",
+    "raw": "Validity 30 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "50% deposit on po, balance before delivery",
+    "raw": "50% deposit on PO, balance before delivery."
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "OAK HOLLOW LANDSCAPE DESIGN, LLC",
+    "raw": "OAK HOLLOW LANDSCAPE DESIGN, LLC"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "OH-2318",
+    "raw": "OH-2318"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-09",
+    "raw": "December 9, 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Sod removal",
+        "raw": "Sod removal"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1200",
+        "raw": "1,200"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "0.85",
+        "raw": "$0.85"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1020.00",
+        "raw": "$1,020.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Grading",
+        "raw": "Grading"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "lot",
+        "raw": "lump sum"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1400.00",
+        "raw": "$1,400.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Shrubs, 3 gallon",
+        "raw": "Shrubs, 3 gallon"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "24",
+        "raw": "24"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "38.00",
+        "raw": "$38.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "912.00",
+        "raw": "$912.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Shade trees, 15 gallon",
+        "raw": "Shade trees, 15 gallon"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "4",
+        "raw": "4"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "265.00",
+        "raw": "$265.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1060.00",
+        "raw": "$1,060.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Drip irrigation zone",
+        "raw": "Drip irrigation zone"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "3",
+        "raw": "3"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "720.00",
+        "raw": "$720.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "2160.00",
+        "raw": "$2,160.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "6552.00",
+    "raw": "$6,552.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P30D",
+    "raw": "good for 30 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "1/3 deposit to schedule; balance due at completion",
+    "raw": "1/3 deposit to schedule; balance due at completion."
+  }
+}

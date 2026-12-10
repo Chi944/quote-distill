@@ -1,0 +1,21 @@
+Veridian Scientific Supplies Pte Ltd
+Quotation No: VSS/Q/26/5518        Date: 09/12/2026
+Currency: SGD
+
+No  Cat. No.    Description                         Qty   UOM    Unit Price      Amount
+1   VS-1001     Nitrile gloves, size M                20   box         7.80      156.00
+2   VS-1002     Nitrile gloves, size L                20   box         7.80      156.00
+3   VS-2210     Pipette tips 200ul, racked            15   pack       18.50      277.50
+4   VS-2211     Pipette tips 1000ul, racked           15   pack       21.00      315.00
+5   VS-3040     Centrifuge tubes 50ml                 10   pack       24.90      249.00
+6   VS-3041     Centrifuge tubes 15ml                 10   pack       19.90      199.00
+7   VS-4100     Lab marker, fine tip                  30   pcs         2.10       63.00
+8   VS-5002     Parafilm roll 4in x 125ft              4   roll       46.00      184.00
+9   VS-6120     Bench protector sheets                 6   pack       32.50      195.00
+10  VS-7005     Sharps container 5L                    8   pcs        11.40       91.20
+
+                                                       Total before GST      1,885.70
+                                                       GST @ 9%                169.71
+                                                       Total Amount          2,055.41
+
+Delivery within 5 working days. Terms: 30 days from invoice.

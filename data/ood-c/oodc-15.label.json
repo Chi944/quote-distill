@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Kauri Cloud Services",
+    "raw": "Kauri Cloud Services"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "KCS-Q-0871",
+    "raw": "KCS-Q-0871"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-10",
+    "raw": "10 Dec 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Managed desktop support",
+        "raw": "Managed desktop support"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "22",
+        "raw": "22"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "38.00",
+        "raw": "$38.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "836.00",
+        "raw": "$836.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Microsoft 365 Business",
+        "raw": "Microsoft 365 Business"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "22",
+        "raw": "22"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "32.40",
+        "raw": "$32.40"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "712.80",
+        "raw": "$712.80"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Backup storage 500GB",
+        "raw": "Backup storage 500GB"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "month",
+        "raw": "month"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "95.00",
+        "raw": "$95.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "95.00",
+        "raw": "$95.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Onboarding and migration",
+        "raw": "Onboarding and migration"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "lot",
+        "raw": "lot"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1450.00",
+        "raw": "$1,450.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "15",
+      "raw": "15%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "464.07",
+      "raw": "$464.07"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "3093.80",
+    "raw": "$3,093.80"
+  },
+  "total": {
+    "state": "stated",
+    "value": "3557.87",
+    "raw": "$3,557.87"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "2027-01-31",
+    "raw": "expires 31/01/2027"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "monthly fees invoiced in advance, due on the 20th",
+    "raw": "Monthly fees invoiced in advance, due on the 20th."
+  }
+}

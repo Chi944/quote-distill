@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Southern Haul Logistics",
+    "raw": "Southern Haul Logistics"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "SHL-55031",
+    "raw": "SHL-55031"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-10",
+    "raw": "10 Dec 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Pallet (up to 500 kg)",
+        "raw": "Pallet (up to 500 kg)"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "8",
+        "raw": "8"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "142.00",
+        "raw": "$142.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1136.00",
+        "raw": "$1,136.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Tail-lift delivery",
+        "raw": "Tail-lift delivery"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "lot",
+        "raw": "lot"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "85.00",
+        "raw": "$85.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Fuel levy (12.5% of freight)",
+        "raw": "Fuel levy (12.5% of freight)"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "142.00",
+        "raw": "$142.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "10",
+      "raw": "10%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "136.30",
+      "raw": "$136.30"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "1363.00",
+    "raw": "$1,363.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "1499.30",
+    "raw": "$1,499.30"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P7D",
+    "raw": "valid for 7 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "payment strictly 7 days",
+    "raw": "Payment strictly 7 days."
+  }
+}

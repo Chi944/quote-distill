@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Northbeam Analytics, Inc.",
+    "raw": "Northbeam Analytics, Inc."
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "NB-R-50812",
+    "raw": "NB-R-50812"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-08",
+    "raw": "12/08/2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Northbeam Pro",
+        "raw": "Northbeam Pro"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "35",
+        "raw": "35"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "420.00",
+        "raw": "$420.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "14700.00",
+        "raw": "$14,700.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Northbeam Viewer",
+        "raw": "Northbeam Viewer"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "60",
+        "raw": "60"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "60.00",
+        "raw": "$60.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "3600.00",
+        "raw": "$3,600.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Premium support",
+        "raw": "Premium support"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "2500.00",
+        "raw": "$2,500.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "2500.00",
+        "raw": "$2,500.00"
+      }
+    }
+  ],
+  "discounts": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Two-year commitment discount (12%)",
+        "raw": "Two-year commitment discount (12%)"
+      },
+      "kind": "percent",
+      "rate": {
+        "state": "stated",
+        "value": "12",
+        "raw": "12%"
+      },
+      "amount": {
+        "state": "stated",
+        "value": "2496.00",
+        "raw": "$2,496.00"
+      }
+    }
+  ],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "20800.00",
+    "raw": "$20,800.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "18304.00",
+    "raw": "$18,304.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "2026-12-31",
+    "raw": "expires 12/31/2026"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "net 30",
+    "raw": "Net 30."
+  }
+}

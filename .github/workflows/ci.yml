@@ -26,6 +26,8 @@ jobs:
           test ! -f data/ood/MANIFEST.sha256 || python -m quote_distill.ood verify
           python -m quote_distill.checks data/ood-b
           test ! -f data/ood-b/MANIFEST.sha256 || python -m quote_distill.ood verify --set ood-b
+          python -m quote_distill.checks data/ood-c
+          test ! -f data/ood-c/MANIFEST.sha256 || python -m quote_distill.ood verify --set ood-c
       - name: Frozen test set is unchanged
         run: python -m quote_distill.splits verify data/test
       - name: Generator keeps every document

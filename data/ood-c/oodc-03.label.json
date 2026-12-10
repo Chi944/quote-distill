@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "COOLBREEZE M&E SERVICES",
+    "raw": "COOLBREEZE M&E SERVICES"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "CB-SC-0412",
+    "raw": "CB-SC-0412"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-08",
+    "raw": "8 Dec 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "SGD",
+    "raw": "S$"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Quarterly servicing, ceiling cassette units",
+        "raw": "Quarterly servicing, ceiling cassette units"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "16",
+        "raw": "16"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "units"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "55.00",
+        "raw": "S$55.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "880.00",
+        "raw": "S$880.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Gas top-up (as required)",
+        "raw": "Gas top-up (as required)"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "16",
+        "raw": "16"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "units"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "30.00",
+        "raw": "S$30.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "480.00",
+        "raw": "S$480.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Annual condition report",
+        "raw": "Annual condition report"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "set",
+        "raw": "set"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "0.00",
+        "raw": "S$0.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "9",
+      "raw": "9%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "122.40",
+      "raw": "S$122.40"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "1360.00",
+    "raw": "S$1,360.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "1482.40",
+    "raw": "S$1,482.40"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "2026-12-31",
+    "raw": "valid till 31 Dec 2026"
+  },
+  "payment_terms": {
+    "state": "not_stated"
+  }
+}

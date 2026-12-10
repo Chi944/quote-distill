@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "LINDENWOOD INTERIORS PTE LTD",
+    "raw": "LINDENWOOD INTERIORS PTE LTD"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "LWI-2612-031",
+    "raw": "LWI-2612-031"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-10",
+    "raw": "10 Dec 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "SGD",
+    "raw": "SGD"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Pantry base cabinets",
+        "raw": "Pantry base cabinets"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "4.2",
+        "raw": "4.2"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "m",
+        "raw": "m"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "520.00",
+        "raw": "520.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "2184.00",
+        "raw": "2,184.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Overhead cabinets",
+        "raw": "Overhead cabinets"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "3.6",
+        "raw": "3.6"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "m",
+        "raw": "m"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "410.00",
+        "raw": "410.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1476.00",
+        "raw": "1,476.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Power points (twin)",
+        "raw": "Power points (twin)"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "nos"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "85.00",
+        "raw": "85.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "510.00",
+        "raw": "510.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "LED downlights",
+        "raw": "LED downlights"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "12",
+        "raw": "12"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "48.00",
+        "raw": "48.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "576.00",
+        "raw": "576.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "9",
+      "raw": "9%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "427.14",
+      "raw": "427.14"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "4746.00",
+    "raw": "4,746.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "5173.14",
+    "raw": "5,173.14"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P30D",
+    "raw": "30 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "50% upon confirmation, 50% upon handover",
+    "raw": "50% upon confirmation, 50% upon handover."
+  }
+}

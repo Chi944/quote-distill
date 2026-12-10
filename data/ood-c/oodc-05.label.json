@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "GREENLEAF LANDSCAPE CO.",
+    "raw": "GREENLEAF LANDSCAPE CO."
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "GLC/0931",
+    "raw": "GLC/0931"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-10",
+    "raw": "10/12/2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Supply of potted ficus, 1.5m",
+        "raw": "Supply of potted ficus, 1.5m"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "185.00",
+        "raw": "$185.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1110.00",
+        "raw": "$1,110.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Self-watering planter boxes, fibreglass",
+        "raw": "Self-watering planter boxes, fibreglass"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "142.00",
+        "raw": "$142.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "852.00",
+        "raw": "$852.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Monthly plant care visit",
+        "raw": "Monthly plant care visit"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "12",
+        "raw": "12"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "month",
+        "raw": "months"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "90.00",
+        "raw": "$90.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1080.00",
+        "raw": "$1,080.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "inclusive",
+    "rate": {
+      "state": "stated",
+      "value": "9",
+      "raw": "9%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "251.17",
+      "raw": "$251.17"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "3042.00",
+    "raw": "$3,042.00"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "not_stated"
+  }
+}

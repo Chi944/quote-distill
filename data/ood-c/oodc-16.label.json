@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "TREADWELL TYRES — NEW PLYMOUTH",
+    "raw": "TREADWELL TYRES — NEW PLYMOUTH"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "TT-90342",
+    "raw": "TT-90342"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-09",
+    "raw": "9 Dec 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "265/65R17 all-terrain tyre",
+        "raw": "265/65R17 all-terrain tyre"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "4",
+        "raw": "4"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "329.00",
+        "raw": "$329.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1316.00",
+        "raw": "$1,316.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "fitting and balancing",
+        "raw": "fitting and balancing"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "4",
+        "raw": "4"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "25.00",
+        "raw": "$25.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "100.00",
+        "raw": "$100.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "wheel alignment",
+        "raw": "wheel alignment"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "0.00",
+        "raw": "$0.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "valve replacement",
+        "raw": "valve replacement"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "4",
+        "raw": "4"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "6.50",
+        "raw": "$6.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "26.00",
+        "raw": "$26.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "inclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "188.09",
+      "raw": "$188.09"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "1442.00",
+    "raw": "$1,442.00"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "not_stated"
+  }
+}

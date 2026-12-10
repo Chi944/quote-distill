@@ -35,9 +35,10 @@ def test_no_document_is_a_generator_or_seed_text():
     assert not texts & {r["text"] for r in ood.load(ood.OOD_DIR)}
 
 
-def test_export_writes_both_sets(tmp_path):
-    ood_path, oodb_path, seeds_path = ood.export(tmp_path)
+def test_export_writes_every_set(tmp_path):
+    ood_path, oodb_path, oodc_path, seeds_path = ood.export(tmp_path)
     assert len(oodb_path.read_text(encoding="utf-8").splitlines()) == 30
+    assert len(oodc_path.read_text(encoding="utf-8").splitlines()) == 30
     rows = [json.loads(line) for line in ood_path.open(encoding="utf-8")]
     assert len(rows) == 30 and {r["split"] for r in rows} == {"ood"}
     assert len(seeds_path.read_text(encoding="utf-8").splitlines()) == 5
@@ -107,3 +108,24 @@ def test_set_b_author_script_matches_the_files():
     for id_, _, _, _, body, label in mod.DOCS:
         assert (ood.OODB_DIR / f"{id_}.doc.txt").read_text(encoding="utf-8") == body
         assert json.loads((ood.OODB_DIR / f"{id_}.label.json").read_text(encoding="utf-8")) == label
+
+
+def test_set_c_is_new_and_held_out_from_training():
+    from quote_distill.student.data import HELD_OUT_DIRS
+
+    assert ood.OODC_DIR in HELD_OUT_DIRS
+    c = ood.load(ood.OODC_DIR)
+    assert len(c) == 30 and len({r["text"] for r in c}) == 30
+    earlier = {r["text"] for r in ood.load(ood.OOD_DIR) + ood.load(ood.OODB_DIR)}
+    assert not {r["text"] for r in c} & earlier
+    assert sorted({r["meta"]["locale"] for r in c}) == ["AU", "MY", "NZ", "SG", "US"]
+
+
+def test_set_c_author_script_matches_the_files():
+    spec = importlib.util.spec_from_file_location("oodc_author", ood.OODC_DIR / "author.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    assert len(mod.DOCS) == 30
+    for id_, _, _, _, body, label in mod.DOCS:
+        assert (ood.OODC_DIR / f"{id_}.doc.txt").read_text(encoding="utf-8") == body
+        assert json.loads((ood.OODC_DIR / f"{id_}.label.json").read_text(encoding="utf-8")) == label

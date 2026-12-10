@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Brightpath Learning Academy",
+    "raw": "Brightpath Learning Academy"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "BLA-2026-1209",
+    "raw": "BLA-2026-1209"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-09",
+    "raw": "9 Dec 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "SGD",
+    "raw": "S$"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Participants",
+        "raw": "Participants"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "18",
+        "raw": "18"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "290.00",
+        "raw": "S$290.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "5220.00",
+        "raw": "S$5,220.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Course materials and certificates",
+        "raw": "Course materials and certificates"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "18",
+        "raw": "18"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "set",
+        "raw": "sets"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "25.00",
+        "raw": "S$25.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "450.00",
+        "raw": "S$450.00"
+      }
+    }
+  ],
+  "discounts": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Group booking discount (8%)",
+        "raw": "Group booking discount (8%)"
+      },
+      "kind": "percent",
+      "rate": {
+        "state": "stated",
+        "value": "8",
+        "raw": "8%"
+      },
+      "amount": {
+        "state": "stated",
+        "value": "453.60",
+        "raw": "S$453.60"
+      }
+    }
+  ],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "9",
+      "raw": "9%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "469.48",
+      "raw": "S$469.48"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "5670.00",
+    "raw": "S$5,670.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "5685.88",
+    "raw": "S$5,685.88"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "not_stated"
+  }
+}

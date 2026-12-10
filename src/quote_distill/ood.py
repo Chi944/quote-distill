@@ -1,14 +1,15 @@
 """The out-of-distribution check: the students on quotations the generator didn't write (docs/ood.md).
 
     python -m quote_distill.ood export --out runs/ood          # data/ood and data/seeds as JSONL for student/evaluate.py
-    python -m quote_distill.ood freeze [--set ood-b]           # after the hand check: data/<set>/MANIFEST.sha256
-    python -m quote_distill.ood verify [--set ood-b]           # CI: fails on any change after the freeze
+    python -m quote_distill.ood freeze [--set ood-b|ood-c]     # after the hand check: data/<set>/MANIFEST.sha256
+    python -m quote_distill.ood verify [--set ood-b|ood-c]     # CI: fails on any change after the freeze
     python -m quote_distill.ood report --results results/ood   # docs/ood.md and the README's second table
     python -m quote_distill.ood report --results results/ood --retrained results/v2 --retrained results/v4
                                                      # adds the retrained students' rows, one folder each
 
 The 30 documents in data/ood are written by hand (data/ood/author.py). Set B (data/ood-b) is 30 more,
-written on 2026-12-07 before any retraining aimed at payment terms; it is scored wherever its predictions exist.
+written on 2026-12-07 before any retraining aimed at payment terms; set C (data/ood-c) is 30 more, written on
+2026-12-10 before any work on line items or totals. Each is scored wherever its predictions exist.
 The 5 hand-written seeds are scored beside them, because they are the only other documents the generator didn't
 write and the teacher's pilot already answered them. The teacher can't be run on data/ood (the credits are
 gone), so its row covers the seeds only.
@@ -26,7 +27,12 @@ from .splits import doc_hash
 ROOT = Path(__file__).resolve().parents[2]
 OOD_DIR = ROOT / "data" / "ood"
 OODB_DIR = ROOT / "data" / "ood-b"
-SETS = {"ood": OOD_DIR, "ood-b": OODB_DIR}
+OODC_DIR = ROOT / "data" / "ood-c"
+SETS = {"ood": OOD_DIR, "ood-b": OODB_DIR, "ood-c": OODC_DIR}
+LATER_SETS = {  # written after some students were scored: left out of the report until predictions exist
+    "ood-b": "Hand-written set B, written before retraining for payment terms (30 documents)",
+    "ood-c": "Hand-written set C, written before work on line items and totals (30 documents)",
+}
 SEEDS_DIR = ROOT / "data" / "seeds"
 OOD_DOC = ROOT / "docs" / "ood.md"
 README = ROOT / "README.md"
@@ -68,7 +74,7 @@ def load(folder: Path) -> list[dict]:
 def export(out: Path) -> list[Path]:
     out.mkdir(parents=True, exist_ok=True)
     written = []
-    for folder, name in ((OOD_DIR, "ood"), (OODB_DIR, "ood-b"), (SEEDS_DIR, "seeds")):
+    for folder, name in ((OOD_DIR, "ood"), (OODB_DIR, "ood-b"), (OODC_DIR, "ood-c"), (SEEDS_DIR, "seeds")):
         if not (folder / "manifest.json").exists():
             continue
         path = out / f"{name}.jsonl"
@@ -152,7 +158,7 @@ def systems_for(name: str, ids: list[str], results: Path, retrained: Path | list
             else:
                 path, suffix, label = folder / name / f"predictions-{key}.jsonl", f"-{folder.name}", \
                     retrained_label(folder.name, key)
-            if (folder is not None or name == "ood-b") and not path.exists():
+            if (folder is not None or name in LATER_SETS) and not path.exists():
                 continue
             preds, latency = predictions(path, ids)
             rows.append(System(key + suffix, NAMES[key] + label, path, preds, latency, ""))
@@ -165,10 +171,11 @@ def report(results: Path, retrained: Path | list[Path] | None = None) -> list[st
         raise Refusal("data/ood isn't as frozen after the hand check: " + "; ".join(problems[:5]))
     sets = [("ood", OOD_DIR, "Hand-written, out-of-distribution (30 documents)")]
     folders = [retrained] if isinstance(retrained, Path) else list(retrained or [])
-    if any((f / "ood-b").is_dir() for f in (results, *folders)):
-        if problems := verify(OODB_DIR):
-            raise Refusal("data/ood-b isn't as frozen after the hand check: " + "; ".join(problems[:5]))
-        sets.append(("ood-b", OODB_DIR, "Hand-written set B, written before retraining for payment terms (30 documents)"))
+    for name, title in LATER_SETS.items():
+        if any((f / name).is_dir() for f in (results, *folders)):
+            if problems := verify(SETS[name]):
+                raise Refusal(f"data/{name} isn't as frozen after the hand check: " + "; ".join(problems[:5]))
+            sets.append((name, SETS[name], title))
     sets.append(("seeds", SEEDS_DIR, "Hand-written seeds (5 documents)"))
     out, readme = ["Every rate is numerator/denominator; a missing or unparseable output counts as wrong in every "
                    "field. Latency is onnxruntime on the scoring machine's CPU.", ""], []

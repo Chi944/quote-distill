@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Brightspark Electrical Pty Ltd",
+    "raw": "Brightspark Electrical Pty Ltd"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "4471",
+    "raw": "4471"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-08",
+    "raw": "8/12/2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Electrician",
+        "raw": "Electrician"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "14",
+        "raw": "14"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "hour",
+        "raw": "hrs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "98.00",
+        "raw": "$98.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1372.00",
+        "raw": "$1,372.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Apprentice",
+        "raw": "Apprentice"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "14",
+        "raw": "14"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "hour",
+        "raw": "hrs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "55.00",
+        "raw": "$55.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "770.00",
+        "raw": "$770.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Switchboard upgrade kit",
+        "raw": "Switchboard upgrade kit"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "ea"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "1240.00",
+        "raw": "$1,240.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1240.00",
+        "raw": "$1,240.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "RCBO safety switches",
+        "raw": "RCBO safety switches"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "8",
+        "raw": "8"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "ea"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "68.50",
+        "raw": "$68.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "548.00",
+        "raw": "$548.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Cable 2.5mm TPS",
+        "raw": "Cable 2.5mm TPS"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "2",
+        "raw": "2"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "roll",
+        "raw": "rolls"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "189.00",
+        "raw": "$189.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "378.00",
+        "raw": "$378.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "430.80",
+      "raw": "$430.80"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "4308.00",
+    "raw": "$4,308.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "4738.80",
+    "raw": "$4,738.80"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P30D",
+    "raw": "Valid 30 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "7 day payment terms from invoice",
+    "raw": "7 day payment terms from invoice."
+  }
+}

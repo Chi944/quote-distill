@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Oriole Packaging",
+    "raw": "Oriole Packaging"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "OP-77120",
+    "raw": "OP-77120"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-09",
+    "raw": "9 December 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "SGD",
+    "raw": "SGD"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Bubble wrap roll 1m x 100m",
+        "raw": "Bubble wrap roll 1m x 100m"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "12",
+        "raw": "12"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "roll",
+        "raw": "rolls"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "38.00",
+        "raw": "$38.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "not_stated"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "OPP tape 48mm clear",
+        "raw": "OPP tape 48mm clear"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "144",
+        "raw": "144"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "roll",
+        "raw": "rolls"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "1.20",
+        "raw": "$1.20"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "not_stated"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Kraft paper 900mm",
+        "raw": "Kraft paper 900mm"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "3",
+        "raw": "3"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "roll",
+        "raw": "rolls"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "64.00",
+        "raw": "$64.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "not_stated"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "73.87",
+      "raw": "$73.87"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "820.80",
+    "raw": "$820.80"
+  },
+  "total": {
+    "state": "stated",
+    "value": "894.67",
+    "raw": "$894.67"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P14D",
+    "raw": "holds 14 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "cash on delivery",
+    "raw": "cash on delivery."
+  }
+}

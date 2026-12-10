@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "MIDLAND BEARING & POWER TRANSMISSION",
+    "raw": "MIDLAND BEARING & POWER TRANSMISSION"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "Q-118204",
+    "raw": "Q-118204"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-10",
+    "raw": "12/10/2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Ball bearing, sealed",
+        "raw": "Ball bearing, sealed"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "40",
+        "raw": "40"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "6.85",
+        "raw": "$6.85"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "274.00",
+        "raw": "$274.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Ball bearing, shielded",
+        "raw": "Ball bearing, shielded"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "12",
+        "raw": "12"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "18.40",
+        "raw": "$18.40"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "220.80",
+        "raw": "$220.80"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Pillow block, 1-1/2 in",
+        "raw": "Pillow block, 1-1/2 in"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "42.75",
+        "raw": "$42.75"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "256.50",
+        "raw": "$256.50"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "V-belt",
+        "raw": "V-belt"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "20",
+        "raw": "20"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "11.90",
+        "raw": "$11.90"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "238.00",
+        "raw": "$238.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Wedge belt",
+        "raw": "Wedge belt"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "10",
+        "raw": "10"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "14.25",
+        "raw": "$14.25"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "142.50",
+        "raw": "$142.50"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Roller chain, 10 ft",
+        "raw": "Roller chain, 10 ft"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "4",
+        "raw": "4"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "36.60",
+        "raw": "$36.60"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "146.40",
+        "raw": "$146.40"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Taper bushing",
+        "raw": "Taper bushing"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "8",
+        "raw": "8"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "22.30",
+        "raw": "$22.30"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "178.40",
+        "raw": "$178.40"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "QD bushing",
+        "raw": "QD bushing"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "5",
+        "raw": "5"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "31.10",
+        "raw": "$31.10"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "155.50",
+        "raw": "$155.50"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Grease, 14 oz tube",
+        "raw": "Grease, 14 oz tube"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "24",
+        "raw": "24"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "5.95",
+        "raw": "$5.95"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "142.80",
+        "raw": "$142.80"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "1754.90",
+    "raw": "$1,754.90"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P30D",
+    "raw": "firm 30 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "terms net 30, fob our warehouse",
+    "raw": "Terms net 30, FOB our warehouse."
+  }
+}
