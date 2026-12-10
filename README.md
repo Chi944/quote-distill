@@ -32,7 +32,7 @@ quote-distill-generate --n 500 --seed 1 --split dev --out data/generated/dev
 
 ## Off the generator's distribution
 
-The test set above comes from the generator the students trained on. These are 30 quotations written by hand in layouts the generator never produces, plus the 5 hand-written seeds ([docs/ood.md](docs/ood.md)). The "v2 data" rows are the retrained students the live demo uses; on the 300-document test set they score 300/300 (tagger) and 275/300 (generative) whole documents exact ([docs/generator-v2.md](docs/generator-v2.md#results)):
+The test set above comes from the generator the students trained on. These are 30 quotations written by hand in layouts the generator never produces, plus the 5 hand-written seeds ([docs/ood.md](docs/ood.md)). The "v2 data" rows are the students retrained on generator v2; on the 300-document test set they score 300/300 (tagger) and 275/300 (generative) whole documents exact ([docs/generator-v2.md](docs/generator-v2.md#results)). The live demo uses that generative student and, since 2026-12-10, a tagger retrained on generator v4, which reads payment terms on set B right 19/30 times against 7/30 for the v2 tagger, with test still 300/300 ([docs/generator-v4.md](docs/generator-v4.md#results)):
 
 <!-- ood:start -->
 **Hand-written, out-of-distribution (30 documents)**
@@ -41,15 +41,15 @@ The test set above comes from the generator the students trained on. These are 3
 |---|---|---|---|---|---|
 | Student: encoder tagger (v1 data) | 565/888 (63.6%) | 0.452 | 22/30 (73.3%) | 0/30 (0.0%) | 50 ms median |
 | Student: generative (v1 data) | 450/780 (57.7%) | 0.524 | 10/30 (33.3%) | 0/30 (0.0%) | 10.7 s median |
-| Student: encoder tagger (v2 data, live demo) | 619/876 (70.7%) | 0.675 | 24/30 (80.0%) | 1/30 (3.3%) | 32 ms median |
-| Student: generative (v2 data, live demo) | 570/780 (73.1%) | 0.518 | 17/30 (56.7%) | 1/30 (3.3%) | 9.0 s median |
+| Student: encoder tagger (v2 data) | 619/876 (70.7%) | 0.675 | 24/30 (80.0%) | 1/30 (3.3%) | 32 ms median |
+| Student: generative (v2 data) | 570/780 (73.1%) | 0.518 | 17/30 (56.7%) | 1/30 (3.3%) | 9.0 s median |
 
 **Hand-written set B, written before retraining for payment terms (30 documents)**
 
 | Model | Per-field exact match | Line-item F1 | Arithmetic agrees with gold | Whole document exact | Latency per doc (CPU) |
 |---|---|---|---|---|---|
-| Student: encoder tagger (v2 data, live demo) | 571/966 (59.1%) | 0.542 | 20/30 (66.7%) | 1/30 (3.3%) | 31 ms median |
-| Student: generative (v2 data, live demo) | 485/774 (62.7%) | 0.338 | 9/30 (30.0%) | 0/30 (0.0%) | 7.3 s median |
+| Student: encoder tagger (v2 data) | 571/966 (59.1%) | 0.542 | 20/30 (66.7%) | 1/30 (3.3%) | 31 ms median |
+| Student: generative (v2 data) | 485/774 (62.7%) | 0.338 | 9/30 (30.0%) | 0/30 (0.0%) | 7.3 s median |
 
 **Hand-written seeds (5 documents)**
 
@@ -58,8 +58,8 @@ The test set above comes from the generator the students trained on. These are 3
 | Teacher: Claude Haiku (pilot run) | 156/157 (99.4%) | 1.000 | 5/5 (100.0%) | 3/5 (60.0%) | not measured |
 | Student: encoder tagger (v1 data) | 108/193 (56.0%) | 0.800 | 4/5 (80.0%) | 1/5 (20.0%) | 58 ms median |
 | Student: generative (v1 data) | 80/157 (51.0%) | 0.615 | 2/5 (40.0%) | 1/5 (20.0%) | 14.9 s median |
-| Student: encoder tagger (v2 data, live demo) | 127/193 (65.8%) | 0.800 | 4/5 (80.0%) | 2/5 (40.0%) | 49 ms median |
-| Student: generative (v2 data, live demo) | 152/157 (96.8%) | 0.882 | 3/5 (60.0%) | 1/5 (20.0%) | 12.8 s median |
+| Student: encoder tagger (v2 data) | 127/193 (65.8%) | 0.800 | 4/5 (80.0%) | 2/5 (40.0%) | 49 ms median |
+| Student: generative (v2 data) | 152/157 (96.8%) | 0.882 | 3/5 (60.0%) | 1/5 (20.0%) | 12.8 s median |
 <!-- ood:end -->
 
 ## Docs

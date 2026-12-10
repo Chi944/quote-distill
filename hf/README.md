@@ -25,7 +25,8 @@ Two small models that extract supplier quotations into structured JSON in the br
 |---|---|---|---|---|
 | `tagger/` | Encoder tagger, 32M parameters | [jhu-clsp/ettin-encoder-32m](https://huggingface.co/jhu-clsp/ettin-encoder-32m) (MIT) | Marks each field's span in the text; deterministic code turns the spans into JSON | `onnx/model.onnx`, float32, 128 MB |
 | `generative/` | Generative, 362M parameters | [HuggingFaceTB/SmolLM2-360M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct) (Apache-2.0) | Writes the JSON directly | `onnx/model_q4.onnx` with `model_q4.onnx_data`, 4-bit, 387 MB |
-| `v2/tagger/`, `v2/generative/` | The same two models, retrained on the wider generator v2 | as above | as above | the same file names. **The live demo loads these** since 2026-11-15 |
+| `v2/tagger/`, `v2/generative/` | The same two models, retrained on the wider generator v2 | as above | as above | the same file names. **The live demo loads `v2/generative/`** (and loaded `v2/tagger/` from 2026-11-15 to 2026-12-10) |
+| `v3/tagger/`, `v4/tagger/` | The tagger retrained on generators v3 and v4 (payment terms written many ways) | as above | as above | `onnx/model.onnx` only. **The live demo loads `v4/tagger/`** since 2026-12-10; v3 lost 36/300 test documents and is kept for the record |
 
 The top-level `tagger/` and `generative/` are the first published students, kept so the published results stay reproducible. The `v2/` students do better on hand-written quotations in new layouts; see [docs/generator-v2.md](https://github.com/Chi944/quote-distill/blob/main/docs/generator-v2.md).
 

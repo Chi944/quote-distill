@@ -1,9 +1,10 @@
 name: pages
 
 # Builds the demo and publishes it with GitHub Pages. The page loads its models from MODEL_BASE (a repository
-# variable, e.g. https://huggingface.co/<user>/<repo>/resolve/main/), which must be public and hold tagger/ and
-# generative/ folders. MODEL_SET picks the folder under it: "v2/" for the students retrained on generator v2
-# (docs/generator-v2.md), or "" for the first published ones. Needs Settings > Pages > Source: GitHub Actions.
+# variable, e.g. https://huggingface.co/<user>/<repo>/resolve/main/), which must be public and hold the
+# model folders. TAGGER and GENERATIVE pick each model's folder under it: since 2026-12-10 the tagger retrained on
+# generator v4 (docs/generator-v4.md) and the generative student retrained on v2 (docs/generator-v2.md). Roll back with
+# TAGGER: v2/tagger, or tagger and generative for the first published ones. Needs Settings > Pages > Source: GitHub Actions.
 
 on:
   push:
@@ -32,13 +33,18 @@ jobs:
           cache-dependency-path: demo/package-lock.json
       - run: npm ci --ignore-scripts
         working-directory: demo
-      - name: Pick the model folder
+      - name: Pick the model folders
         env:
           MODEL_BASE: ${{ vars.MODEL_BASE }}
-          MODEL_SET: v2/
+          TAGGER: v4/tagger
+          GENERATIVE: v2/generative
         run: |
           base="${MODEL_BASE%/}"
-          echo "VITE_MODEL_BASE=${base:+$base/$MODEL_SET}" >> "$GITHUB_ENV"
+          echo "VITE_MODEL_BASE=${base:+$base/}" >> "$GITHUB_ENV"
+          if [ -n "$base" ]; then
+            echo "VITE_TAGGER_PATH=$TAGGER" >> "$GITHUB_ENV"
+            echo "VITE_GENERATIVE_PATH=$GENERATIVE" >> "$GITHUB_ENV"
+          fi
       - run: npm run build
         working-directory: demo
       - uses: actions/upload-pages-artifact@v3
