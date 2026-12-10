@@ -1,0 +1,42 @@
+{
+  "docs": "data/test/docs.jsonl",
+  "evaluation": true,
+  "students": {
+    "tagger": {
+      "documents": 300,
+      "per_field_exact": "3300/3300 (100.0%)",
+      "line_item_f1": 1.0,
+      "arithmetic_consistent": "274/300 (91.3%)",
+      "arithmetic_agrees": "300/300 (100.0%)",
+      "exact_documents": "299/300 (99.7%)",
+      "parsed": "300/300 (100.0%)",
+      "latency_s": {
+        "median": 0.042,
+        "p90": 0.085
+      },
+      "model_file": {
+        "name": "model.onnx",
+        "sha256": "be1f612950e968991a77c8131871883e08c09b396024282630c419e70c3d1798"
+      },
+      "readme_row": "| Student: tagger (CPU, onnxruntime) | 3300/3300 (100.0%) | 1.0 | 274/300 (91.3%) | 299/300 (99.7%) | 0.042 s median | $0 |"
+    },
+    "generative": {
+      "documents": 300,
+      "per_field_exact": "3256/3300 (98.7%)",
+      "line_item_f1": 0.989,
+      "arithmetic_consistent": "267/300 (89.0%)",
+      "arithmetic_agrees": "293/300 (97.7%)",
+      "exact_documents": "278/300 (92.7%)",
+      "parsed": "297/300 (99.0%)",
+      "latency_s": {
+        "median": 13.945,
+        "p90": 25.903
+      },
+      "model_file": {
+        "name": "model_q4.onnx",
+        "sha256": "82c26fafcb718fce64373f2f9bfc9d6e20b078350e1489bfbd94e3279a150caf"
+      },
+      "readme_row": "| Student: generative (CPU, onnxruntime) | 3256/3300 (98.7%) | 0.989 | 267/300 (89.0%) | 278/300 (92.7%) | 13.945 s median | $0 |"
+    }
+  }
+}
