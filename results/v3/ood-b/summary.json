@@ -1,0 +1,24 @@
+{
+  "docs": "runs/ood/ood-b.jsonl",
+  "evaluation": false,
+  "students": {
+    "tagger": {
+      "documents": 30,
+      "per_field_exact": "261/330 (79.1%)",
+      "line_item_f1": 0.58,
+      "arithmetic_consistent": "21/30 (70.0%)",
+      "arithmetic_agrees": "21/30 (70.0%)",
+      "exact_documents": "2/30 (6.7%)",
+      "parsed": "30/30 (100.0%)",
+      "latency_s": {
+        "median": 0.014,
+        "p90": 0.02
+      },
+      "model_file": {
+        "name": "model.onnx",
+        "sha256": "940e7eb379863b658f0aae81c2576a1e3a56301c080e7937d7a4ec64db345414"
+      },
+      "readme_row": "| Student: tagger (CPU, onnxruntime) | 261/330 (79.1%) | 0.58 | 21/30 (70.0%) | 2/30 (6.7%) | 0.014 s median | $0 |"
+    }
+  }
+}
