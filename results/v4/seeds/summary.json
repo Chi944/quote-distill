@@ -11,14 +11,14 @@
       "exact_documents": "1/5 (20.0%)",
       "parsed": "5/5 (100.0%)",
       "latency_s": {
-        "median": 0.076,
-        "p90": 0.173
+        "median": 0.051,
+        "p90": 0.105
       },
       "model_file": {
         "name": "model.onnx",
         "sha256": "ae1a4de34d2aea2f89afcb2b1f59bc44d86ffc02b4b0d23fd152121a96668eb1"
       },
-      "readme_row": "| Student: tagger (CPU, onnxruntime) | 50/55 (90.9%) | 0.769 | 3/5 (60.0%) | 1/5 (20.0%) | 0.076 s median | $0 |"
+      "readme_row": "| Student: tagger (CPU, onnxruntime) | 50/55 (90.9%) | 0.769 | 3/5 (60.0%) | 1/5 (20.0%) | 0.051 s median | $0 |"
     }
   }
 }

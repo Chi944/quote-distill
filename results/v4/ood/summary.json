@@ -4,21 +4,21 @@
   "students": {
     "tagger": {
       "documents": 30,
-      "per_field_exact": "258/330 (78.2%)",
+      "per_field_exact": "269/330 (81.5%)",
       "line_item_f1": 0.663,
       "arithmetic_consistent": "22/30 (73.3%)",
       "arithmetic_agrees": "22/30 (73.3%)",
       "exact_documents": "1/30 (3.3%)",
       "parsed": "30/30 (100.0%)",
       "latency_s": {
-        "median": 0.026,
-        "p90": 0.04
+        "median": 0.03,
+        "p90": 0.043
       },
       "model_file": {
         "name": "model.onnx",
         "sha256": "ae1a4de34d2aea2f89afcb2b1f59bc44d86ffc02b4b0d23fd152121a96668eb1"
       },
-      "readme_row": "| Student: tagger (CPU, onnxruntime) | 258/330 (78.2%) | 0.663 | 22/30 (73.3%) | 1/30 (3.3%) | 0.026 s median | $0 |"
+      "readme_row": "| Student: tagger (CPU, onnxruntime) | 269/330 (81.5%) | 0.663 | 22/30 (73.3%) | 1/30 (3.3%) | 0.03 s median | $0 |"
     }
   }
 }
