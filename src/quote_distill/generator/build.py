@@ -80,8 +80,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--n", type=int, default=500)
     parser.add_argument("--seed", type=int, default=1)
     parser.add_argument("--split", choices=["dev", "train", "test-candidates"], default="dev")
-    parser.add_argument("--style", choices=["v1", "v2", "v3"], default="v1",
-                        help="v2 adds layouts and vocabulary; v3 adds composed payment terms to v2; v1 is unchanged")
+    parser.add_argument("--style", choices=["v1", "v2", "v3", "v4"], default="v1",
+                        help="v2 adds layouts and vocabulary; v3 adds composed payment terms to v2; "
+                        "v4 adds the early-payment discount clause back to v3; v1 is unchanged")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args(argv)
 
