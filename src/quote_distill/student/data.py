@@ -39,7 +39,10 @@ DEV_V2 = {"n": 1_000, "seed": 4, "split": "dev", "style": "v2"}
 # Generator v3: v2 plus composed payment terms and how they are printed (generator/vocab_v3.py).
 TRAIN_V3 = {"n": 12_000, "seed": 5, "split": "train", "style": "v3"}
 DEV_V3 = {"n": 1_000, "seed": 6, "split": "dev", "style": "v3"}
-CONFIGS = {"v1": (TRAIN, DEV), "v2": (TRAIN_V2, DEV_V2), "v3": (TRAIN_V3, DEV_V3)}
+# Generator v4: v3 plus the early-payment discount clause in payment terms, which v3 dropped (docs/generator-v4.md).
+TRAIN_V4 = {"n": 12_000, "seed": 7, "split": "train", "style": "v4"}
+DEV_V4 = {"n": 1_000, "seed": 8, "split": "dev", "style": "v4"}
+CONFIGS = {"v1": (TRAIN, DEV), "v2": (TRAIN_V2, DEV_V2), "v3": (TRAIN_V3, DEV_V3), "v4": (TRAIN_V4, DEV_V4)}
 
 
 def held_out_lines(dirs: list[Path] = HELD_OUT_DIRS) -> set[str]:

@@ -86,9 +86,13 @@ LABELS = ["Terms", "Payment", "Payment terms", "Billing", "Settlement", "Terms o
 LEADS = ["Notes:", "Remarks:", "Terms and conditions:", "Conditions:"]
 
 
-def terms_block(rng: random.Random, locale: str, validity_raw: str | None, payment_word: str
+def terms_block(rng: random.Random, locale: str, validity_raw: str | None, payment_word: str, suffix: str = ""
                 ) -> tuple[str | None, list[str]]:
-    """(payment raw, printed lines) for the validity and payment terms of one v3 document."""
+    """(payment raw, printed lines) for the validity and payment terms of one v3 document.
+
+    `suffix` (v4) is added to the payment terms when there are any, e.g. an early-payment discount clause, which the
+    schema keeps inside payment_terms. It draws nothing from `rng`, so v3 output is unchanged.
+    """
     payment_raw, phrase = None, None
     if rng.random() < 0.8:
         style = rng.random()
@@ -101,6 +105,9 @@ def terms_block(rng: random.Random, locale: str, validity_raw: str | None, payme
         else:
             payment_raw = term_sentence(rng, locale)
             phrase = f"{payment_raw}."
+        if suffix:
+            payment_raw += suffix
+            phrase = phrase[:-1] + suffix + "."
     parts = [p for p in (f"{validity_raw}." if validity_raw else None, phrase) if p]
     if len(parts) == 2 and rng.random() < 0.6:
         if rng.random() < 0.4:
@@ -110,3 +117,10 @@ def terms_block(rng: random.Random, locale: str, validity_raw: str | None, payme
             line = f"{rng.choice(LEADS)} {line}"
         return payment_raw, [line]
     return payment_raw, parts
+
+
+def early_discount(rng: random.Random) -> str:
+    """v4: the early-payment discount clause v1 and v2 add to 15% of payment terms ('' otherwise)."""
+    if rng.random() < 0.15:
+        return f"; {rng.choice(['2', '2.5', '3'])}% discount if paid within {rng.choice([7, 10, 14])} days"
+    return ""

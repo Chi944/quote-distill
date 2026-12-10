@@ -150,3 +150,26 @@ def test_v3_prints_payment_terms_many_ways(batch_v3):
     sentences = sum(r["label"]["payment_terms"]["raw"].startswith(("Payment ", "Invoices", "Balance", "A ", "Please", "Pay "))
                     for r in terms)
     assert labelled >= len(terms) // 5 and sentences >= len(terms) // 5
+
+
+# ---------- generator v4 ----------
+
+def test_v3_output_is_unchanged_by_v4():
+    """Style v3 must keep producing the documents the published v3 tagger trained on."""
+    import hashlib
+    kept, _ = generate(100, seed=7, split="dev", style="v3")
+    digest = hashlib.sha256(json.dumps(kept, sort_keys=True).encode()).hexdigest()
+    assert digest == "687070b94a4fa6201bbf28482d6732c3e9d5cc7ac338b0ab07b5870bb1f649a3"
+
+
+def test_v4_puts_the_early_payment_discount_back_into_payment_terms():
+    kept, stats = generate(N, seed=7, split="dev", style="v4")
+    assert stats["n_rejected"] == 0, stats["rejected_examples"]
+    terms = [r["label"]["payment_terms"]["raw"] for r in kept if r["label"]["payment_terms"]["state"] == "stated"]
+    clause = [t for t in terms if "% discount if paid within" in t]
+    assert len(terms) // 12 <= len(clause) <= len(terms) // 4
+    for r in kept:
+        raw = r["label"]["payment_terms"].get("raw")
+        if raw and "% discount if paid within" in raw:
+            assert raw in r["text"]
+            assert not any("if paid within" in (d["description"].get("raw") or "") for d in r["label"]["discounts"])
