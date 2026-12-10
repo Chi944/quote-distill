@@ -65,15 +65,20 @@ describe.skipIf(!ready)("the page in a browser", () => {
     // Stands in for a Hugging Face repo: the model folders under <base>/{tagger,generative}/ on another path.
     const port = 4179;
     const base = `http://localhost:${port}/hub/user/repo/resolve/main/`;
+    // Each model from its own retrain folder, as pages.yml sets it.
     process.env.VITE_MODEL_BASE = base;
+    process.env.VITE_TAGGER_PATH = "v4/tagger";
+    process.env.VITE_GENERATIVE_PATH = "v2/generative";
     try {
       await build({ root: ROOT, logLevel: "warn", build: { outDir: out, emptyOutDir: true } });
     } finally {
       delete process.env.VITE_MODEL_BASE;
+      delete process.env.VITE_TAGGER_PATH;
+      delete process.env.VITE_GENERATIVE_PATH;
     }
     const hub = join(out, "hub", "user", "repo", "resolve", "main");
-    cpSync(join(MODELS, "tiny-tagger"), join(hub, "tagger"), { recursive: true });
-    cpSync(join(MODELS, "tiny-generative"), join(hub, "generative"), { recursive: true });
+    cpSync(join(MODELS, "tiny-tagger"), join(hub, "v4", "tagger"), { recursive: true });
+    cpSync(join(MODELS, "tiny-generative"), join(hub, "v2", "generative"), { recursive: true });
     const server = await preview({ root: ROOT, logLevel: "warn", build: { outDir: out }, preview: { port, strictPort: true } });
     const browser = await chromium.launch({ executablePath: CHROMIUM });
     try {
@@ -86,8 +91,8 @@ describe.skipIf(!ready)("the page in a browser", () => {
       await page.click("#run");
       await page.waitForSelector("#generative .status.done, #generative .status.bad", { timeout: 120_000 });
       expect(await page.textContent("#tagger .status")).toBe("Done.");
-      expect(models).toContain("/hub/user/repo/resolve/main/tagger/onnx/model.onnx");
-      expect(models).toContain("/hub/user/repo/resolve/main/generative/onnx/model_q4.onnx");
+      expect(models).toContain("/hub/user/repo/resolve/main/v4/tagger/onnx/model.onnx");
+      expect(models).toContain("/hub/user/repo/resolve/main/v2/generative/onnx/model_q4.onnx");
     } finally {
       await browser.close();
       await new Promise((r) => server.httpServer.close(r));

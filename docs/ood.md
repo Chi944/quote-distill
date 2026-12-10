@@ -48,7 +48,7 @@ The students run in GitHub Actions ([`.github/workflows/ood.yml`](../.github/wor
 python -m quote_distill.ood report --results results/ood --retrained results/v2
 ```
 
-`--retrained` is optional. With it, the students retrained on generator v2 ([generator-v2.md](generator-v2.md)), which the live demo loads, get their own rows beside the published ones.
+`--retrained` is optional. With it, the students retrained on generator v2 ([generator-v2.md](generator-v2.md)), get their own rows beside the published ones. The demo's v4 tagger is compared in [generator-v4.md](generator-v4.md#results).
 
 It refuses unless `data/ood` matches its frozen manifest. The teacher can't be re-run (the credits are gone), so its row covers the seeds only, from the pilot.
 
@@ -63,12 +63,12 @@ Every rate is numerator/denominator; a missing or unparseable output counts as w
 |---|---|---|---|---|---|
 | Student: encoder tagger (v1 data) | 565/888 (63.6%) | 0.452 | 22/30 (73.3%) | 0/30 (0.0%) | 50 ms median |
 | Student: generative (v1 data) | 450/780 (57.7%) | 0.524 | 10/30 (33.3%) | 0/30 (0.0%) | 10.7 s median |
-| Student: encoder tagger (v2 data, live demo) | 619/876 (70.7%) | 0.675 | 24/30 (80.0%) | 1/30 (3.3%) | 32 ms median |
-| Student: generative (v2 data, live demo) | 570/780 (73.1%) | 0.518 | 17/30 (56.7%) | 1/30 (3.3%) | 9.0 s median |
+| Student: encoder tagger (v2 data) | 619/876 (70.7%) | 0.675 | 24/30 (80.0%) | 1/30 (3.3%) | 32 ms median |
+| Student: generative (v2 data) | 570/780 (73.1%) | 0.518 | 17/30 (56.7%) | 1/30 (3.3%) | 9.0 s median |
 
 Whole-document exact by locale:
 
-| Locale | n | Student: encoder tagger (v1 data) | Student: generative (v1 data) | Student: encoder tagger (v2 data, live demo) | Student: generative (v2 data, live demo) |
+| Locale | n | Student: encoder tagger (v1 data) | Student: generative (v1 data) | Student: encoder tagger (v2 data) | Student: generative (v2 data) |
 |---|---|---|---|---|---|
 | AU | 6 | 0/6 (0.0%) | 0/6 (0.0%) | 0/6 (0.0%) | 0/6 (0.0%) |
 | MY | 6 | 0/6 (0.0%) | 0/6 (0.0%) | 0/6 (0.0%) | 0/6 (0.0%) |
@@ -146,7 +146,7 @@ Whole-document exact by locale:
 
 </details>
 
-<details><summary>Student: encoder tagger (v2 data, live demo): 29 of 30 documents not exact</summary>
+<details><summary>Student: encoder tagger (v2 data): 29 of 30 documents not exact</summary>
 
 - **ood-01**: `quote_number` gold ('NVT/AV/2611-07',) vs ('NV',); `payment_terms` gold ('50% deposit, balance on installation',) vs ('balance on installation',); `gst.amount` gold ('119.12',) vs not_stated; `line_items[0].description` gold ('65-inch interactive display',) vs ('-',); `line_items[0].quantity` gold ('3',) vs not_stated; `line_items[0].unit` gold ('each',) vs not_stated; and 33 more
 - **ood-03**: `quote_number` gold ('MCS-Q-0918',) vs ('-Q-0918',); `payment_terms` gold ('payment within 7 days of delivery',) vs ('payment within 7 days of',)
@@ -180,7 +180,7 @@ Whole-document exact by locale:
 
 </details>
 
-<details><summary>Student: generative (v2 data, live demo): 29 of 30 documents not exact</summary>
+<details><summary>Student: generative (v2 data): 29 of 30 documents not exact</summary>
 
 - **ood-01** (no output): `supplier` gold ('Novatone AV Rentals Pte. Ltd.',) vs <missing>; `quote_number` gold ('NVT/AV/2611-07',) vs <missing>; `date` gold ('2026-11-03',) vs <missing>; `currency` gold ('SGD',) vs <missing>; `subtotal` gold ('1323.50',) vs <missing>; `total` gold ('1442.62',) vs <missing>; and 17 more
 - **ood-03**: `payment_terms` gold ('payment within 7 days of delivery',) vs not_stated
@@ -218,12 +218,12 @@ Whole-document exact by locale:
 
 | Model | Per-field exact match | Line-item F1 | Arithmetic agrees with gold | Whole document exact | Latency per doc (CPU) |
 |---|---|---|---|---|---|
-| Student: encoder tagger (v2 data, live demo) | 571/966 (59.1%) | 0.542 | 20/30 (66.7%) | 1/30 (3.3%) | 31 ms median |
-| Student: generative (v2 data, live demo) | 485/774 (62.7%) | 0.338 | 9/30 (30.0%) | 0/30 (0.0%) | 7.3 s median |
+| Student: encoder tagger (v2 data) | 571/966 (59.1%) | 0.542 | 20/30 (66.7%) | 1/30 (3.3%) | 31 ms median |
+| Student: generative (v2 data) | 485/774 (62.7%) | 0.338 | 9/30 (30.0%) | 0/30 (0.0%) | 7.3 s median |
 
 Whole-document exact by locale:
 
-| Locale | n | Student: encoder tagger (v2 data, live demo) | Student: generative (v2 data, live demo) |
+| Locale | n | Student: encoder tagger (v2 data) | Student: generative (v2 data) |
 |---|---|---|---|
 | AU | 6 | 1/6 (16.7%) | 0/6 (0.0%) |
 | MY | 6 | 0/6 (0.0%) | 0/6 (0.0%) |
@@ -231,7 +231,7 @@ Whole-document exact by locale:
 | SG | 6 | 0/6 (0.0%) | 0/6 (0.0%) |
 | US | 6 | 0/6 (0.0%) | 0/6 (0.0%) |
 
-<details><summary>Student: encoder tagger (v2 data, live demo): 29 of 30 documents not exact</summary>
+<details><summary>Student: encoder tagger (v2 data): 29 of 30 documents not exact</summary>
 
 - **oodb-01**: `supplier` gold ('Brightwave Aircon Services',) vs ('Services',); `quote_number` gold ('BWA-2212',) vs ('WA',); `date` gold ('2026-12-02',) vs not_stated; `subtotal` gold ('2875.00',) vs not_stated; `total` gold ('3133.75',) vs not_stated; `validity` gold ('P14D',) vs not_stated; and 28 more
 - **oodb-02**: `date` gold ('2026-12-01',) vs ('2026-12-19',); `validity` gold not_stated vs ('P7D',); `payment_terms` gold ('30% deposit to confirm, remainder on the event day',) vs ('deposit to confirm, remainder on the event day',); `gst.rate` gold ('9',) vs ('5',); `line_items[0].description` gold ('Buffet set B (min. 40 pax)',) vs ('Buffet set B (min. 40',); `line_items[0].quantity` gold ('40',) vs not_stated; and 26 more
@@ -265,7 +265,7 @@ Whole-document exact by locale:
 
 </details>
 
-<details><summary>Student: generative (v2 data, live demo): 30 of 30 documents not exact</summary>
+<details><summary>Student: generative (v2 data): 30 of 30 documents not exact</summary>
 
 - **oodb-01** (schema-invalid): `supplier` gold ('Brightwave Aircon Services',) vs ('Kelvin (Brightwave Aircon Services)',); `quote_number` gold ('BWA-2212',) vs not_stated; `subtotal` gold ('2875.00',) vs not_stated; `total` gold ('3133.75',) vs not_stated; `validity` gold ('P14D',) vs ('2026-12-31',); `payment_terms` gold ('pay by paynow after installation',) vs not_stated; and 23 more
 - **oodb-02**: `date` gold ('2026-12-01',) vs ('2026-12-19',); `subtotal` gold ('1034.00',) vs not_stated; `validity` gold not_stated vs ('P7D',); `payment_terms` gold ('30% deposit to confirm, remainder on the event day',) vs not_stated; `line_items[0].description` gold ('Buffet set B (min. 40 pax)',) vs ('Buffet set B',); `line_items[2].quantity` gold ('1',) vs not_stated; and 4 more
@@ -307,12 +307,12 @@ Whole-document exact by locale:
 | Teacher: Claude Haiku (pilot run) | 156/157 (99.4%) | 1.000 | 5/5 (100.0%) | 3/5 (60.0%) | not measured |
 | Student: encoder tagger (v1 data) | 108/193 (56.0%) | 0.800 | 4/5 (80.0%) | 1/5 (20.0%) | 58 ms median |
 | Student: generative (v1 data) | 80/157 (51.0%) | 0.615 | 2/5 (40.0%) | 1/5 (20.0%) | 14.9 s median |
-| Student: encoder tagger (v2 data, live demo) | 127/193 (65.8%) | 0.800 | 4/5 (80.0%) | 2/5 (40.0%) | 49 ms median |
-| Student: generative (v2 data, live demo) | 152/157 (96.8%) | 0.882 | 3/5 (60.0%) | 1/5 (20.0%) | 12.8 s median |
+| Student: encoder tagger (v2 data) | 127/193 (65.8%) | 0.800 | 4/5 (80.0%) | 2/5 (40.0%) | 49 ms median |
+| Student: generative (v2 data) | 152/157 (96.8%) | 0.882 | 3/5 (60.0%) | 1/5 (20.0%) | 12.8 s median |
 
 Whole-document exact by locale:
 
-| Locale | n | Teacher: Claude Haiku (pilot run) | Student: encoder tagger (v1 data) | Student: generative (v1 data) | Student: encoder tagger (v2 data, live demo) | Student: generative (v2 data, live demo) |
+| Locale | n | Teacher: Claude Haiku (pilot run) | Student: encoder tagger (v1 data) | Student: generative (v1 data) | Student: encoder tagger (v2 data) | Student: generative (v2 data) |
 |---|---|---|---|---|---|---|
 | AU | 1 | 1/1 (100.0%) | 0/1 (0.0%) | 1/1 (100.0%) | 1/1 (100.0%) | 1/1 (100.0%) |
 | MY | 1 | 1/1 (100.0%) | 0/1 (0.0%) | 0/1 (0.0%) | 0/1 (0.0%) | 0/1 (0.0%) |
@@ -345,7 +345,7 @@ Whole-document exact by locale:
 
 </details>
 
-<details><summary>Student: encoder tagger (v2 data, live demo): 3 of 5 documents not exact</summary>
+<details><summary>Student: encoder tagger (v2 data): 3 of 5 documents not exact</summary>
 
 - **seed-01**: `quote_number` gold ('KLH-Q-26-0417',) vs ('0142',); `total` gold ('470.15',) vs ('6.00',); `payment_terms` gold ('net 30 days',) vs not_stated; `discounts[0].description` gold ('5% project disount',) vs ('Less 5% project disount',)
 - **seed-03**: `supplier` gold ('Sri Kenanga Trading',) vs ('.',); `validity` gold not_stated vs ('P3D',); `line_items[0].description` gold ('Galvinised pipe 25mm x 6m',) vs ('pipe',); `line_items[0].quantity` gold ('40',) vs not_stated; `line_items[0].unit` gold ('length',) vs not_stated; `line_items[0].unit_price` gold ('38.50',) vs not_stated; and 28 more
@@ -353,7 +353,7 @@ Whole-document exact by locale:
 
 </details>
 
-<details><summary>Student: generative (v2 data, live demo): 4 of 5 documents not exact</summary>
+<details><summary>Student: generative (v2 data): 4 of 5 documents not exact</summary>
 
 - **seed-01**: `discounts[0].description` gold ('5% project disount',) vs ('Less 5% project disount',)
 - **seed-03**: `supplier` gold ('Sri Kenanga Trading',) vs ('Lim W.K.',)

@@ -12,6 +12,9 @@ import "./style.css";
 // Model files are models/tagger/ and models/generative/ under one base (see docs/demo.md): next to the page by
 // default, or under VITE_MODEL_BASE when the build sets it, such as a Hugging Face repo's resolve/main/ URL.
 const modelBase: string | undefined = import.meta.env.VITE_MODEL_BASE;
+// Each model's folder under that base; the build can point the two at different retrains (e.g. v4/tagger, v2/generative).
+const taggerPath = import.meta.env.VITE_TAGGER_PATH || "tagger";
+const generativePath = import.meta.env.VITE_GENERATIVE_PATH || "generative";
 if (modelBase) {
   const base = new URL(modelBase.endsWith("/") ? modelBase : `${modelBase}/`);
   env.remoteHost = `${base.origin}/`;
@@ -95,7 +98,7 @@ async function runTagger(text: string, key: Label | undefined) {
   p.show("");
   p.say("Loading the model…");
   try {
-    tagger ??= loadTagger("tagger", "fp32", progress(p));
+    tagger ??= loadTagger(taggerPath, "fp32", progress(p));
     const model = await tagger;
     p.say("Extracting…");
     const t0 = performance.now();
@@ -115,7 +118,7 @@ async function runGenerative(text: string, key: Label | undefined) {
   p.show("");
   p.say("Loading the model…");
   try {
-    generative ??= loadGenerative("generative", "q4", progress(p));
+    generative ??= loadGenerative(generativePath, "q4", progress(p));
     const model = await generative;
     p.say("Writing JSON…");
     const t0 = performance.now();

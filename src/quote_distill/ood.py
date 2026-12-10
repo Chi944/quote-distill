@@ -33,8 +33,9 @@ TEACHER_SEEDS = ROOT / "results" / "teacher" / "pilot-session-haiku-1" / "predic
 OOD_START, OOD_END = "<!-- ood:start -->", "<!-- ood:end -->"
 NAMES = {"teacher": "Teacher: Claude Haiku (pilot run)", "tagger": "Student: encoder tagger",
          "generative": "Student: generative"}
-# With --retrained, the published (v1-data) students and the retrained (v2-data, live demo) students sit side by side.
-RETRAINED = " (v2 data, live demo)"
+# With --retrained, the published (v1-data) students and the retrained (v2-data) students sit side by side. The live
+# demo loads the v2 generative student and, since 2026-12-10, the v4 tagger (docs/generator-v4.md).
+RETRAINED = " (v2 data)"
 PUBLISHED = " (v1 data)"
 
 
