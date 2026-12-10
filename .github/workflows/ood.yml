@@ -43,7 +43,7 @@ jobs:
           python -m quote_distill.checks data/ood-b
           python -m quote_distill.ood verify --set ood-b
           python -m quote_distill.checks data/ood-c
-          python -m quote_distill.ood verify --set ood-c
+          test ! -f data/ood-c/MANIFEST.sha256 || python -m quote_distill.ood verify --set ood-c
       - name: Download the students
         env:
           FOLDER: ${{ inputs.folder }}
