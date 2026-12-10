@@ -40,6 +40,18 @@ The payment-terms decoder fix of 2026-12-07 was found by reading the tagger's mi
 
 The same author (Claude, in this project) wrote both sets and the generator, so set B is a fresh check for the models, not for the author's habits. A set written by someone else would be a stronger test still.
 
+## Set C (written 2026-12-10)
+
+By 2026-12-10 both earlier sets had been read for fixes: set A for the payment-terms decoder fix, set B for the decoder edge rules on quote numbers and suppliers ([generator-v4.md](generator-v4.md#decoder-edge-rules-2026-12-10)). The students' biggest remaining misses are line items (on set B the v4 tagger gets the number of rows wrong on 17 of 30) and totals it doesn't find. Set C is 30 more quotations, written by hand before any work on those, in [`data/ood-c/author.py`](../data/ood-c/author.py): 6 per locale, leaning on line items and totals (sections with their own subtotals, up to ten rows, notes under rows, rows on two lines, prices before quantities, quantities in words, free and zero rows, an optional item outside the total, a totals block above the items, parts and labour columns) and totals named "Net payable", "Balance", "Amount due", "To pay" or "Total Investment". All 30 pass the checks (`python -m quote_distill.checks data/ood-c`, run in CI), and their lines are held out of training like the other sets'; none of the v1 to v4 training documents shares one, so every data hash is unchanged.
+
+**It worked when** d has hand-checked all 30 and the result is recorded below, the set is frozen (`python -m quote_distill.ood freeze --set ood-c`, then verified in CI), and the current students are scored on it before any change aimed at line items or totals.
+
+| Date | Documents checked | Problems found | Corrections |
+|---|---|---|---|
+| | | | |
+
+The same author wrote all three sets and the generator, so set C is a fresh check for the models, not for the author's habits.
+
 ## Running it
 
 The students run in GitHub Actions ([`.github/workflows/ood.yml`](../.github/workflows/ood.yml), started by hand): it downloads the published models from Hugging Face, runs [`student/evaluate.py`](../src/quote_distill/student/evaluate.py) on both sets on the runner's CPU, and pushes the predictions to a `results/ood-<run>` branch for a pull request. Then:

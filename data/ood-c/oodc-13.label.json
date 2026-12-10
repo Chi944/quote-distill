@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Kahikatea Builders Ltd",
+    "raw": "Kahikatea Builders Ltd"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "KB-26-208",
+    "raw": "KB-26-208"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-08",
+    "raw": "8 December 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Demolition and strip-out",
+        "raw": "Demolition and strip-out"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "lot",
+        "raw": "lot"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1850.00",
+        "raw": "$1,850.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Waterproofing and tiling",
+        "raw": "Waterproofing and tiling"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "18",
+        "raw": "18"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "m2",
+        "raw": "m2"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "165.00",
+        "raw": "$165.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "2970.00",
+        "raw": "$2,970.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Vanity and fittings (provisional sum)",
+        "raw": "Vanity and fittings (provisional sum)"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1200.00",
+        "raw": "$1,200.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Plumbing (provisional sum)",
+        "raw": "Plumbing (provisional sum)"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "2400.00",
+        "raw": "$2,400.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "15",
+      "raw": "15%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "1263.00",
+      "raw": "$1,263.00"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "8420.00",
+    "raw": "$8,420.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "9683.00",
+    "raw": "$9,683.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P60D",
+    "raw": "valid 60 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "progress payments fortnightly",
+    "raw": "Progress payments fortnightly."
+  }
+}

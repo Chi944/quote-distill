@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Veridian Scientific Supplies Pte Ltd",
+    "raw": "Veridian Scientific Supplies Pte Ltd"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "VSS/Q/26/5518",
+    "raw": "VSS/Q/26/5518"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-09",
+    "raw": "09/12/2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "SGD",
+    "raw": "SGD"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Nitrile gloves, size M",
+        "raw": "Nitrile gloves, size M"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "20",
+        "raw": "20"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "box",
+        "raw": "box"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "7.80",
+        "raw": "7.80"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "156.00",
+        "raw": "156.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Nitrile gloves, size L",
+        "raw": "Nitrile gloves, size L"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "20",
+        "raw": "20"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "box",
+        "raw": "box"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "7.80",
+        "raw": "7.80"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "156.00",
+        "raw": "156.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Pipette tips 200ul, racked",
+        "raw": "Pipette tips 200ul, racked"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "15",
+        "raw": "15"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "pack",
+        "raw": "pack"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "18.50",
+        "raw": "18.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "277.50",
+        "raw": "277.50"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Pipette tips 1000ul, racked",
+        "raw": "Pipette tips 1000ul, racked"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "15",
+        "raw": "15"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "pack",
+        "raw": "pack"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "21.00",
+        "raw": "21.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "315.00",
+        "raw": "315.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Centrifuge tubes 50ml",
+        "raw": "Centrifuge tubes 50ml"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "10",
+        "raw": "10"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "pack",
+        "raw": "pack"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "24.90",
+        "raw": "24.90"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "249.00",
+        "raw": "249.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Centrifuge tubes 15ml",
+        "raw": "Centrifuge tubes 15ml"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "10",
+        "raw": "10"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "pack",
+        "raw": "pack"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "19.90",
+        "raw": "19.90"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "199.00",
+        "raw": "199.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Lab marker, fine tip",
+        "raw": "Lab marker, fine tip"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "30",
+        "raw": "30"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "2.10",
+        "raw": "2.10"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "63.00",
+        "raw": "63.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Parafilm roll 4in x 125ft",
+        "raw": "Parafilm roll 4in x 125ft"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "4",
+        "raw": "4"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "roll",
+        "raw": "roll"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "46.00",
+        "raw": "46.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "184.00",
+        "raw": "184.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Bench protector sheets",
+        "raw": "Bench protector sheets"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "pack",
+        "raw": "pack"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "32.50",
+        "raw": "32.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "195.00",
+        "raw": "195.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Sharps container 5L",
+        "raw": "Sharps container 5L"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "8",
+        "raw": "8"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "11.40",
+        "raw": "11.40"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "91.20",
+        "raw": "91.20"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "9",
+      "raw": "9%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "169.71",
+      "raw": "169.71"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "1885.70",
+    "raw": "1,885.70"
+  },
+  "total": {
+    "state": "stated",
+    "value": "2055.41",
+    "raw": "2,055.41"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "30 days from invoice",
+    "raw": "30 days from invoice."
+  }
+}

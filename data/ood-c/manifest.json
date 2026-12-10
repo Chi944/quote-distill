@@ -1,0 +1,305 @@
+{
+  "description": "Out-of-distribution set C: 30 more quotations written by hand on 2026-12-10, before any work aimed at line items or totals (docs/ood.md). All suppliers, people, addresses and prices are fictional. Never used for training or prompt tuning.",
+  "seeds": [
+    {
+      "id": "oodc-01",
+      "layout": "office fit-out with section headings and section subtotals",
+      "hard_cases": [
+        "items grouped under headings",
+        "section subtotals before the overall subtotal"
+      ],
+      "locale": "SG",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-02",
+      "layout": "lab consumables, ten rows with catalogue numbers",
+      "hard_cases": [
+        "ten line items",
+        "catalogue number column"
+      ],
+      "locale": "SG",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-03",
+      "layout": "aircon servicing contract with a free row",
+      "hard_cases": [
+        "a row priced as FOC",
+        "amount due named 'Net payable'"
+      ],
+      "locale": "SG",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-04",
+      "layout": "price first, then quantity, one item per line",
+      "hard_cases": [
+        "unit price before quantity",
+        "no line totals printed"
+      ],
+      "locale": "SG",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-05",
+      "layout": "two-line rows: description above, figures below",
+      "hard_cases": [
+        "each row on two lines",
+        "inclusive GST"
+      ],
+      "locale": "SG",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-06",
+      "layout": "training course quote with a per-head line and a document discount",
+      "hard_cases": [
+        "group discount after subtotal",
+        "total called 'Amount due'"
+      ],
+      "locale": "SG",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-07",
+      "layout": "electrician's quote, labour and materials sections",
+      "hard_cases": [
+        "labour and materials as sections",
+        "GST line without a rate"
+      ],
+      "locale": "AU",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-08",
+      "layout": "café wholesale order with notes under rows",
+      "hard_cases": [
+        "a note line under some rows",
+        "total called 'Balance'"
+      ],
+      "locale": "AU",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-09",
+      "layout": "plumber's quote with an excluded optional item",
+      "hard_cases": [
+        "an optional item priced but not in the total",
+        "GST-inclusive total"
+      ],
+      "locale": "AU",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-10",
+      "layout": "school uniforms, size breakdown rows",
+      "hard_cases": [
+        "same item in several sizes",
+        "many rows"
+      ],
+      "locale": "AU",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-11",
+      "layout": "totals block printed above the items",
+      "hard_cases": [
+        "summary before the item list",
+        "no subtotal word"
+      ],
+      "locale": "AU",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-12",
+      "layout": "freight quote, per-pallet rows and a fuel levy",
+      "hard_cases": [
+        "levy as a line item",
+        "kg weights in descriptions"
+      ],
+      "locale": "AU",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-13",
+      "layout": "builder's quote with provisional sums",
+      "hard_cases": [
+        "provisional sum rows",
+        "GST 15% added"
+      ],
+      "locale": "NZ",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-14",
+      "layout": "orchard supplies, quantity in words and figures",
+      "hard_cases": [
+        "quantities written as words",
+        "GST inclusive"
+      ],
+      "locale": "NZ",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-15",
+      "layout": "IT managed services, monthly and once-off sections",
+      "hard_cases": [
+        "monthly and once-off charges in one total",
+        "per-user rows"
+      ],
+      "locale": "NZ",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-16",
+      "layout": "tyre shop quote, wheel alignment as a zero row",
+      "hard_cases": [
+        "a zero-priced row",
+        "total called 'To pay'"
+      ],
+      "locale": "NZ",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-17",
+      "layout": "catering quote in a sentence-per-item email",
+      "hard_cases": [
+        "items in sentences",
+        "subtotal and total in one sentence"
+      ],
+      "locale": "NZ",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-18",
+      "layout": "fencing supplier with a trade discount per row",
+      "hard_cases": [
+        "discount column with amounts",
+        "GST rate in the heading"
+      ],
+      "locale": "NZ",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-19",
+      "layout": "hardware store quote, Malay and English columns",
+      "hard_cases": [
+        "bilingual column headings",
+        "no tax line"
+      ],
+      "locale": "MY",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-20",
+      "layout": "corporate gifts with a free-of-charge sample row",
+      "hard_cases": [
+        "sample row at zero",
+        "discount as a fixed amount"
+      ],
+      "locale": "MY",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-21",
+      "layout": "solar installation, system and add-on sections",
+      "hard_cases": [
+        "kWp quantities",
+        "total named 'Total Investment'"
+      ],
+      "locale": "MY",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-22",
+      "layout": "printing quote with quantity tiers, one chosen",
+      "hard_cases": [
+        "tier table where one row is the quote",
+        "MYR suffix"
+      ],
+      "locale": "MY",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-23",
+      "layout": "cleaning contract, monthly rows for three sites",
+      "hard_cases": [
+        "one service at three sites",
+        "months as the unit"
+      ],
+      "locale": "MY",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-24",
+      "layout": "furniture quote with a percentage discount and a delivery charge after it",
+      "hard_cases": [
+        "delivery listed as a line item",
+        "discount on the whole order"
+      ],
+      "locale": "MY",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-25",
+      "layout": "landscaping estimate with phases",
+      "hard_cases": [
+        "phases as sections",
+        "no tax line"
+      ],
+      "locale": "US",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-26",
+      "layout": "software licence renewal with a multi-year discount",
+      "hard_cases": [
+        "per-seat annual rows",
+        "discount line then total"
+      ],
+      "locale": "US",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-27",
+      "layout": "auto body shop estimate, parts and labor columns",
+      "hard_cases": [
+        "parts and labor in separate columns per row",
+        "totals for each column"
+      ],
+      "locale": "US",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-28",
+      "layout": "wholesale bakery order with case packs",
+      "hard_cases": [
+        "case-pack units",
+        "subtotal labelled 'Merchandise'"
+      ],
+      "locale": "US",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-29",
+      "layout": "photography package as bullet points",
+      "hard_cases": [
+        "bullets with prices at the end",
+        "deposit in terms"
+      ],
+      "locale": "US",
+      "expected_check_failures": []
+    },
+    {
+      "id": "oodc-30",
+      "layout": "industrial parts quote with lead times and a long table",
+      "hard_cases": [
+        "lead-time column",
+        "nine rows"
+      ],
+      "locale": "US",
+      "expected_check_failures": []
+    }
+  ]
+}

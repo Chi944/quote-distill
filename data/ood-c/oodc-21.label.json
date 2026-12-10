@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "SURIA HIJAU ENERGY SDN. BHD.",
+    "raw": "SURIA HIJAU ENERGY SDN. BHD."
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "SHE/PQ/2026/339",
+    "raw": "SHE/PQ/2026/339"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-08",
+    "raw": "08-12-2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "MYR",
+    "raw": "RM"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Solar PV panels 420W",
+        "raw": "Solar PV panels 420W"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "20",
+        "raw": "20"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "610.00",
+        "raw": "RM610.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "12200.00",
+        "raw": "RM12,200.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Hybrid inverter 8kW",
+        "raw": "Hybrid inverter 8kW"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pc"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "6900.00",
+        "raw": "RM6,900.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "6900.00",
+        "raw": "RM6,900.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Mounting and cabling",
+        "raw": "Mounting and cabling"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "lot",
+        "raw": "lot"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "3400.00",
+        "raw": "RM3,400.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Battery 10kWh",
+        "raw": "Battery 10kWh"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pc"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "14500.00",
+        "raw": "RM14,500.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "14500.00",
+        "raw": "RM14,500.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "37000.00",
+    "raw": "RM37,000.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "2027-01-15",
+    "raw": "valid until 15-01-2027"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "30% deposit, 60% on delivery, 10% on commissioning",
+    "raw": "30% deposit, 60% on delivery, 10% on commissioning."
+  }
+}

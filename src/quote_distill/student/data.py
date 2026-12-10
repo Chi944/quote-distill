@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[3]
 PILOT = ROOT / "data" / "pilot" / "pilot-20.jsonl"
 # The hand-written out-of-distribution set is only ever scored, never trained on. (The seeds are not listed: the
 # generator's vocabulary was first drawn from them, so v1 already shares an address line with one.)
-HELD_OUT_DIRS = [ROOT / "data" / "ood", ROOT / "data" / "ood-b"]
+HELD_OUT_DIRS = [ROOT / "data" / "ood", ROOT / "data" / "ood-b", ROOT / "data" / "ood-c"]
 SHARED_LINE_MIN = 30
 
 # Seeds differ from the pilot pool (dev seed 7) and the test pool (test-candidates seed 1).

@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Rapid Flow Plumbing",
+    "raw": "Rapid Flow Plumbing"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "RFP-1187",
+    "raw": "RFP-1187"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-10",
+    "raw": "10/12/2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Replace hot water system (250L electric), supplied and installed",
+        "raw": "Replace hot water system (250L electric), supplied and installed"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "2450.00",
+        "raw": "$2,450.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Tempering valve",
+        "raw": "Tempering valve"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "185.00",
+        "raw": "$185.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Remove and dispose of old unit",
+        "raw": "Remove and dispose of old unit"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "120.00",
+        "raw": "$120.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "inclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "250.45",
+      "raw": "$250.45"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "2755.00",
+    "raw": "$2,755.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P21D",
+    "raw": "good for 21 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "payment on completion",
+    "raw": "Payment on completion."
+  }
+}

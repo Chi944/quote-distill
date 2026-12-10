@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Wattle Schoolwear",
+    "raw": "Wattle Schoolwear"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "WS-Q-3390",
+    "raw": "WS-Q-3390"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-07",
+    "raw": "07/12/2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Polo shirt, size 6",
+        "raw": "Polo shirt, size 6"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "25",
+        "raw": "25"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "22.00",
+        "raw": "$22.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "550.00",
+        "raw": "$550.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Polo shirt, size 8",
+        "raw": "Polo shirt, size 8"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "40",
+        "raw": "40"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "22.00",
+        "raw": "$22.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "880.00",
+        "raw": "$880.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Polo shirt, size 10",
+        "raw": "Polo shirt, size 10"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "35",
+        "raw": "35"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "24.00",
+        "raw": "$24.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "840.00",
+        "raw": "$840.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Polo shirt, size 12",
+        "raw": "Polo shirt, size 12"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "20",
+        "raw": "20"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "24.00",
+        "raw": "$24.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "480.00",
+        "raw": "$480.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Bucket hat, S/M",
+        "raw": "Bucket hat, S/M"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "60",
+        "raw": "60"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "14.00",
+        "raw": "$14.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "840.00",
+        "raw": "$840.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Bucket hat, L/XL",
+        "raw": "Bucket hat, L/XL"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "40",
+        "raw": "40"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "14.00",
+        "raw": "$14.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "560.00",
+        "raw": "$560.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Embroidery set-up fee",
+        "raw": "Embroidery set-up fee"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "95.00",
+        "raw": "$95.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "95.00",
+        "raw": "$95.00"
+      }
+    }
+  ],
+  "discounts": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "School discount 10%",
+        "raw": "School discount 10%"
+      },
+      "kind": "percent",
+      "rate": {
+        "state": "stated",
+        "value": "10",
+        "raw": "10%"
+      },
+      "amount": {
+        "state": "stated",
+        "value": "424.50",
+        "raw": "$424.50"
+      }
+    }
+  ],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "382.05",
+      "raw": "$382.05"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "4245.00",
+    "raw": "$4,245.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "4202.55",
+    "raw": "$4,202.55"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "2027-02-28",
+    "raw": "valid until 28/02/2027"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "payment 30 days",
+    "raw": "Payment 30 days."
+  }
+}

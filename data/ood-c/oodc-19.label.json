@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "KEDAI PERKAKASAN SINAR JAYA",
+    "raw": "KEDAI PERKAKASAN SINAR JAYA"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "SJ/12/0588",
+    "raw": "SJ/12/0588"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-09",
+    "raw": "09/12/2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "MYR",
+    "raw": "RM"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Simen Portland 50kg",
+        "raw": "Simen Portland 50kg"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "40",
+        "raw": "40"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "bag",
+        "raw": "bags"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "19.50",
+        "raw": "RM19.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "780.00",
+        "raw": "RM780.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Pasir halus (fine sand)",
+        "raw": "Pasir halus (fine sand)"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "3",
+        "raw": "3"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "tonne",
+        "raw": "tonnes"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "65.00",
+        "raw": "RM65.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "195.00",
+        "raw": "RM195.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Batu bata merah",
+        "raw": "Batu bata merah"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "2000",
+        "raw": "2000"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "pcs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "0.42",
+        "raw": "RM0.42"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "840.00",
+        "raw": "RM840.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Besi bar 10mm x 12m",
+        "raw": "Besi bar 10mm x 12m"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "25",
+        "raw": "25"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "length",
+        "raw": "lengths"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "28.80",
+        "raw": "RM28.80"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "720.00",
+        "raw": "RM720.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "2535.00",
+    "raw": "RM2,535.00"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "bayaran tunai semasa penghantaran",
+    "raw": "Bayaran tunai semasa penghantaran."
+  }
+}

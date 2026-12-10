@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Te Puke Orchard Supplies",
+    "raw": "Te Puke Orchard Supplies"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "TPOS-4418",
+    "raw": "TPOS-4418"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-09",
+    "raw": "9/12/2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "NZD",
+    "raw": "NZD"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "bird netting 4m x 100m",
+        "raw": "bird netting 4m x 100m"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "12",
+        "raw": "12"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "roll",
+        "raw": "rolls"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "289.00",
+        "raw": "$289.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "3468.00",
+        "raw": "$3,468.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "kiwifruit clips",
+        "raw": "kiwifruit clips"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "pack",
+        "raw": "packs"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "34.50",
+        "raw": "$34.50"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "207.00",
+        "raw": "$207.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "pruning saws",
+        "raw": "pruning saws"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "2",
+        "raw": "2"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "set",
+        "raw": "sets"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "79.00",
+        "raw": "$79.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "158.00",
+        "raw": "$158.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "inclusive",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "499.96",
+      "raw": "$499.96"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "3833.00",
+    "raw": "$3,833.00"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "by the 20th of the month following",
+    "raw": "by the 20th of the month following."
+  }
+}

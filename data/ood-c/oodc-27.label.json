@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Riverside Collision Center",
+    "raw": "Riverside Collision Center"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "RCC-77415",
+    "raw": "RCC-77415"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-09",
+    "raw": "12/09/2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Front bumper cover, replace",
+        "raw": "Front bumper cover, replace"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "580.00",
+        "raw": "$580.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Headlamp assembly, left",
+        "raw": "Headlamp assembly, left"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "473.00",
+        "raw": "$473.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Paint and blend",
+        "raw": "Paint and blend"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "481.00",
+        "raw": "$481.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "1534.00",
+    "raw": "$1,534.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P30D",
+    "raw": "valid for 30 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "payment due at vehicle pickup",
+    "raw": "Payment due at vehicle pickup."
+  }
+}

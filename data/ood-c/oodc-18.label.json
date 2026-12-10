@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Southern Alps Fencing Supplies",
+    "raw": "Southern Alps Fencing Supplies"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "SAF-31207",
+    "raw": "SAF-31207"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-08",
+    "raw": "08/12/2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Treated posts 1.8m 100mm",
+        "raw": "Treated posts 1.8m 100mm"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "120",
+        "raw": "120"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "9.80",
+        "raw": "$9.80"
+      },
+      "discount": {
+        "state": "stated",
+        "kind": "amount",
+        "raw": "$58.80",
+        "value": "58.80"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "1117.20",
+        "raw": "$1,117.20"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Wire, high tensile 2.5mm",
+        "raw": "Wire, high tensile 2.5mm"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "128.00",
+        "raw": "$128.00"
+      },
+      "discount": {
+        "state": "stated",
+        "kind": "amount",
+        "raw": "$38.40",
+        "value": "38.40"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "729.60",
+        "raw": "$729.60"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Staples 40mm 5kg",
+        "raw": "Staples 40mm 5kg"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "4",
+        "raw": "4"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "32.00",
+        "raw": "$32.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "128.00",
+        "raw": "$128.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "15",
+      "raw": "15%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "296.22",
+      "raw": "$296.22"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "1974.80",
+    "raw": "$1,974.80"
+  },
+  "total": {
+    "state": "stated",
+    "value": "2271.02",
+    "raw": "$2,271.02"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "trade account: 20th of the month",
+    "raw": "Trade account: 20th of the month."
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "COASTLINE SIGNS & GRAPHICS",
+    "raw": "COASTLINE SIGNS & GRAPHICS"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "CSG-6610",
+    "raw": "CSG-6610"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-09",
+    "raw": "9 December 2026"
+  },
+  "currency": {
+    "state": "not_stated"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Illuminated shopfront lightbox 3m x 0.9m",
+        "raw": "Illuminated shopfront lightbox 3m x 0.9m"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "each",
+        "raw": "ea"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "2650.00",
+        "raw": "$2,650.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Vinyl window graphics",
+        "raw": "Vinyl window graphics"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "6",
+        "raw": "6"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "m2",
+        "raw": "m²"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "65.00",
+        "raw": "$65.00"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "390.00",
+        "raw": "$390.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Installation (2 installers, half day)",
+        "raw": "Installation (2 installers, half day)"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "1",
+        "raw": "1"
+      },
+      "unit": {
+        "state": "stated",
+        "value": "lot",
+        "raw": "lot"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "140.00",
+        "raw": "$140.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "exclusive",
+    "rate": {
+      "state": "stated",
+      "value": "10",
+      "raw": "10%"
+    },
+    "amount": {
+      "state": "stated",
+      "value": "318.00",
+      "raw": "$318.00"
+    }
+  },
+  "subtotal": {
+    "state": "stated",
+    "value": "3180.00",
+    "raw": "$3,180.00"
+  },
+  "total": {
+    "state": "stated",
+    "value": "3498.00",
+    "raw": "$3,498.00"
+  },
+  "validity": {
+    "state": "stated",
+    "value": "P14D",
+    "raw": "Valid 14 days"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "50% deposit, balance before installation",
+    "raw": "50% deposit, balance before installation."
+  }
+}

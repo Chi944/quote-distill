@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "supplier": {
+    "state": "stated",
+    "value": "Cetak Pantas Enterprise",
+    "raw": "Cetak Pantas Enterprise"
+  },
+  "quote_number": {
+    "state": "stated",
+    "value": "CPE 2026/877",
+    "raw": "CPE 2026/877"
+  },
+  "date": {
+    "state": "stated",
+    "value": "2026-12-09",
+    "raw": "9 Dec 2026"
+  },
+  "currency": {
+    "state": "stated",
+    "value": "MYR",
+    "raw": "MYR"
+  },
+  "line_items": [
+    {
+      "description": {
+        "state": "stated",
+        "value": "Flyers A5, 2 sides, 128gsm art paper",
+        "raw": "Flyers A5, 2 sides, 128gsm art paper"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "5000",
+        "raw": "5,000"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "0.098",
+        "raw": "0.098"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "490.00",
+        "raw": "490.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Lamination, matt (one side)",
+        "raw": "Lamination, matt (one side)"
+      },
+      "quantity": {
+        "state": "stated",
+        "value": "5000",
+        "raw": "5,000"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "stated",
+        "value": "0.03",
+        "raw": "0.030"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "150.00",
+        "raw": "150.00"
+      }
+    },
+    {
+      "description": {
+        "state": "stated",
+        "value": "Delivery within Klang Valley",
+        "raw": "Delivery within Klang Valley"
+      },
+      "quantity": {
+        "state": "not_stated"
+      },
+      "unit": {
+        "state": "not_stated"
+      },
+      "unit_price": {
+        "state": "not_stated"
+      },
+      "discount": {
+        "state": "not_stated"
+      },
+      "line_total": {
+        "state": "stated",
+        "value": "35.00",
+        "raw": "35.00"
+      }
+    }
+  ],
+  "discounts": [],
+  "gst": {
+    "treatment": "not_stated",
+    "rate": {
+      "state": "not_stated"
+    },
+    "amount": {
+      "state": "not_stated"
+    }
+  },
+  "subtotal": {
+    "state": "not_stated"
+  },
+  "total": {
+    "state": "stated",
+    "value": "675.00",
+    "raw": "675.00"
+  },
+  "validity": {
+    "state": "not_stated"
+  },
+  "payment_terms": {
+    "state": "stated",
+    "value": "full payment before printing",
+    "raw": "full payment before printing."
+  }
+}
