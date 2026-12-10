@@ -85,3 +85,20 @@ describe("decode joins payment terms pieces on one line (as student/decode.py)",
     expect(value([[s, s + 7, "payment_terms"], [other, other + 6, "payment_terms"]])).toBe("cash or");
   });
 });
+
+describe("decode widens quote numbers and trims supplier separators (as student/decode.py)", () => {
+  const text = "Ref BWA-2212\nProposal KRE-P-2026-311.\nNo.Q-77 here";
+  const qn = (part: string) => {
+    const s = text.indexOf(part);
+    return (decode(text, [[s, s + part.length, "quote_number"]], "not_stated").quote_number as { raw?: string }).raw;
+  };
+  it("widens a quote number to the whole code", () => {
+    expect(qn("2212")).toBe("BWA-2212");
+    expect(qn("RE-P-2026-")).toBe("KRE-P-2026-311");
+    expect(qn("Q-7")).toBe("Q-77");
+  });
+  it("drops a separator after the supplier", () => {
+    const t2 = "Boundary Line Fencing — quote";
+    expect((decode(t2, [[0, 23, "supplier"]], "not_stated").supplier as { raw?: string }).raw).toBe("Boundary Line Fencing");
+  });
+});

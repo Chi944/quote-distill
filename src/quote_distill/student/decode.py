@@ -143,13 +143,39 @@ def _joined(text: str, spans: list[tuple[int, int, str]]) -> list[tuple[int, int
     return out
 
 
+# Quote numbers are one unbroken code, but the tagger can stop a few characters short of its edges ("BWA-|2212" read
+# as "2212"). The stretch is widened to the whole code: letters, digits and / _ - on either side, and a dot only inside
+# it; dashes, slashes, underscores and dots left at the end are dropped. Suppliers lose separators the tagger carried
+# over from the heading ("Boundary Line Fencing —"). Neither rule changes any gold span in the test set, the v4
+# training and validation data or the hand-written sets (docs/generator-v4.md).
+_CODE = re.compile(r"[A-Za-z0-9/_-]")
+_ASCII_ALNUM = re.compile(r"[A-Za-z0-9]")
+_SUPPLIER_TAIL = " \t—–-:|,;·"
+
+
+def _edges(text: str, s: int, e: int, tag: str) -> tuple[int, int]:
+    if tag == "quote_number":
+        while s > 0 and _CODE.match(text[s - 1]):
+            s -= 1
+        while e < len(text) and (_CODE.match(text[e]) or (text[e] == "." and e + 1 < len(text)
+                                                           and _ASCII_ALNUM.match(text[e + 1]))):
+            e += 1
+        while e > s and text[e - 1] in "-/_.":
+            e -= 1
+    elif tag == "supplier":
+        while e > s and text[e - 1] in _SUPPLIER_TAIL:
+            e -= 1
+    return s, e
+
+
 def decode(text: str, spans: list[tuple[int, int, str]], treatment: str, month_first: bool | None = None) -> dict:
     """spans: (start, end, tag) with tags from TAGS; treatment: one of TREATMENTS; month_first: the date-order
     class, or None to guess it from the currency (US dollars). Returns a schema label."""
     raw = {}
     for s, e, t in _joined(text, spans):
-        if t in DOC_TAGS:
-            raw.setdefault(t, text[s:e])
+        if t in DOC_TAGS and t not in raw:
+            s, e = _edges(text, s, e, t)
+            raw[t] = text[s:e]
 
     money_raws = [text[s:e] for s, e, t in spans if t.endswith(("amount", "total", "subtotal", "unit_price"))]
     currency_raw = raw.get("currency") or next((c for c in map(_currency_in, money_raws) if c), None)

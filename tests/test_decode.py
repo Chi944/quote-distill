@@ -61,3 +61,36 @@ def test_payment_terms_pieces_on_one_line_are_joined():
     other = text.index("Net 30")
     assert decode(text, [(s, s + 7, "payment_terms"), (other, other + 6, "payment_terms")],
                   "not_stated")["payment_terms"]["value"] == "cash or"
+
+
+def test_quote_number_is_widened_to_the_whole_code():
+    text = "Ref BWA-2212\nProposal KRE-P-2026-311.\nNo.Q-77 here"
+
+    def qn(part: str) -> str:
+        s = text.index(part)
+        return decode(text, [(s, s + len(part), "quote_number")], "not_stated")["quote_number"]["raw"]
+    assert qn("2212") == "BWA-2212"
+    assert qn("RE-P-2026-") == "KRE-P-2026-311"  # and the sentence's full stop stays out
+    assert qn("Q-7") == "Q-77"  # "No." is not part of the code
+
+
+def test_supplier_loses_a_trailing_separator():
+    text = "Boundary Line Fencing — quote\nKaiyo Systems Pte. Ltd."
+    pred = decode(text, [(0, 23, "supplier")], "not_stated")
+    assert pred["supplier"]["raw"] == "Boundary Line Fencing"
+    s = text.index("Kaiyo")
+    assert decode(text, [(s, len(text), "supplier")], "not_stated")["supplier"]["raw"] == "Kaiyo Systems Pte. Ltd."
+
+
+def test_edge_rules_change_no_gold_span_in_the_test_set():
+    import json
+    from pathlib import Path
+
+    from quote_distill.student.decode import _edges
+    root = Path(__file__).resolve().parents[1]
+    for line in (root / "data" / "test" / "docs.jsonl").open(encoding="utf-8"):
+        r = json.loads(line)
+        for field in ("quote_number", "supplier"):
+            raw = r["label"][field].get("raw")
+            if raw and (i := r["text"].find(raw)) >= 0:
+                assert _edges(r["text"], i, i + len(raw), field) == (i, i + len(raw)), (r["id"], raw)
